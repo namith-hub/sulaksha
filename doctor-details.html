@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">Doctor Profile | Sulakshaa Multi Speciality Hospital, Mysuru</title>
+  
+  <meta name="description" content="View full doctor profile, medical qualifications, clinical specialities and care services at Sulakshaa Multi Speciality Hospital, Mysuru.">
+  <meta name="author" content="Sulakshaa Multi Speciality Hospital">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/sulakshaa-logo.png?v=2">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=45">
+
+  <style>
+    /* -------------------------------------------------------------
+       Sulakshaa Doctor Profile Page
+       ------------------------------------------------------------- */
+    :root {
+      --primary-navy: #0B2568;
+      --primary-navy-dark: #061743;
+      --primary-blue: #0088D1;
+      --primary-blue-dark: #006CA6;
+      --accent-cyan: #00A3E0;
+      --text-dark: #1E293B;
+      --text-slate: #475569;
+      --border-subtle: #E2E8F0;
+    }
+
+    body {
+      background-color: #F8FAFD;
+      color: #2D3748;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Top Emergency Header Bar */
+    .site-top-bar {
+      background: #0B2568;
+      color: #FFFFFF;
+      padding: 7px 0;
+      font-size: 0.85rem;
+    }
+
+    /* Breadcrumbs Navigation */
+    .profile-breadcrumbs {
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0.75rem 0;
+      font-size: 0.88rem;
+    }
+    .profile-breadcrumbs-list {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+    .profile-breadcrumbs-list a {
+      color: var(--primary-blue);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .profile-breadcrumbs-list a:hover {
+      text-decoration: underline;
+    }
+    .profile-breadcrumbs-separator {
+      color: #94A3B8;
+      font-size: 0.8rem;
+    }
+    .profile-breadcrumbs-current {
+      color: var(--text-slate);
+      font-weight: 600;
+    }
+
+    /* -------------------------------------------------------------
+       Doctor Profile Hero Section
+       ------------------------------------------------------------- */
+    .doc-profile-hero {
+      position: relative;
+      background: #EDF4FA url('assets/facility-inpatient-recovery.jpg?v=2') center center / cover no-repeat;
+      padding: clamp(2.5rem, 4.5vw, 3.8rem) 0 2.5rem;
+      overflow: hidden;
+      border-bottom: 1px solid #DCE6F1;
+    }
+    .doc-profile-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(244, 248, 252, 0.97) 0%, rgba(244, 248, 252, 0.93) 55%, rgba(244, 248, 252, 0.82) 100%);
+      z-index: 1;
+    }
+
+    .doc-hero-container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .doc-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(280px, 380px);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .doc-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+
+    .doc-hero-info {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .doc-hero-dept-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #E0F2FE;
+      color: #0369A1;
+      padding: 5px 14px;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+      border: 1px solid rgba(0, 136, 209, 0.2);
+    }
+
+    .doc-hero-name {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(2rem, 3.6vw, 2.75rem);
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin: 0 0 0.45rem 0;
+      line-height: 1.2;
+    }
+
+    .doc-hero-qual {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 0.45rem 0;
+      line-height: 1.4;
+    }
+
+    .doc-hero-desig {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--primary-blue);
+      margin: 0 0 1.75rem 0;
+      line-height: 1.45;
+      max-width: 640px;
+    }
+
+    /* "BOOK AN APPOINTMENT" Button */
+    .btn-hero-book-apt {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--primary-blue);
+      color: #FFFFFF !important;
+      padding: 0.9rem 2.2rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 16px rgba(0, 136, 209, 0.35);
+    }
+    .btn-hero-book-apt:hover {
+      background: var(--primary-blue-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 108, 166, 0.45);
+    }
+
+    /* Right Doctor Portrait Frame */
+    .doc-hero-img-stage {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .doc-hero-portrait-frame {
+      width: 100%;
+      max-width: 340px;
+      height: 380px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 12px 34px rgba(11, 37, 104, 0.12), 0 0 0 1px rgba(0, 136, 209, 0.15);
+      background: #FFFFFF;
+      border: 4px solid #FFFFFF;
+      position: relative;
+    }
+
+    .doc-hero-portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+    .doc-hero-portrait-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    /* Fallback portrait avatar */
+    .doc-hero-avatar-fallback {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #0B2568 0%, #0088D1 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      gap: 1rem;
+      padding: 2rem;
+      text-align: center;
+    }
+    .doc-hero-avatar-fallback .initials-circle {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      border: 3px solid rgba(255, 255, 255, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3.2rem;
+      font-weight: 700;
+      font-family: 'Poppins', sans-serif;
+    }
+    .doc-hero-avatar-fallback .spec-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      opacity: 0.95;
+    }
+
+    @media (max-width: 640px) {
+      .doc-hero-portrait-frame {
+        max-width: 280px;
+        height: 320px;
+      }
+    }
+
+    /* -------------------------------------------------------------
+       Main Content Section
+       ------------------------------------------------------------- */
+    .doc-main-content {
+      padding: 3.5rem 0 5rem;
+      background: #FFFFFF;
+    }
+
+    .doc-headline {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.35rem, 2.3vw, 1.8rem);
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin: 0 0 2rem 0;
+      line-height: 1.35;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid #F1F5F9;
+    }
+
+    .doc-content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.85fr) minmax(280px, 1fr);
+      gap: 2.5rem;
+    }
+
+    @media (max-width: 860px) {
+      .doc-content-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .doc-section-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin: 2rem 0 1rem 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .doc-section-title:first-of-type {
+      margin-top: 0;
+    }
+
+    .doc-bullet-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.75rem 0;
+    }
+
+    .doc-bullet-list li {
+      position: relative;
+      padding-left: 1.6rem;
+      margin-bottom: 0.85rem;
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: #334155;
+    }
+
+    .doc-bullet-list li::before {
+      content: '•';
+      position: absolute;
+      left: 0.35rem;
+      color: var(--primary-blue);
+      font-size: 1.35rem;
+      line-height: 1.3;
+    }
+
+    /* Sidebar Consultation Card */
+    .doc-sidebar-card {
+      background: #F8FAFD;
+      border: 1px solid #E2E8F0;
+      border-radius: 10px;
+      padding: 1.75rem;
+      position: sticky;
+      top: 100px;
+      box-shadow: 0 4px 16px rgba(11, 37, 104, 0.04);
+    }
+
+    .doc-sidebar-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin: 0 0 1.25rem 0;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid #E2E8F0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .doc-sidebar-item {
+      margin-bottom: 1.15rem;
+      font-size: 0.92rem;
+      color: var(--text-slate);
+    }
+    .doc-sidebar-item strong {
+      color: var(--text-dark);
+      display: block;
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    .btn-sidebar-book {
+      display: block;
+      width: 100%;
+      background: var(--primary-blue);
+      color: #FFFFFF !important;
+      text-align: center;
+      padding: 0.85rem 1rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      margin-top: 1.5rem;
+      transition: background 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 2px 8px rgba(0, 136, 209, 0.25);
+    }
+    .btn-sidebar-book:hover {
+      background: var(--primary-blue-dark);
+    }
+
+    .btn-sidebar-all-docs {
+      display: block;
+      width: 100%;
+      background: #FFFFFF;
+      color: var(--primary-navy) !important;
+      border: 1px solid var(--primary-navy);
+      text-align: center;
+      padding: 0.75rem 1rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      margin-top: 0.75rem;
+      transition: all 0.2s;
+    }
+    .btn-sidebar-all-docs:hover {
+      background: #EFF6FF;
+    }
+
+    /* WhatsApp floating button */
+    .doc-whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      width: 54px;
+      height: 54px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+      z-index: 999;
+      text-decoration: none;
+      transition: transform 0.2s ease;
+    }
+    .doc-whatsapp-float:hover {
+      transform: scale(1.08);
+    }
+
+    /* Responsive Header & Action Buttons (Zero-overlap guarantee on all screens) */
+    .header-inner {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: clamp(0.5rem, 1.5vw, 1rem) !important;
+      width: 100% !important;
+    }
+
+    .brand-identity {
+      display: flex !important;
+      align-items: center !important;
+      flex-shrink: 0 !important;
+      min-width: 0 !important;
+    }
+
+    .header-actions {
+      display: flex !important;
+      align-items: center !important;
+      gap: 0.5rem !important;
+      flex-shrink: 0 !important;
+    }
+
+    .header-back-btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 0.35rem !important;
+      white-space: nowrap !important;
+      border-radius: 6px !important;
+      border: 1.5px solid #0B2568 !important;
+      color: #0B2568 !important;
+      background: transparent !important;
+      font-weight: 600 !important;
+      transition: all 0.2s ease !important;
+      text-decoration: none !important;
+    }
+
+    .header-back-btn:hover {
+      background-color: #0B2568 !important;
+      color: #FFFFFF !important;
+    }
+
+    @media (max-width: 768px) {
+      .header-back-btn {
+        padding: 0.4rem 0.65rem !important;
+        font-size: 0.8rem !important;
+      }
+      .header-back-text {
+        display: none !important;
+      }
+      .header-back-btn::after {
+        content: "Back" !important;
+        font-size: 0.8rem !important;
+        font-weight: 600 !important;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .header-actions {
+        gap: 0.35rem !important;
+      }
+      .header-back-btn {
+        padding: 0.38rem 0.55rem !important;
+        font-size: 0.78rem !important;
+        gap: 0.25rem !important;
+      }
+      .header-back-btn::after {
+        content: "Back" !important;
+        font-size: 0.78rem !important;
+        font-weight: 600 !important;
+      }
+      .header-actions #headerAppointmentBtn {
+        padding: 0.38rem 0.65rem !important;
+        font-size: 0.78rem !important;
+        gap: 0.25rem !important;
+        border-radius: 6px !important;
+      }
+      .header-actions #headerAppointmentBtn span {
+        font-size: 0 !important;
+      }
+      .header-actions #headerAppointmentBtn span::before {
+        content: "Book" !important;
+        font-size: 0.78rem !important;
+        font-weight: 600 !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .brand-logo {
+        height: 36px !important;
+        width: 36px !important;
+      }
+      .brand-divider {
+        height: 20px !important;
+        margin: 0 5px !important;
+      }
+      .brand-hospital-title {
+        font-size: 0.98rem !important;
+      }
+      .brand-hospital-type {
+        font-size: 0.48rem !important;
+      }
+      .header-back-btn {
+        width: 34px !important;
+        height: 34px !important;
+        padding: 0 !important;
+        justify-content: center !important;
+      }
+      .header-back-btn::after {
+        display: none !important;
+      }
+      .header-actions #headerAppointmentBtn {
+        width: 34px !important;
+        height: 34px !important;
+        padding: 0 !important;
+        justify-content: center !important;
+      }
+      .header-actions #headerAppointmentBtn span {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar Above Header in Sulakshaa Brand (#0B2568) -->
+  <div class="site-top-bar" id="siteTopBar">
+    <div class="container">
+      <div class="top-bar-location">
+        <i data-lucide="map-pin" class="icon-xs"></i>
+        <span>Mysuru, Karnataka</span>
+      </div>
+      <div class="top-bar-right">
+        <span class="top-bar-link">
+          <i data-lucide="phone" class="icon-xs"></i>
+          <span><a href="tel:08213525555" style="color:inherit;text-decoration:none;">0821-3525555</a> / <a href="tel:08213525544" style="color:inherit;text-decoration:none;">0821-3525544</a></span>
+        </span>
+        <a href="tel:+919535747478" class="top-bar-link">
+          <i data-lucide="phone-call" class="icon-xs"></i>
+          <span>9535747478</span>
+        </a>
+        <div class="top-bar-socials">
+          <a href="https://www.facebook.com/profile.php?id=61580257447423" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03.2-1.5 1.5-1.5H17.5V2.3A20.4 20.4 0 0 0 14.6 2C11.5 2 9.5 3.8 9.5 7.2v2.3H6.5v4h3v9.5h4.5V13.5z"/></svg></a>
+          <a href="https://www.instagram.com/sulakshaahospital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a>
+          <a href="https://www.youtube.com/@SulakshaaHospital" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-identity" aria-label="Sulakshaa Multi Speciality Hospital Homepage">
+        <img src="assets/sulakshaa-logo.png?v=2" alt="Sulakshaa Logo Icon" class="brand-logo" width="48" height="48">
+        <div class="brand-divider" aria-hidden="true"></div>
+        <div class="brand-text-container">
+          <span class="brand-hospital-title">Sulakshaa</span>
+          <span class="brand-hospital-type">Multi Speciality Hospital</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html#hero" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="index.html#overview" class="nav-link">About Us</a></li>
+          <li class="nav-item nav-item-dropdown dept-mega-nav-item">
+            <a href="departments.html" class="nav-link nav-dropdown-toggle dept-dropdown-link" id="deptDropdownToggle" role="button" aria-expanded="false" aria-haspopup="true">
+              <span>Departments</span>
+              <i data-lucide="chevron-down" class="dropdown-chevron"></i>
+            </a>
+          </li>
+          <li class="nav-item"><a href="doctors.html" class="nav-link active">Doctors</a></li>
+          <li class="nav-item"><a href="facilities.html" class="nav-link">Facilities &amp; Services</a></li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li class="nav-item"><a href="index.html#blog" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="doctors.html" class="btn btn-outline btn-sm header-back-btn" aria-label="Back to All Doctors">
+          <i data-lucide="arrow-left" class="icon-xs"></i> <span class="header-back-text">All Doctors</span>
+        </a>
+        <a href="contact.html#appointmentEnquiryContainer" class="btn btn-primary btn-sm" id="headerAppointmentBtn">
+          <i data-lucide="calendar-check" class="icon-xs"></i> <span>Book Appointment</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumbs -->
+  <nav class="profile-breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="profile-breadcrumbs-list">
+        <li><a href="index.html">Home</a></li>
+        <li class="profile-breadcrumbs-separator">/</li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li class="profile-breadcrumbs-separator">/</li>
+        <li class="profile-breadcrumbs-current" id="breadcrumbDocName">Doctor Profile</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- Doctor Profile Hero Section -->
+    <section class="doc-profile-hero" aria-label="Doctor Profile Header">
+      <div class="container doc-hero-container">
+        <div class="doc-hero-grid">
+          <!-- Left Details Column -->
+          <div class="doc-hero-info">
+            <div class="doc-hero-dept-badge" id="docHeroDeptBadge">
+              <i data-lucide="shield-check" class="icon-xxs"></i>
+              <span id="docHeroDept">General Medicine</span>
+            </div>
+            
+            <h1 class="doc-hero-name" id="docHeroName">Dr. Laxme Gowda</h1>
+            <p class="doc-hero-qual" id="docHeroQual">MBBS, MD (General Medicine)</p>
+            <p class="doc-hero-desig" id="docHeroDesig">Director &amp; Chairman, Senior General Physician, Diabetologist</p>
+
+            <a href="contact.html#appointmentEnquiryContainer" id="docHeroAptBtn" class="btn-hero-book-apt">
+              <i data-lucide="calendar" class="icon-xs"></i>
+              <span>BOOK AN APPOINTMENT</span>
+            </a>
+          </div>
+
+          <!-- Right Doctor Portrait Column -->
+          <div class="doc-hero-img-stage">
+            <div class="doc-hero-portrait-frame" id="docHeroImgContainer">
+              <img id="docHeroImg" src="assets/dr-laxme-gowda.png" alt="Doctor Portrait">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctor Details Body -->
+    <section class="doc-main-content">
+      <div class="container" style="max-width: 1140px;">
+        <h2 class="doc-headline" id="docHeadline">
+          Dr. Laxme Gowda – Director &amp; Senior General Physician in Mysuru
+        </h2>
+
+        <div class="doc-content-grid">
+          <div class="doc-content-left">
+            <h3 class="doc-section-title">
+              <i data-lucide="user-check" class="icon-sm" style="color: #0088D1;"></i>
+              <span>About the Doctor</span>
+            </h3>
+            <ul class="doc-bullet-list" id="docAboutList">
+              <!-- Populated dynamically -->
+            </ul>
+
+            <h3 class="doc-section-title">
+              <i data-lucide="briefcase-medical" class="icon-sm" style="color: #0088D1;"></i>
+              <span>Clinical Focus &amp; Specializations</span>
+            </h3>
+            <ul class="doc-bullet-list" id="docExpList">
+              <!-- Populated dynamically -->
+            </ul>
+          </div>
+
+          <aside class="doc-content-sidebar">
+            <div class="doc-sidebar-card">
+              <h4 class="doc-sidebar-title">
+                <i data-lucide="info" class="icon-sm" style="color: #0088D1;"></i>
+                <span>Doctor Information</span>
+              </h4>
+              
+              <div class="doc-sidebar-item">
+                <strong>Department</strong>
+                <span id="docSidebarDept">General Medicine</span>
+              </div>
+              
+              <div class="doc-sidebar-item">
+                <strong>Hospital Location</strong>
+                <span>Sulakshaa Hospital, Vijayanagar 3rd Stage, Mysuru</span>
+              </div>
+
+              <div class="doc-sidebar-item">
+                <strong>Contact Desk</strong>
+                <span>0821-3525555 / 9535747478</span>
+              </div>
+
+              <a href="contact.html#appointmentEnquiryContainer" id="docSidebarBookBtn" class="btn-sidebar-book">
+                Book Consultation Now
+              </a>
+
+              <a href="doctors.html" class="btn-sidebar-all-docs">
+                <i data-lucide="arrow-left" class="icon-xs"></i> View All Doctors
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WhatsApp Floating Icon -->
+  <a href="https://wa.me/919535747478" class="doc-whatsapp-float" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
+    <i data-lucide="message-circle" style="width: 28px; height: 28px;"></i>
+  </a>
+
+  <!-- Comprehensive Existing Website Footer -->
+  <!-- ==========================================================================
+     Sulakshaa Multi Speciality Hospital - Shared Reusable Footer Component
+     Consistent across all website pages with responsive layout, 4 columns,
+     verified contact information, active social media links, and legal modal triggers.
+     ========================================================================== -->
+<footer class="site-footer" id="siteFooter">
+  <div class="container footer-container">
+    <div class="footer-top-grid">
+
+      <!-- Column 1: Hospital Brand Identity & About -->
+      <div class="footer-col footer-col-brand">
+        <a href="index.html#hero" class="footer-brand brand-identity footer-brand-badge" aria-label="Sulakshaa Multi Speciality Hospital Homepage">
+          <img src="assets/sulakshaa-logo.png?v=2" alt="Sulakshaa Logo Icon" class="brand-logo" width="48" height="48">
+          <div class="brand-divider" aria-hidden="true"></div>
+          <div class="brand-text-container">
+            <span class="brand-hospital-title">Sulakshaa</span>
+            <span class="brand-hospital-type">Multi Speciality Hospital</span>
+          </div>
+        </a>
+        <p class="footer-kannada-name">Sulakshaa Multi Speciality Hospital, Mysuru</p>
+        <p class="footer-mission">
+          Providing compassionate care, advanced medical specialities, precision diagnostics and dedicated patient support for Mysuru and surrounding regions.
+        </p>
+        <div class="footer-emergency-callout">
+          <i data-lucide="ambulance" class="icon-sm"></i>
+          <div>
+            <span>24/7 Casualty &amp; Chemist</span>
+            <strong>Open All 365 Days</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-nav">
+          <li><a href="index.html#hero"><i data-lucide="chevron-right" class="icon-xs"></i> Home</a></li>
+          <li><a href="about-details.html"><i data-lucide="chevron-right" class="icon-xs"></i> About Hospital</a></li>
+          <li><a href="departments.html"><i data-lucide="chevron-right" class="icon-xs"></i> Medical Specialities</a></li>
+          <li><a href="doctors.html"><i data-lucide="chevron-right" class="icon-xs"></i> Medical Team &amp; Specialists</a></li>
+          <li><a href="facilities.html"><i data-lucide="chevron-right" class="icon-xs"></i> Infrastructure &amp; Facilities</a></li>
+          <li><a href="gallery.html"><i data-lucide="chevron-right" class="icon-xs"></i> Hospital Gallery</a></li>
+          <li><a href="blog.html"><i data-lucide="chevron-right" class="icon-xs"></i> Health Articles &amp; Blog</a></li>
+          <li><a href="contact.html"><i data-lucide="chevron-right" class="icon-xs"></i> Contact &amp; Directions</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Medical Specialities / Departments -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Specialities</h3>
+        <ul class="footer-nav">
+          <li><a href="department-details.html?dept=emergency"><i data-lucide="chevron-right" class="icon-xs"></i> Accident &amp; Emergency</a></li>
+          <li><a href="department-details.html?dept=cardiac-care"><i data-lucide="chevron-right" class="icon-xs"></i> Cardiology</a></li>
+          <li><a href="department-details.html?dept=neurology"><i data-lucide="chevron-right" class="icon-xs"></i> Neuroscience</a></li>
+          <li><a href="department-details.html?dept=orthopedics"><i data-lucide="chevron-right" class="icon-xs"></i> Orthopaedics</a></li>
+          <li><a href="department-details.html?dept=paediatrics"><i data-lucide="chevron-right" class="icon-xs"></i> Paediatrics</a></li>
+          <li><a href="department-details.html?dept=maternity-care"><i data-lucide="chevron-right" class="icon-xs"></i> Obstetrics &amp; Gynaecology</a></li>
+          <li><a href="department-details.html?dept=gastroenterology"><i data-lucide="chevron-right" class="icon-xs"></i> Gastroenterology</a></li>
+          <li><a href="department-details.html?dept=nephrology"><i data-lucide="chevron-right" class="icon-xs"></i> Nephrology &amp; Urology</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact Information & Social Media -->
+      <div class="footer-col footer-col-contact">
+        <h3 class="footer-heading">Hospital Desk</h3>
+        <address class="footer-address">
+          <p>
+            <i data-lucide="map-pin" class="icon-xs"></i>
+            <span>Sulakshaa Multi Speciality Hospital, Mysuru, Karnataka, India</span>
+          </p>
+          <p>
+            <i data-lucide="phone" class="icon-xs"></i>
+            <span>Emergency: <a href="tel:+919535747478" class="footer-link">9535747478</a></span>
+          </p>
+          <p>
+            <i data-lucide="phone-call" class="icon-xs"></i>
+            <span>Reception: <a href="tel:08213525555" class="footer-link">0821-3525555</a> / <a href="tel:08213525544" class="footer-link">0821-3525544</a></span>
+          </p>
+          <p>
+            <i data-lucide="mail" class="icon-xs"></i>
+            <span>Email: <a href="mailto:reception@sulakshaamultispecialityhospital.com" class="footer-link">reception@sulakshaamultispecialityhospital.com</a></span>
+          </p>
+        </address>
+        <div class="footer-badge-item">
+          <i data-lucide="clock" class="icon-xs"></i>
+          <span>Emergency 24x7 | OPD Mon-Sat</span>
+        </div>
+        <div class="footer-socials" aria-label="Sulakshaa Hospital Social Media Links">
+          <a href="https://www.instagram.com/sulakshaahospital/" target="_blank" rel="noopener noreferrer" class="footer-social-link social-instagram" aria-label="Follow Sulakshaa Hospital on Instagram" title="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+          </a>
+          <a href="https://www.youtube.com/@SulakshaaHospital" target="_blank" rel="noopener noreferrer" class="footer-social-link social-youtube" aria-label="Subscribe to Sulakshaa Hospital on YouTube" title="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61580257447423" target="_blank" rel="noopener noreferrer" class="footer-social-link social-facebook" aria-label="Follow Sulakshaa Hospital on Facebook" title="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03.2-1.5 1.5-1.5H17.5V2.3A20.4 20.4 0 0 0 14.6 2C11.5 2 9.5 3.8 9.5 7.2v2.3H6.5v4h3v9.5h4.5V13.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer-bottom-bar">
+      <div class="footer-copyright">
+        <span>&copy; <span id="currentYear"></span> Sulakshaa Multi Speciality Hospital, Mysuru. All Rights Reserved.</span>
+        <span class="footer-credit">
+          <span class="footer-credit-sep">&bull;</span>
+          <a href="https://www.navabharathtechnologies.com/" target="_blank" rel="noopener noreferrer" class="footer-credit-link">Powered by Navabharath Technologies</a>
+        </span>
+      </div>
+      <div class="footer-legal-links">
+        <button type="button" class="legal-link-btn" id="openDisclaimerBtn">Medical Disclaimer</button>
+        <span class="legal-sep">&bull;</span>
+        <button type="button" class="legal-link-btn" id="openPrivacyBtn">Privacy Policy</button>
+        <span class="legal-sep">&bull;</span>
+        <button type="button" class="legal-link-btn" id="openTermsBtn">Terms of Use</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- Reusable Modal Dialog for Medical Disclaimer & Policies -->
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="modalTitle" class="modal-title">Sulakshaa Hospital Information</h3>
+        <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close dialog">
+          <i data-lucide="x" class="icon-sm"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Content injected dynamically via script.js -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modalOkBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container for Feedback -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Animated Back To Top Button with Scroll Progress -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Scroll back to top of page">
+    <svg class="progress-ring" width="46" height="46" viewBox="0 0 46 46">
+      <circle class="progress-ring-circle-bg" stroke="rgba(11, 37, 104, 0.12)" stroke-width="3" fill="transparent" r="20" cx="23" cy="23" />
+      <circle class="progress-ring-circle" id="progressRingCircle" stroke="var(--primary-blue)" stroke-width="3" stroke-dasharray="125.66" stroke-dashoffset="125.66" fill="transparent" r="20" cx="23" cy="23" stroke-linecap="round" />
+    </svg>
+    <i data-lucide="arrow-up" class="back-to-top-icon"></i>
+  </button>
+
+  <script>
+    const doctorsDB = [
+  {
+    "name": "Dr. Laxme Gowda",
+    "qual": "MBBS, MD (General Medicine)",
+    "designation": "Director & Chairman, Senior General Physician, Diabetologist, Clinical Cardiologist, Former Professor of Medicine - MMCRI",
+    "department": "General Medicine",
+    "speciality": "General Medicine",
+    "headline": "Dr. Laxme Gowda – Director & Senior General Physician, Diabetologist & Cardiologist in Mysuru",
+    "experience": "45+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 9:00 AM - 1:00 PM & 5:00 PM - 8:00 PM",
+    "image": "assets/dr-laxme-gowda.png",
+    "initials": "LG",
+    "about": [
+      "Dr. Laxme Gowda is the Director and Chairman of Sulakshaa Multi Speciality Hospital, with extensive clinical and academic expertise in Internal Medicine.",
+      "Former Professor of Medicine at Mysore Medical College & Research Institute (MMCRI), having trained multiple generations of physicians across Karnataka.",
+      "Distinguished authority in adult internal medicine, multi-system disorders, diabetes mellitus, cardiovascular risk management and geriatric care.",
+      "Passionate about ethical, evidence-based medicine and providing personalized patient care across Mysuru, Mandya, Chamrajnagar and Kodagu."
+    ],
+    "expBullets": [
+      "Over four decades of inpatient hospital clinical leadership, intensive care supervision and outpatient diagnostics.",
+      "Comprehensive management of severe diabetes, diabetic neuropathy, nephropathy and diabetic foot complications.",
+      "Advanced clinical management of hypertension, ischemic heart disease, heart failure and cardiometabolic syndrome.",
+      "Former Professor and Head of Medical Units at Mysore Medical College and KR Hospital, Mysuru."
+    ]
+  },
+  {
+    "name": "Dr. Anudeep T C",
+    "qual": "MBBS, MS (General Surgery), MCh (Plastic & Reconstructive Surgery), DrNB (Plastic & Reconstructive Surgery)",
+    "designation": "Consultant Plastic, Reconstructive & Aesthetic Surgeon",
+    "department": "Plastic Surgery",
+    "speciality": "Plastic Surgery",
+    "headline": "Dr. Anudeep Talagavadi Channaiah – Plastic, Reconstructive & Aesthetic Surgeon in Mysuru",
+    "experience": "13+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "By Appointment",
+    "image": "assets/dr-anudeep-t-c.jpg",
+    "initials": "AC",
+    "about": [
+      "Dr. Anudeep Talagavadi Channaiah is a fellowship-trained Plastic, Reconstructive and Aesthetic Surgeon with extensive clinical, academic and surgical experience.",
+      "He completed his MBBS and MS (General Surgery) from Mysore Medical College & Research Institute, followed by MCh (Plastic Surgery) from TNMC & BYL Nair Charitable Hospital, Mumbai (securing the Silver Medal / Second Rank in MUHS) and DrNB (Plastic Surgery) from NBE, New Delhi.",
+      "He has completed international fellowships in Aesthetic Surgery in Colombia and Brazil, the IAAPS Fellowship in Aesthetic Surgery (New Delhi), and a Fellowship in Regenerative Medicine (FIRM, New Delhi), as well as visiting training in Oncoplastic Surgery at Tata Memorial Hospital, Mumbai.",
+      "He is the creator of the 'A La Mode Classification' for regenerative therapies, a reviewer for the Indian Journal of Plastic Surgery (IJPS), and has published over 13 peer-reviewed research papers."
+    ],
+    "expBullets": [
+      "Rhinoplasty, facial aesthetic surgeries and non-surgical facial rejuvenation (BOTOX, hyaluronic acid fillers and thread lifts).",
+      "Autologous fat grafting, body contouring, gynecomastia surgery and cosmetic breast surgeries.",
+      "Complex reconstructive microsurgery, oncoplastic reconstruction and post-burn ear reconstruction.",
+      "Regenerative cellular therapies for hair restoration (androgenetic alopecia) and cosmetic gynecology."
+    ]
+  },
+  {
+    "name": "Dr. Ananya C L",
+    "qual": "MBBS, MD (General Medicine)",
+    "designation": "Consultant General Physician",
+    "department": "General Medicine",
+    "speciality": "General Medicine",
+    "headline": "Dr. Ananya C L – Consultant Physician & Internal Medicine Specialist in Mysuru",
+    "experience": "8+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 10:00 AM - 2:00 PM",
+    "image": "assets/dr-ananya-c-l.jpg",
+    "initials": "AC",
+    "about": [
+      "Dr. Ananya C L is a compassionate and skilled consultant general physician specializing in adult disease diagnosis, lifestyle medicine and preventative care.",
+      "Expertise in acute adult infections, metabolic syndrome, thyroid disorders and systemic autoimmune conditions.",
+      "Dedicated to patient counseling, continuous health monitoring and personalized therapeutic regimens."
+    ],
+    "expBullets": [
+      "Clinical diagnosis and management of infectious diseases, dengue, typhoid, viral fevers and respiratory tract infections.",
+      "Long-term management of hypertension, dyslipidemia, adult diabetes and metabolic health.",
+      "Inpatient adult critical care stabilization and multi-disciplinary medical consultations."
+    ]
+  },
+  {
+    "name": "Dr. Sumangala G N",
+    "qual": "MBBS, MS (Obstetrics & Gynecology)",
+    "designation": "Chief Consultant Obstetrician & Gynecologist",
+    "department": "OBG (Obstetrics & Gynaecology)",
+    "speciality": "OBG",
+    "headline": "Dr. Sumangala G N – Chief Consultant Obstetrician & Gynecologist in Mysuru",
+    "experience": "18+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 10:00 AM - 2:00 PM",
+    "image": null,
+    "initials": "SG",
+    "about": [
+      "Dr. Sumangala G N is a senior obstetrician and gynecologist with extensive clinical and academic expertise in Internal Medicine.",
+      "Specializes in comprehensive antenatal care, natural deliveries, painless labor, emergency Caesarean sections and gynecological surgeries.",
+      "Strong advocate of compassionate, woman-centric clinical care from adolescence through menopause."
+    ],
+    "expBullets": [
+      "Expert management of high-risk pregnancies, pre-eclampsia, gestational diabetes and multiple gestations.",
+      "Extensive surgical experience in abdominal and vaginal hysterectomy, ovarian cystectomy and fibroid myomectomy.",
+      "Adolescent gynecology, menstrual irregularities, PCOS/PCOD management and menopause health clinics."
+    ]
+  },
+  {
+    "name": "Surg Lt Cdr (Dr) Prajwal S, Retd",
+    "qual": "MBBS, MS (OBG), FMAS, DMAS, Fellowship in ART",
+    "designation": "Fertility Specialist & Laparoscopic Surgeon",
+    "department": "IVF & Fertility",
+    "speciality": "IVF",
+    "headline": "Surg Lt Cdr (Dr) Prajwal S, Retd – Fertility Specialist & Advanced Laparoscopic Surgeon in Mysuru",
+    "experience": "14+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 11:00 AM - 4:00 PM",
+    "image": "assets/surg-lt-cdr-dr-prajwal-s.jpg",
+    "initials": "PS",
+    "about": [
+      "Surg Lt Cdr (Dr) Prajwal S, Retd, is an esteemed reproductive medicine specialist, fertility consultant and minimal access surgeon.",
+      "Former Surgeon Lieutenant Commander in the Indian Navy, bringing military-grade discipline, precision and surgical excellence to reproductive healthcare.",
+      "Holds advanced fellowships in Minimal Access Surgery (FMAS, DMAS) and Assisted Reproductive Technology (ART / IVF).",
+      "Specializes in reproductive endocrinology, advanced IVF protocols, fertility preservation and 3D laparoscopic fertility enhancement surgery."
+    ],
+    "expBullets": [
+      "Hospital clinical leadership, patient care and outpatient diagnostics..",
+      "Advanced laparoscopic and hysteroscopic surgeries for severe endometriosis, uterine septums and tubal recanalization.",
+      "Male infertility evaluation, surgical sperm retrieval (TESA/PESA/Micro-TESE) and hormonal optimization.",
+      "Distinguished military medical service recipient with exemplary clinical protocols and high IVF success rates."
+    ]
+  },
+  {
+    "name": "Dr. Hoysala Kantharaju",
+    "qual": "MBBS, MS (Orthopaedics) (SMS, Jaipur), FIFA Dip in Football Medicine",
+    "designation": "Consultant Orthopaedic & Sports Medicine Surgeon",
+    "department": "Orthopaedics",
+    "speciality": "Orthopaedic",
+    "headline": "Dr. Hoysala Kantharaju – Orthopaedic Surgeon & Sports Medicine Specialist in Mysuru",
+    "experience": "12+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 10:00 AM - 1:00 PM & 5:00 PM - 7:30 PM",
+    "image": "assets/dr-hoysala-kantharaju.jpg",
+    "initials": "HK",
+    "about": [
+      "Dr. Hoysala Kantharaju is an accomplished orthopaedic surgeon trained at the prestigious SMS Hospital, Jaipur, with a specialized FIFA Diploma in Football Medicine.",
+      "Specializes in arthroscopic joint reconstruction, complex trauma management, ligament reconstructions and sports injury rehabilitation.",
+      "Dedicated to restoring mobility and athletic performance through minimally invasive surgical techniques and structured physiotherapy."
+    ],
+    "expBullets": [
+      "Arthroscopic ACL/PCL reconstruction, meniscal repair, shoulder rotator cuff repairs and labral stabilization.",
+      "Complex articular fractures, polytrauma fixation and geriatric fragility fractures.",
+      "Sports injury prevention, athlete screening, cartilage restoration and musculoskeletal joint injections."
+    ]
+  },
+  {
+    "name": "Dr. Madhu B S",
+    "qual": "MBBS, MS (General Surgery)",
+    "designation": "Senior Consultant General Surgeon, Endoscopic & Laparoscopic Surgeon",
+    "department": "General Surgery",
+    "speciality": "General Surgery",
+    "headline": "Dr. Madhu B S – Senior Consultant General & Laparoscopic Surgeon in Mysuru",
+    "experience": "20+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 10:00 AM - 3:00 PM",
+    "image": null,
+    "initials": "MB",
+    "about": [
+      "Dr. Madhu B S is a veteran general and minimal access laparoscopic surgeon with dedicated clinical expertise.",
+      "Specializes in advanced gastrointestinal laparoscopy, hernia repairs, thyroid surgery and emergency abdominal surgery.",
+      "Known for surgical precision, low complication rates and rapid post-operative patient recovery."
+    ],
+    "expBullets": [
+      "Over 6,000 successful laparoscopic cholecystectomies, appendectomies and hernia repairs performed.",
+      "Advanced management of acute surgical emergencies including intestinal perforation, bowel obstruction and peritonitis.",
+      "Thyroidectomy, parotid surgery, breast lump excision and complex diabetic wound salvage."
+    ]
+  },
+  {
+    "name": "Dr. Sachin V",
+    "qual": "MBBS, MS (General Surgery)",
+    "designation": "Consultant General Surgeon, Endoscopic & Laparoscopic Surgeon",
+    "department": "General Surgery",
+    "speciality": "General Surgery",
+    "headline": "Dr. Sachin V – Consultant General, Laparoscopic & Endoscopic Surgeon in Mysuru",
+    "experience": "10+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 11:00 AM - 3:00 PM & 6:00 PM - 8:00 PM",
+    "image": "assets/dr-sachin-v.jpg",
+    "initials": "SV",
+    "about": [
+      "Dr. Sachin V is a dynamic general and minimal access surgeon known for his clinical excellence in laparoscopic procedures and therapeutic endoscopy.",
+      "Specializes in laparoscopic abdominal surgeries, inguinal hernia mesh repairs, gallbladder removal and surgical gastroenterology support.",
+      "Committed to minimally invasive techniques that minimize pain, shorten hospital stay and optimize healing."
+    ],
+    "expBullets": [
+      "High-volume laparoscopic cholecystectomy, appendectomy and laparoscopic inguinal and ventral hernia repairs.",
+      "Diagnostic upper GI endoscopy, endoscopic mucosal interventions and gastrointestinal bleeding control.",
+      "Emergency trauma laparotomy, acute appendicitis and surgical ICU management."
+    ]
+  },
+  {
+    "name": "Dr Nisha N",
+    "qual": "MBBS, MS (General Surgery)",
+    "designation": "Consultant General Surgeon",
+    "department": "General Surgery",
+    "speciality": "General Surgery",
+    "headline": "Dr Nisha N – Consultant General & Laparoscopic Surgeon in Mysuru",
+    "experience": "8+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 10:00 AM - 2:00 PM",
+    "image": "assets/dr-nisha-n.jpg",
+    "initials": "NN",
+    "about": [
+      "Dr Nisha N is a skilled consultant general surgeon providing expert surgical care in abdominal, soft tissue and trauma surgery.",
+      "Focused on empathetic patient care, precision operative techniques and evidence-based pre- and post-operative surgical pathways.",
+      "Special interests include breast benign and malignant conditions, thyroid diseases and minimally invasive hernia repairs."
+    ],
+    "expBullets": [
+      "Elective and emergency abdominal surgeries, laparoscopic appendectomy and open/laparoscopic hernia repairs.",
+      "Comprehensive breast lump evaluation, fibroadenoma excision and oncoplastic surgical techniques.",
+      "Soft tissue tumor excision, cystectomy, wound management and diabetic foot ulcer care."
+    ]
+  },
+  {
+    "name": "Dr Lokesh MG",
+    "qual": "MBBS, MS (General Surgery)",
+    "designation": "Consultant General Surgeon",
+    "department": "General Surgery",
+    "speciality": "General Surgery",
+    "headline": "Dr Lokesh MG – Consultant General Surgeon in Mysuru",
+    "experience": "12+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 2:00 PM - 6:00 PM",
+    "image": "assets/dr-lokesh-mg.jpg?v=2",
+    "initials": "LM",
+    "about": [
+      "Dr Lokesh MG is an experienced general surgeon with extensive expertise in open and minimally invasive abdominal surgeries, trauma care and elective procedures.",
+      "Committed to rigorous surgical safety protocols, modern infection control and prompt post-op recovery.",
+      "Provides expert consultations for gastrointestinal symptoms, abdominal wall defects and surgical wound healing."
+    ],
+    "expBullets": [
+      "Extensive experience in open and laparoscopic abdominal surgery, hernia repair and appendectomy.",
+      "Management of acute surgical trauma, burn wound care and diabetic foot salvage.",
+      "Daycare minor surgical procedures including sebaceous cyst excision, lipoma removal and abscess drainage."
+    ]
+  },
+  {
+    "name": "Dr. H N Dinesh",
+    "qual": "MBBS, MS (General Surgery), FSGE (Surgical Gastroenterology)",
+    "designation": "Senior Consultant General Surgeon, Endoscopic & Laparoscopic Surgeon",
+    "department": "Surgical Gastroenterology",
+    "speciality": "Surgical Gastroeneterology",
+    "headline": "Dr. H N Dinesh – Senior Consultant Surgical Gastroenterologist & Laparoscopic Surgeon in Mysuru",
+    "experience": "22+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 10:00 AM - 1:00 PM & 5:00 PM - 7:30 PM",
+    "image": "assets/dr-h-n-dinesh.jpg",
+    "initials": "HD",
+    "about": [
+      "Dr. H N Dinesh is a premier surgical gastroenterologist and senior laparoscopic surgeon with extensive clinical and academic expertise in Internal Medicine.",
+      "Fellow of Surgical Gastroenterology (FSGE), specializing in complex hepato-pancreato-biliary (HPB) surgery, GI tract tumors and advanced laparoscopic procedures.",
+      "Renowned across the region for managing complex surgical cases with outstanding clinical outcomes."
+    ],
+    "expBullets": [
+      "Advanced laparoscopic GI surgery, laparoscopic fundoplication, colorectal resections and splenectomy.",
+      "Complex biliary tract reconstruction, hepatic surgery and pancreatic resection for benign and malignant conditions.",
+      "Surgical management of gastrointestinal malignancies, stomach cancer and colorectal cancer.",
+      "Therapeutic endoscopy, ERCP support and complicated intra-abdominal sepsis management."
+    ]
+  },
+  {
+    "name": "Dr. Deepak B Gowda",
+    "qual": "MBBS, MS (General Surgery) (JIPMER), MCh Surgical Gastroenterology (GB Pant, New Delhi), DNB (General Surgery), FMAS, MNAMS",
+    "designation": "Consultant Surgical Gastroenterologist, GI Oncologist & Advanced Laparoscopy Surgeon",
+    "department": "Surgical Gastroenterology",
+    "speciality": "Surgical Gastroeneterology",
+    "headline": "Dr. Deepak B Gowda – Surgical Gastroenterologist & GI Onco Surgeon in Mysuru",
+    "experience": "14+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Tue, Thu, Sat: 11:00 AM - 3:00 PM",
+    "image": "assets/dr-deepak-b-gowda.jpg",
+    "initials": "DG",
+    "about": [
+      "Dr. Deepak B Gowda is a super-specialist surgical gastroenterologist and GI onco-surgeon trained at premier national institutes including JIPMER and GB Pant Hospital, New Delhi.",
+      "Holds MCh in Surgical Gastroenterology, DNB in General Surgery and advanced fellowships in Minimal Access Surgery.",
+      "Specializes in gastrointestinal oncology, liver resections, pancreatic surgery, advanced laparoscopy and multi-visceral resections."
+    ],
+    "expBullets": [
+      "Whipple's pancreaticoduodenectomy, distal pancreatectomy and complex hepatic resections.",
+      "Minimally invasive laparoscopic colorectal cancer surgery and radical gastrectomy.",
+      "Management of chronic pancreatitis, bile duct injuries and portal hypertension surgeries.",
+      "Extensive academic research and clinical publications in national and international surgical journals."
+    ]
+  },
+  {
+    "name": "Dr Lokesh H M",
+    "qual": "MBBS, MS (General Surgery), MCh (Surgical Gastroenterology)",
+    "designation": "Consultant Surgical Gastroenterologist",
+    "department": "Surgical Gastroenterology",
+    "speciality": "Surgical Gastroeneterology",
+    "headline": "Dr Lokesh H M – Consultant Surgical Gastroenterologist & HPB Surgeon in Mysuru",
+    "experience": "10+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon, Wed, Fri: 12:00 PM - 4:00 PM",
+    "image": "assets/dr-lokesh-h-m.jpg",
+    "initials": "LH",
+    "about": [
+      "Dr Lokesh H M is a dedicated super-specialist surgical gastroenterologist holding an MCh in Surgical Gastroenterology.",
+      "Expert in surgical management of diseases of the esophagus, stomach, liver, gallbladder, bile ducts, pancreas and intestines.",
+      "Committed to precision minimal access surgical interventions and optimal oncological clearance."
+    ],
+    "expBullets": [
+      "Surgical management of gallstone disease, choledochal cyst excision and biliary stricture repair.",
+      "Colorectal surgery for diverticular disease, ulcerative colitis and GI malignancies.",
+      "Laparoscopic GI oncology resections and complex emergency abdominal explorations."
+    ]
+  },
+  {
+    "name": "Dr. Thibbe Gowda C D",
+    "qual": "MBBS, MD (Paediatrics)",
+    "designation": "Chief Consultant Paediatrician",
+    "department": "Paediatrics",
+    "speciality": "Paediatrician",
+    "headline": "Dr. Thibbe Gowda C D – Chief Consultant Paediatrician & Child Health Specialist in Mysuru",
+    "experience": "25+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 9:30 AM - 1:30 PM & 5:30 PM - 8:30 PM",
+    "image": "assets/dr-thibbe-gowda-c-d.jpg",
+    "initials": "TG",
+    "about": [
+      "Dr. Thibbe Gowda C D is a beloved senior paediatrician with extensive clinical and academic expertise in Internal Medicine.",
+      "Leads the Paediatric and Neonatal Care department at Sulakshaa Hospital with profound expertise and reassuring clinical empathy.",
+      "Specializes in childhood infectious diseases, growth and developmental monitoring, pediatric asthma and newborn wellness.",
+      "Trusted by thousands of families across Southern Karnataka for clinical accuracy and compassionate care."
+    ],
+    "expBullets": [
+      "Hospital clinical leadership, patient care and outpatient diagnostics..",
+      "Expertise in neonatal stabilization, neonatal jaundice and childhood infectious illnesses.",
+      "Comprehensive vaccination schedule implementation according to Indian Academy of Pediatrics (IAP) guidelines.",
+      "Pediatric asthma management, allergic disorders and adolescent nutritional counseling."
+    ]
+  },
+  {
+    "name": "Dr. Akshatha P Deshpande",
+    "qual": "MBBS, DNB (Pediatrics)",
+    "designation": "Consultant Paediatrician",
+    "department": "Paediatrics",
+    "speciality": "Paediatrician",
+    "headline": "Dr. Akshatha P Deshpande – Consultant Paediatrician & Neonatal Specialist in Mysuru",
+    "experience": "9+ Years",
+    "languages": "English, Kannada, Hindi, Marathi",
+    "opd": "Mon - Sat: 10:00 AM - 2:00 PM",
+    "image": "assets/dr-akshatha-p-deshpande.jpg",
+    "initials": "AD",
+    "about": [
+      "Dr. Akshatha P Deshpande is a gentle, knowledgeable consultant paediatrician specializing in newborn care, child development and pediatric intensive care.",
+      "Trained at leading pediatric centers, with strong emphasis on proactive child health screening, pediatric allergy and nutritional guidance.",
+      "Passionate about early childhood milestone monitoring and comforting parents through clear communication."
+    ],
+    "expBullets": [
+      "Newborn care, well-baby clinics and premature infant developmental follow-up.",
+      "Management of pediatric respiratory infections, bronchiolitis, viral fevers and gastroenteritis.",
+      "Immunization counseling, pediatric allergy testing and childhood eczema management."
+    ]
+  },
+  {
+    "name": "Dr. Pallavi K",
+    "qual": "MBBS, DNB (Paediatrics)",
+    "designation": "Consultant Paediatrician",
+    "department": "Paediatrics",
+    "speciality": "Paediatrician",
+    "headline": "Dr. Pallavi K – Consultant Paediatrician & Child Health Specialist in Mysuru",
+    "experience": "8+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 10:00 AM - 1:00 PM & 5:00 PM - 7:30 PM",
+    "image": "assets/dr-pallavi-k.jpg",
+    "initials": "PK",
+    "about": [
+      "Dr. Pallavi K is a dedicated consultant paediatrician specializing in comprehensive infant, child and adolescent healthcare at Sulakshaa Multi Speciality Hospital.",
+      "Expertise in neonatal care, routine and optional immunizations, acute pediatric illness management and early childhood growth and development.",
+      "Known for her compassionate, child-friendly approach and supportive guidance for parents on childhood nutrition, preventive health and wellness."
+    ],
+    "expBullets": [
+      "Comprehensive outpatient pediatric consultation and inpatient pediatric clinical management.",
+      "Newborn screening, neonatal monitoring, developmental milestones assessment and vaccination programs.",
+      "Management of childhood respiratory infections, pediatric allergies, fever disorders and gastrointestinal issues.",
+      "Active clinical participation in pediatric intensive care and emergency pediatric triage."
+    ]
+  },
+  {
+    "name": "Dr Keethiraj D B",
+    "qual": "MBBS, MD (General Medicine), DNB (General Medicine), DM (Neurology)",
+    "designation": "Consultant Neurologist",
+    "department": "Neurology",
+    "speciality": "Neurology",
+    "headline": "Dr Keethiraj D B – Consultant Neurologist & Stroke Specialist in Mysuru",
+    "experience": "11+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 11:00 AM - 3:00 PM",
+    "image": "assets/dr-keethiraj-d-b.jpg",
+    "initials": "KD",
+    "about": [
+      "Dr Keethiraj D B is a prominent super-specialist neurologist holding DM in Neurology, MD and DNB qualifications.",
+      "Specializes in acute stroke diagnosis and thrombolysis, epilepsy, movement disorders, neuro-infections and neurodegenerative illnesses.",
+      "Dedicated to cutting-edge clinical neurology, EEG/ENMG neuro-diagnostics and long-term neuro-rehabilitation.",
+      "Known for thorough clinical assessments, accurate localized diagnostics and compassionate patient care."
+    ],
+    "expBullets": [
+      "Emergency stroke care, thrombolytic therapy decision-making and stroke prevention protocols.",
+      "Diagnosis and management of intractable epilepsy, seizure disorders and status epilepticus.",
+      "Parkinson's disease, dystonia, tremor clinics and movement disorder therapeutics.",
+      "Neuropathy, Guillain-Barré syndrome, Myasthenia Gravis and chronic migraine therapies."
+    ]
+  },
+  {
+    "name": "Dr. Rajesh T S",
+    "qual": "MBBS, MS (General Surgery), MCh (Neurosurgery)",
+    "designation": "Consultant Neurosurgeon & Spine Surgeon",
+    "department": "Neurosurgery",
+    "speciality": "Neurosurgery",
+    "headline": "Dr. Rajesh T S – Consultant Neurosurgeon & Spine Surgeon in Mysuru",
+    "experience": "15+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Tue, Thu, Sat: 2:00 PM - 6:00 PM",
+    "image": "assets/dr-rajesh-t-s.jpg",
+    "initials": "RT",
+    "about": [
+      "Dr. Rajesh T S is an experienced neurosurgeon and spine specialist holding an MCh in Neurosurgery with dedicated clinical expertise.",
+      "Specializes in microscopic brain tumor surgery, head trauma, spinal cord decompression, disc herniations and minimally invasive spine surgery.",
+      "Leads advanced neuro-trauma stabilization and emergency cranial decompressive procedures at Sulakshaa Hospital."
+    ],
+    "expBullets": [
+      "Emergency craniotomy for traumatic brain injuries, extradural hematoma and subdural hemorrhage.",
+      "Microsurgical excision of brain and spinal cord tumors, meningiomas and schwannomas.",
+      "Lumbar and cervical microdiscectomy, spinal fusion and spondylolisthesis fixation.",
+      "Ventricular shunting for hydrocephalus and peripheral nerve surgical decompressions."
+    ]
+  },
+  {
+    "name": "Dr. Girish T D",
+    "qual": "MBBS, MS (General Surgery), DNB (Urology)",
+    "designation": "Consultant Urologist",
+    "department": "Urology",
+    "speciality": "Urology",
+    "headline": "Dr. Girish T D – Consultant Urologist, Andrologist & Endourologist in Mysuru",
+    "experience": "13+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon, Wed, Fri: 3:00 PM - 7:00 PM",
+    "image": "assets/dr-girish-t-d.jpg",
+    "initials": "GD",
+    "about": [
+      "Dr. Girish T D is an expert consultant urologist and endourologist with extensive clinical and academic expertise in Internal Medicine.",
+      "Specializes in endourology for kidney stones, laser prostate surgery (TURP/HoLEP), reconstructive urology and male infertility.",
+      "Dedicated to minimally invasive urological procedures that offer rapid recovery, reduced hospital stay and low recurrence rates."
+    ],
+    "expBullets": [
+      "Laser lithotripsy for complex kidney and ureteral stones (PCNL, Mini-PCNL, URS, RIRS).",
+      "Transurethral resection of the prostate (TURP) and medical management of benign prostatic hyperplasia (BPH).",
+      "Uro-oncological surgeries for bladder and kidney tumors.",
+      "Evaluation and treatment of male sexual dysfunction, stricture urethra and recurrent urinary infections."
+    ]
+  },
+  {
+    "name": "Dr. Kiran P K",
+    "qual": "MBBS, MD (General Medicine), DNB (Medical Oncology)",
+    "designation": "Consultant Medical Oncologist",
+    "department": "Medical Oncology",
+    "speciality": "Medical Oncology",
+    "headline": "Dr. Kiran P K – Consultant Medical Oncologist & Cancer Care Specialist in Mysuru",
+    "experience": "10+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 10:00 AM - 2:00 PM",
+    "image": "assets/dr-kiran-p-k.jpg",
+    "initials": "KP",
+    "about": [
+      "Dr. Kiran P K is a skilled medical oncologist specializing in comprehensive systemic cancer therapy, immunotherapy and targeted molecular oncology.",
+      "Holds DNB in Medical Oncology with intensive clinical training in solid tumors and hematological malignancies.",
+      "Passionate about personalized cancer care protocols, evidence-based chemotherapy and holistic supportive palliative support."
+    ],
+    "expBullets": [
+      "Administration and supervision of intravenous chemotherapy, immunotherapy and targeted therapy regimens.",
+      "Specialist in breast cancer, lung cancer, gastrointestinal malignancies and gynecological cancers.",
+      "Hematological malignancy management including lymphoma and multiple myeloma.",
+      "Cancer symptom management, pain control and patient and family counseling."
+    ]
+  },
+  {
+    "name": "Dr. Narendra Kumar M S",
+    "qual": "MBBS, DPM (NIMHANS), DNB (Psychiatry), PGDMLE",
+    "designation": "Consultant Psychiatrist",
+    "department": "Psychiatry",
+    "speciality": "Psychiarty",
+    "headline": "Dr. Narendra Kumar M S – Consultant Psychiatrist & Behavioral Medicine Specialist in Mysuru",
+    "experience": "14+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 3:00 PM - 6:30 PM",
+    "image": "assets/dr-narendra-kumar-m-s.jpg",
+    "initials": "NK",
+    "about": [
+      "Dr. Narendra Kumar M S is a distinguished psychiatrist trained at the prestigious National Institute of Mental Health and Neurosciences (NIMHANS), Bengaluru.",
+      "Holds DPM (NIMHANS), DNB in Psychiatry and a Postgraduate Diploma in Medical Law & Ethics (PGDMLE).",
+      "Specializes in mood disorders, clinical depression, anxiety neurosis, obsessive-compulsive disorder and adult de-addiction.",
+      "Advocates strongly for empathetic, destigmatized psychiatric care and integrative biopsychosocial wellness."
+    ],
+    "expBullets": [
+      "Hospital clinical leadership, patient care and outpatient diagnostics..",
+      "Treatment of major depressive disorder, bipolar affective disorder, panic attacks and severe OCD.",
+      "De-addiction programs for alcohol, nicotine and substance dependence with relapse prevention counseling.",
+      "Geriatric psychiatric care, dementia-related behavioral support and stress resilience mentoring."
+    ]
+  },
+  {
+    "name": "Dr Madhav D",
+    "qual": "MBBS, DLO (OTO-Rhino-Laryngology), MS (OTO-Rhino-Laryngology)",
+    "designation": "Consultant OTO-Rhino-Laryngologist (ENT Specialist)",
+    "department": "OTO-Rhino-Laryngology (ENT)",
+    "speciality": "OTO-RHINO-Laryngology",
+    "headline": "Dr Madhav D – Consultant ENT Specialist & Head & Neck Surgeon in Mysuru",
+    "experience": "16+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 10:00 AM - 1:00 PM & 5:00 PM - 7:30 PM",
+    "image": "assets/dr-madhav-d.jpg",
+    "initials": "MD",
+    "about": [
+      "Dr Madhav D is a senior consultant ENT surgeon with extensive clinical and academic expertise in Internal Medicine.",
+      "Holds MS and DLO in OTO-Rhino-Laryngology, specializing in endoscopic sinus surgery, tympanoplasty, vertigo management and micro-laryngeal surgery.",
+      "Committed to preserving auditory, nasal and vocal health through advanced diagnostic and microscopic surgical interventions."
+    ],
+    "expBullets": [
+      "Functional Endoscopic Sinus Surgery (FESS) for chronic sinusitis and nasal polyposis.",
+      "Microscopic ear surgery: tympanoplasty, mastoidectomy and stapedotomy for hearing restoration.",
+      "Micro-laryngeal surgery for vocal cord polyps, nodules and hoarseness of voice.",
+      "Comprehensive evaluation of vertigo, tinnitus, snoring and obstructive sleep apnea (OSA)."
+    ]
+  },
+  {
+    "name": "Dr. Nishanth R K",
+    "qual": "MBBS, DMRD (Radiologist)",
+    "designation": "Consultant Radiologist",
+    "department": "Radiology",
+    "speciality": "Radiologist",
+    "headline": "Dr. Nishanth R K – Consultant Radiologist & Diagnostic Imaging Specialist in Mysuru",
+    "experience": "9+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 9:00 AM - 5:00 PM",
+    "image": "assets/dr-nishanth-r-k.jpg",
+    "initials": "NR",
+    "about": [
+      "Dr. Nishanth R K is a consultant radiologist providing diagnostic precision across ultrasound, computed tomography (CT), X-ray and Doppler imaging.",
+      "Specializes in abdominal imaging, emergency trauma radiology, obstetrical Doppler scans and musculoskeletal ultrasonography.",
+      "Ensures rapid, highly accurate reporting to support immediate medical and surgical clinical decision-making."
+    ],
+    "expBullets": [
+      "High-resolution Ultrasonography (USG), Whole Abdomen, Pelvis and Superficial small parts scans.",
+      "Obstetric anomaly scans, 3D/4D ultrasound and feto-maternal Doppler assessments.",
+      "Multi-detector Computed Tomography (CT) scan interpretation for acute trauma, stroke and abdominal emergencies.",
+      "USG-guided diagnostic fine-needle aspirations and therapeutic fluid collections."
+    ]
+  },
+  {
+    "name": "Dr. Shashidhar",
+    "qual": "MBBS, MD (Pathology), MBA (HCM)",
+    "designation": "Senior Consultant Pathologist & Lab Director",
+    "department": "Pathology",
+    "speciality": "Pathology",
+    "headline": "Dr. Shashidhar – Senior Consultant Pathologist & Laboratory Director in Mysuru",
+    "experience": "18+ Years",
+    "languages": "English, Kannada, Hindi",
+    "opd": "Mon - Sat: 9:00 AM - 4:00 PM",
+    "image": "assets/dr-shashidhar.jpg",
+    "initials": "DS",
+    "about": [
+      "Dr. Shashidhar is a senior consultant pathologist and healthcare management specialist with extensive clinical and academic expertise in Internal Medicine.",
+      "Heads the central diagnostic pathology laboratory at Sulakshaa Hospital, overseeing histopathology, cytopathology, hematology and clinical biochemistry.",
+      "Committed to rigorous external quality assurance, automated diagnostic accuracy and rapid critical value reporting."
+    ],
+    "expBullets": [
+      "Expert histopathological evaluation of surgical biopsy specimens, cancer resections and frozen sections.",
+      "Fine Needle Aspiration Cytology (FNAC) and exfoliative cytology for early malignancy screening.",
+      "Supervision of fully automated hematology, clinical pathology and blood bank transfusion cross-matching.",
+      "Quality assurance certifications, ISO lab management and continuous clinical audit protocols."
+    ]
+  }
+];
+
+    function initDoctorDetails() {
+      const params = new URLSearchParams(window.location.search);
+      const queryName = params.get('doctor') || params.get('doc') || params.get('name');
+
+      let currentDoc = doctorsDB[0]; // Default: Dr. Laxme Gowda
+      if (queryName) {
+        const cleanQuery = queryName.toLowerCase().replace(/^(dr.?|surg lt cdr (dr))s*/i, '').trim();
+        const found = doctorsDB.find(d => {
+          const cleanName = d.name.toLowerCase().replace(/^(dr.?|surg lt cdr (dr))s*/i, '').trim();
+          return cleanName.includes(cleanQuery) || cleanQuery.includes(cleanName) || d.name.toLowerCase().includes(queryName.toLowerCase());
+        });
+        if (found) currentDoc = found;
+      }
+
+      // Update page title & breadcrumbs
+      document.getElementById('pageTitle').textContent = currentDoc.name + ' - Profile | Sulakshaa Multi Speciality Hospital';
+      const breadcrumb = document.getElementById('breadcrumbDocName');
+      if (breadcrumb) breadcrumb.textContent = currentDoc.name;
+
+      // Hero Elements
+      document.getElementById('docHeroName').textContent = currentDoc.name;
+      document.getElementById('docHeroQual').textContent = currentDoc.qual;
+      document.getElementById('docHeroDesig').textContent = currentDoc.designation;
+      document.getElementById('docHeroDept').textContent = currentDoc.department;
+
+      // Doctor Image / Portrait Frame
+      const imgContainer = document.getElementById('docHeroImgContainer');
+      if (currentDoc.image) {
+        imgContainer.innerHTML = '<img id="docHeroImg" src="' + currentDoc.image + '" alt="' + currentDoc.name + '">';
+      } else {
+        imgContainer.innerHTML = 
+          '<div class="doc-hero-avatar-fallback">' +
+            '<div class="initials-circle">' + (currentDoc.initials || 'SH') + '</div>' +
+            '<div class="spec-title">' + currentDoc.department + '</div>' +
+            '<p style="font-size: 0.88rem; opacity: 0.85; margin: 0;">Sulakshaa Multi Speciality Hospital</p>' +
+          '</div>';
+      }
+
+      // Action links
+      const bookUrl = 'contact.html?doctor=' + encodeURIComponent(currentDoc.name) + '&dept=' + encodeURIComponent(currentDoc.department) + '#appointmentEnquiryContainer';
+      document.getElementById('docHeroAptBtn').href = bookUrl;
+      const sidebarBookBtn = document.getElementById('docSidebarBookBtn');
+      if (sidebarBookBtn) sidebarBookBtn.href = bookUrl;
+
+      // Sidebar info
+      const sidebarDept = document.getElementById('docSidebarDept');
+      if (sidebarDept) sidebarDept.textContent = currentDoc.department;
+
+      // Body Elements
+      document.getElementById('docHeadline').textContent = currentDoc.headline;
+
+      const aboutList = document.getElementById('docAboutList');
+      aboutList.innerHTML = '';
+      if (currentDoc.about && currentDoc.about.length > 0) {
+        currentDoc.about.forEach(item => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          aboutList.appendChild(li);
+        });
+      }
+
+      const expList = document.getElementById('docExpList');
+      expList.innerHTML = '';
+      if (currentDoc.expBullets && currentDoc.expBullets.length > 0) {
+        currentDoc.expBullets.forEach(item => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          expList.appendChild(li);
+        });
+      }
+
+      const yearSpan = document.getElementById('currentYear');
+      if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initDoctorDetails);
+  </script>
+  <script src="script.js?v=37"></script>
+  <script src="navigation.js"></script>
+</body>
+</html>

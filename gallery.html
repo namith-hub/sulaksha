@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Infrastructure &amp; Campus Gallery | Sulakshaa Multi Speciality Hospital, Mysuru</title>
+  
+  <meta name="description" content="View photos and visual tour of Sulakshaa Multi Speciality Hospital in Mysuru, featuring modern inpatient wings, 24/7 emergency trauma, sterile OT suites, OPD waiting lounge and advanced diagnostic labs.">
+  <meta name="keywords" content="Sulakshaa hospital gallery, hospital photos mysuru, hospital tour, operation theatre photos, ICU photos mysuru, OPD lounge">
+  <meta name="author" content="Sulakshaa Multi Speciality Hospital">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/sulakshaa-logo.png?v=2">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=45">
+
+  <style>
+    /* Dedicated Gallery Page Styles */
+    .gallery-page-hero {
+      background: linear-gradient(135deg, #071948 0%, #0B2568 55%, #004D99 100%);
+      color: #FFFFFF;
+      padding: clamp(3rem, 6vw, 4.5rem) 0 clamp(2.5rem, 5vw, 3.5rem);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gallery-page-hero::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      right: -10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(0, 136, 209, 0.25) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .gallery-page-hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .gallery-breadcrumbs {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .gallery-breadcrumbs a {
+      color: #7CD4FD;
+      text-decoration: none;
+      transition: color 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .gallery-breadcrumbs a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    .gallery-breadcrumbs span.current {
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .gallery-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #8DEBBA;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 50px;
+      margin-bottom: 1rem;
+      backdrop-filter: blur(8px);
+    }
+
+    .gallery-hero-title {
+      font-family: var(--font-heading, 'Poppins', sans-serif);
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: #FFFFFF;
+      margin-bottom: 1rem;
+    }
+
+    .gallery-hero-subtitle {
+      font-size: clamp(1rem, 1.8vw, 1.15rem);
+      color: rgba(255, 255, 255, 0.85);
+      max-width: 780px;
+      line-height: 1.6;
+    }
+
+    /* Gallery Filter Categories */
+    .gallery-main-section {
+      padding: clamp(3rem, 5vw, 4.5rem) 0;
+      background-color: var(--soft-background, #F8FAFC);
+    }
+
+    .gallery-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .gallery-filter-btn {
+      padding: 0.6rem 1.25rem;
+      border-radius: 50px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border: 1px solid #D7E5F2;
+      background: #FFFFFF;
+      color: #0B2568;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .gallery-filter-btn:hover {
+      background: #EBF3FC;
+      border-color: #0088D1;
+      color: #0088D1;
+    }
+
+    .gallery-filter-btn.active {
+      background: #0B2568;
+      border-color: #0B2568;
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(11, 37, 104, 0.2);
+    }
+
+    /* High Quality Responsive Gallery Grid (Mobile, Tablet, Laptop) */
+    .gallery-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      justify-content: center;
+      margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+      padding: 0.25rem 0.5rem;
+    }
+
+    @media (max-width: 640px) {
+      .gallery-filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        justify-content: flex-start;
+        padding-bottom: 0.5rem;
+      }
+      .gallery-filter-bar::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    .gallery-filter-btn {
+      padding: clamp(0.45rem, 1.2vw, 0.6rem) clamp(0.95rem, 2vw, 1.35rem);
+      border-radius: 50px;
+      font-size: clamp(0.8rem, 1.1vw, 0.875rem);
+      font-weight: 600;
+      border: 1px solid #D7E5F2;
+      background: #FFFFFF;
+      color: #0B2568;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .gallery-filter-btn:hover {
+      background: #EBF3FC;
+      border-color: #0088D1;
+      color: #0088D1;
+    }
+
+    .gallery-filter-btn.active {
+      background: #0B2568;
+      border-color: #0B2568;
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(11, 37, 104, 0.25);
+    }
+
+    /* Laptop Grid (3 Columns) */
+    .gallery-page-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(1.25rem, 2.5vw, 1.85rem);
+      width: 100%;
+    }
+
+    /* Tablet Grid (2 Columns: 641px - 1024px) */
+    @media (min-width: 641px) and (max-width: 1024px) {
+      .gallery-page-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+      }
+    }
+
+    /* Mobile Grid (1 Column: <= 640px) */
+    @media (max-width: 640px) {
+      .gallery-page-grid {
+        grid-template-columns: 1fr;
+        gap: 1.15rem;
+      }
+    }
+
+    .gallery-card {
+      position: relative;
+      border-radius: clamp(12px, 2vw, 16px);
+      overflow: hidden;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      box-shadow: 0 4px 14px rgba(11, 37, 104, 0.06);
+      cursor: pointer;
+      aspect-ratio: 4 / 3;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .gallery-card {
+        aspect-ratio: 16 / 10;
+      }
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 30px rgba(11, 37, 104, 0.16);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.06);
+    }
+
+    /* Lightbox Modal */
+    .gallery-lightbox-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 15, 43, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 99999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .gallery-lightbox-modal.is-open {
+      display: flex;
+    }
+
+    .lightbox-content-box {
+      max-width: 900px;
+      width: 100%;
+      background: #FFFFFF;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      position: relative;
+      animation: modalZoomIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes modalZoomIn {
+      from { transform: scale(0.92); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .lightbox-img-wrap {
+      width: 100%;
+      max-height: 520px;
+      overflow: hidden;
+      background: #000000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-img-wrap img {
+      max-width: 100%;
+      max-height: 520px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lightbox-meta {
+      padding: 1.25rem 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #FFFFFF;
+      border-top: 1px solid #E2E8F0;
+    }
+
+    .lightbox-close-btn {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.2s ease;
+      z-index: 10;
+    }
+
+    .lightbox-close-btn:hover {
+      background: #E53935;
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Top Bar Above Header (Ref Image 2) in Sulakshaa Logo Color (#0B2568) -->
+  <div class="site-top-bar" id="siteTopBar">
+    <div class="container">
+      <div class="top-bar-location">
+        <i data-lucide="map-pin" class="icon-xs"></i>
+        <span>Mysuru, Karnataka</span>
+      </div>
+      <div class="top-bar-right">
+        <span class="top-bar-link">
+          <i data-lucide="phone" class="icon-xs"></i>
+          <span><a href="tel:08213525555" style="color:inherit;text-decoration:none;">0821-3525555</a> / <a href="tel:08213525544" style="color:inherit;text-decoration:none;">0821-3525544</a></span>
+        </span>
+        <a href="tel:+919535747478" class="top-bar-link">
+          <i data-lucide="phone-call" class="icon-xs"></i>
+          <span>9535747478</span>
+        </a>
+        <div class="top-bar-socials">
+          <a href="https://www.facebook.com/profile.php?id=61580257447423" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03.2-1.5 1.5-1.5H17.5V2.3A20.4 20.4 0 0 0 14.6 2C11.5 2 9.5 3.8 9.5 7.2v2.3H6.5v4h3v9.5h4.5V13.5z"/></svg></a>
+          <a href="https://www.instagram.com/sulakshaahospital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a>
+          <a href="https://www.youtube.com/@SulakshaaHospital" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- Hospital Brand Identity -->
+      <a href="index.html" class="brand-identity" aria-label="Sulakshaa Multi Speciality Hospital Homepage">
+        <img src="assets/sulakshaa-logo.png?v=2" alt="Sulakshaa Logo Icon" class="brand-logo" width="48" height="48">
+        <div class="brand-divider" aria-hidden="true"></div>
+        <div class="brand-text-container">
+          <span class="brand-hospital-title">Sulakshaa</span>
+          <span class="brand-hospital-type">Multi Speciality Hospital</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="index.html#overview" class="nav-link">About Us</a></li>
+                    <li class="nav-item nav-item-dropdown dept-mega-nav-item">
+            <a href="departments.html" class="nav-link nav-dropdown-toggle dept-dropdown-link" id="deptDropdownToggle" role="button" aria-expanded="false" aria-haspopup="true">
+              <span>Departments</span>
+              <i data-lucide="chevron-down" class="dropdown-chevron"></i>
+            </a>
+            <div class="dept-mega-dropdown" id="deptMegaMenu" role="menu" aria-label="Departments Dropdown">
+              <div class="dept-mega-container">
+                <!-- COLUMN 1: CENTRES OF EXCELLENCE -->
+                <div class="dept-mega-col dept-mega-col-excellence">
+                  <div class="dept-col-header">
+                    <span class="dept-col-title">Centres of Excellence</span>
+                  </div>
+                  <ul class="dept-mega-list excellence-list">
+                    <li>
+                      <a href="department-details.html?dept=cardiac-care" class="dept-mega-link">
+                        <i data-lucide="heart-pulse" class="dept-link-icon"></i>
+                        <span class="dept-link-text">Cardiology</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="department-details.html?dept=orthopedics" class="dept-mega-link">
+                        <i data-lucide="bone" class="dept-link-icon"></i>
+                        <span class="dept-link-text">Orthopaedics &amp; Joint Care</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="department-details.html?dept=gastroenterology" class="dept-mega-link">
+                        <i data-lucide="activity" class="dept-link-icon"></i>
+                        <span class="dept-link-text">Gastroenterology &amp; Hepatology</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="department-details.html?dept=neurology" class="dept-mega-link">
+                        <i data-lucide="brain" class="dept-link-icon"></i>
+                        <span class="dept-link-text">Neurology &amp; Brain Health</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="department-details.html?dept=nephrology" class="dept-mega-link">
+                        <i data-lucide="shield-plus" class="dept-link-icon"></i>
+                        <span class="dept-link-text">Nephrology &amp; Renal Care</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="department-details.html?dept=emergency" class="dept-mega-link">
+                        <i data-lucide="ambulance" class="dept-link-icon"></i>
+                        <span class="dept-link-text">Accident &amp; Emergency (24/7)</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- COLUMN 2: SPECIALITIES -->
+                <div class="dept-mega-col dept-mega-col-specialities">
+                  <div class="dept-col-header">
+                    <span class="dept-col-title">Specialities</span>
+                  </div>
+                  <div class="dept-specialities-grid">
+                    <ul class="dept-mega-list">
+                      <li><a href="department-details.html?dept=emergency" class="dept-mega-link"><span class="dept-link-text">Accident &amp; Emergency</span></a></li>
+                      <li><a href="department-details.html?dept=anaesthesiology" class="dept-mega-link"><span class="dept-link-text">Anaesthesiology &amp; Critical Care</span></a></li>
+                      <li><a href="department-details.html?dept=cardiac-care" class="dept-mega-link"><span class="dept-link-text">Cardiology</span></a></li>
+                      <li><a href="department-details.html?dept=gastroenterology" class="dept-mega-link"><span class="dept-link-text">Gastroenterology</span></a></li>
+                      <li><a href="department-details.html?dept=general-medicine" class="dept-mega-link"><span class="dept-link-text">General Medicine</span></a></li>
+                      <li><a href="department-details.html?dept=general-surgery" class="dept-mega-link"><span class="dept-link-text">General Surgery</span></a></li>
+                    </ul>
+                    <ul class="dept-mega-list">
+                      <li><a href="department-details.html?dept=maternity-care" class="dept-mega-link"><span class="dept-link-text">Obstetrics &amp; Gynaecology</span></a></li>
+                      <li><a href="department-details.html?dept=oncology" class="dept-mega-link"><span class="dept-link-text">Oncology</span></a></li>
+                      <li><a href="department-details.html?dept=orthopedics" class="dept-mega-link"><span class="dept-link-text">Orthopaedics</span></a></li>
+                      <li><a href="department-details.html?dept=paediatrics" class="dept-mega-link"><span class="dept-link-text">Paediatrics</span></a></li>
+                      <li><a href="department-details.html?dept=psychiatry" class="dept-mega-link"><span class="dept-link-text">Psychiatry</span></a></li>
+                      <li><a href="department-details.html?dept=pulmonology" class="dept-mega-link"><span class="dept-link-text">Pulmonology</span></a></li>
+                      <li><a href="department-details.html?dept=urology" class="dept-mega-link"><span class="dept-link-text">Urology</span></a></li>
+                      <li><a href="department-details.html?dept=nephrology" class="dept-mega-link"><span class="dept-link-text">Nephrology</span></a></li>
+                      <li><a href="department-details.html?dept=neurology" class="dept-mega-link"><span class="dept-link-text">Neurology</span></a></li>
+                    </ul>
+                  </div>
+                  <div class="dept-mega-footer">
+                    <a href="departments.html" class="dept-view-all-btn">
+                      <span>View All Departments</span>
+                      <i data-lucide="arrow-right" class="icon-xs"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item"><a href="doctors.html" class="nav-link">Doctors</a></li>
+          <li class="nav-item"><a href="facilities.html" class="nav-link">Facilities &amp; Services</a></li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></li>
+          <li class="nav-item"><a href="index.html#blog" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Action Buttons -->
+      <div class="header-actions">
+        <a href="tel:+919535747478" class="btn btn-outline-emergency" id="headerEmergencyBtn" aria-label="Call Hospital Emergency">
+          <i data-lucide="phone" class="icon-sm"></i>
+          <span class="btn-text">24/7 Emergency</span>
+        </a>
+        <a href="contact.html#appointmentEnquiryContainer" class="btn btn-primary" id="headerAppointmentBtn">
+          <i data-lucide="calendar-check" class="icon-sm"></i>
+          <span>Book Appointment</span>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNavMenu" aria-label="Toggle navigation menu">
+          <span class="hamburger-bar bar-1"></span>
+          <span class="hamburger-bar bar-2"></span>
+          <span class="hamburger-bar bar-3"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav-drawer" id="mobileNavMenu" aria-hidden="true">
+    <div class="mobile-nav-inner">
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-identity" aria-label="Sulakshaa Multi Speciality Hospital Homepage">
+          <img src="assets/sulakshaa-logo.png?v=2" alt="Sulakshaa Logo Icon" class="brand-logo" width="48" height="48">
+          <div class="brand-divider" aria-hidden="true"></div>
+          <div class="brand-text-container">
+            <span class="brand-hospital-title">Sulakshaa</span>
+            <span class="brand-hospital-type">Multi Speciality Hospital</span>
+          </div>
+        </a>
+        <button type="button" class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close navigation menu">
+          <i data-lucide="x" class="icon-md"></i>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li style="--nav-idx: 0;"><a href="index.html" class="mobile-nav-link">Home</a></li>
+        <li style="--nav-idx: 1;"><a href="index.html#overview" class="mobile-nav-link">About Us</a></li>
+                <li class="mobile-nav-item-dropdown" style="--nav-idx: 2;">
+          <div class="mobile-dropdown-header-wrap">
+            <a href="departments.html" class="mobile-nav-link">Departments</a>
+            <button type="button" class="mobile-dropdown-trigger" id="mobileDeptToggle" aria-expanded="false" aria-label="Toggle Departments">
+              <i data-lucide="chevron-down" class="mobile-dropdown-chevron"></i>
+            </button>
+          </div>
+          <div class="mobile-dept-dropdown-panel" id="mobileDeptPanel" aria-hidden="true">
+            <div class="mobile-dept-section">
+              <div class="mobile-dept-heading">Centres of Excellence</div>
+              <ul class="mobile-dept-list">
+                <li><a href="department-details.html?dept=cardiac-care" class="mobile-dept-link">Cardiology</a></li>
+                <li><a href="department-details.html?dept=orthopedics" class="mobile-dept-link">Orthopaedics &amp; Joint Care</a></li>
+                <li><a href="department-details.html?dept=gastroenterology" class="mobile-dept-link">Gastroenterology &amp; Hepatology</a></li>
+                <li><a href="department-details.html?dept=neurology" class="mobile-dept-link">Neurology &amp; Brain Health</a></li>
+                <li><a href="department-details.html?dept=nephrology" class="mobile-dept-link">Nephrology &amp; Renal Care</a></li>
+                <li><a href="department-details.html?dept=emergency" class="mobile-dept-link">Accident &amp; Emergency (24/7)</a></li>
+              </ul>
+            </div>
+            <div class="mobile-dept-section">
+              <div class="mobile-dept-heading">Specialities</div>
+              <ul class="mobile-dept-list">
+                <li><a href="department-details.html?dept=emergency" class="mobile-dept-link">Accident &amp; Emergency</a></li>
+                <li><a href="department-details.html?dept=anaesthesiology" class="mobile-dept-link">Anaesthesiology &amp; Critical Care</a></li>
+                <li><a href="department-details.html?dept=cardiac-care" class="mobile-dept-link">Cardiology</a></li>
+                <li><a href="department-details.html?dept=gastroenterology" class="mobile-dept-link">Gastroenterology</a></li>
+                <li><a href="department-details.html?dept=general-medicine" class="mobile-dept-link">General Medicine</a></li>
+                <li><a href="department-details.html?dept=general-surgery" class="mobile-dept-link">General Surgery</a></li>
+                <li><a href="department-details.html?dept=maternity-care" class="mobile-dept-link">Obstetrics &amp; Gynaecology</a></li>
+                <li><a href="department-details.html?dept=oncology" class="mobile-dept-link">Oncology</a></li>
+                <li><a href="department-details.html?dept=orthopedics" class="mobile-dept-link">Orthopaedics</a></li>
+                <li><a href="department-details.html?dept=paediatrics" class="mobile-dept-link">Paediatrics</a></li>
+                <li><a href="department-details.html?dept=psychiatry" class="mobile-dept-link">Psychiatry</a></li>
+                <li><a href="department-details.html?dept=pulmonology" class="mobile-dept-link">Pulmonology</a></li>
+                <li><a href="department-details.html?dept=urology" class="mobile-dept-link">Urology</a></li>
+                <li><a href="department-details.html?dept=nephrology" class="mobile-dept-link">Nephrology</a></li>
+                <li><a href="department-details.html?dept=neurology" class="mobile-dept-link">Neurology</a></li>
+              </ul>
+              <a href="departments.html" class="mobile-dept-view-all">View All Departments &rarr;</a>
+            </div>
+          </div>
+        </li>
+        <li style="--nav-idx: 3;"><a href="doctors.html" class="mobile-nav-link">Doctors</a></li>
+        <li style="--nav-idx: 4;"><a href="facilities.html" class="mobile-nav-link">Facilities &amp; Services</a></li>
+        <li style="--nav-idx: 5;"><a href="gallery.html" class="mobile-nav-link active">Gallery</a></li>
+        <li style="--nav-idx: 6;"><a href="index.html#blog" class="mobile-nav-link">Blog</a></li>
+        <li style="--nav-idx: 7;"><a href="index.html#contact" class="mobile-nav-link">Contact Us</a></li>
+      </ul>
+      <div class="mobile-drawer-cta">
+        <a href="contact.html#appointmentEnquiryContainer" class="btn btn-primary btn-block mobile-drawer-btn">
+          <i data-lucide="calendar" class="icon-sm"></i> Book an Appointment
+        </a>
+        <a href="tel:+919535747478" class="btn btn-emergency btn-block mobile-drawer-btn">
+          <i data-lucide="phone-call" class="icon-sm"></i> Call Emergency (24/7)
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" aria-hidden="true"></div>
+
+  <!-- Gallery Hero Section -->
+  <section class="gallery-page-hero">
+    <div class="container">
+      <nav class="gallery-breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html"><i data-lucide="home" class="icon-xs"></i> Home</a>
+        <i data-lucide="chevron-right" class="icon-xs"></i>
+        <span class="current">Hospital Gallery</span>
+      </nav>
+      
+      <div class="gallery-hero-badge">
+        <i data-lucide="camera" class="icon-xs"></i> Visual Infrastructure Tour
+      </div>
+      <h1 class="gallery-hero-title">Hospital Infrastructure &amp; Campus Gallery</h1>
+      <p class="gallery-hero-subtitle">
+        A photographic glimpse inside Sulakshaa Multi Speciality Hospital in Mysuru — exploring our modern clinical wings, comfortable outpatient lounges, diagnostics suites, sterile operation theatres and round-the-clock emergency care.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Gallery Grid -->
+  <main class="gallery-main-section" id="main-content">
+    <div class="container">
+      
+      <!-- Category Filter Buttons -->
+      <div class="gallery-filter-bar" role="tablist" aria-label="Filter gallery by category">
+        <button type="button" class="gallery-filter-btn active" data-filter="all">
+          <i data-lucide="layers" class="icon-xs"></i> All
+        </button>
+        <button type="button" class="gallery-filter-btn" data-filter="hospital">
+          <i data-lucide="building-2" class="icon-xs"></i> Hospital
+        </button>
+        <button type="button" class="gallery-filter-btn" data-filter="events">
+          <i data-lucide="calendar" class="icon-xs"></i> Events
+        </button>
+        <button type="button" class="gallery-filter-btn" data-filter="infrastructure">
+          <i data-lucide="building" class="icon-xs"></i> Infrastructure
+        </button>
+        <button type="button" class="gallery-filter-btn" data-filter="equipment">
+          <i data-lucide="cpu" class="icon-xs"></i> Equipment
+        </button>
+        <button type="button" class="gallery-filter-btn" data-filter="camp">
+          <i data-lucide="heart-handshake" class="icon-xs"></i> Camp
+        </button>
+      </div>
+
+      <div class="gallery-page-grid" id="galleryGrid">
+
+        <!-- 1. Hospital Campus & Building Exterior Facade -->
+        <div class="gallery-card" data-category="hospital infrastructure" tabindex="0" role="button" aria-label="Sulakshaa Multi Speciality Hospital Campus &amp; Building Facade" data-full="assets/sulakshaa-building-exterior.jpg" data-title="Sulakshaa Multi Speciality Hospital — Main Campus" data-sub="Modern multispeciality healthcare facility with 24/7 casualty emergency and advanced diagnostics in Mysuru">
+          <img src="assets/sulakshaa-building-exterior.jpg" alt="Sulakshaa Multi Speciality Hospital Building Facade in Mysuru" loading="lazy">
+        </div>
+
+        <!-- 2. Hospital Main Reception & Help Desk -->
+        <div class="gallery-card" data-category="hospital infrastructure" tabindex="0" role="button" aria-label="Hospital Main Reception &amp; Help Desk" data-full="assets/gallery-reception-lobby.jpg?v=2" data-title="Hospital Main Reception &amp; Help Desk" data-sub="Welcoming patient admission counter, billing lobby &amp; 24/7 care coordination desk">
+          <img src="assets/gallery-reception-lobby.jpg?v=2" alt="Sulakshaa Multi Speciality Hospital Main Reception &amp; Help Desk" loading="lazy">
+        </div>
+
+        <!-- 3. Sulakshaa Pharma 24/7 In-House Pharmacy -->
+        <div class="gallery-card" data-category="hospital infrastructure" tabindex="0" role="button" aria-label="Sulakshaa Pharma 24/7 In-House Chemist" data-full="assets/gallery-sulakshaa-pharma.jpg?v=2" data-title="Sulakshaa Pharma — 24/7 In-House Pharmacy" data-sub="Fully stocked round-the-clock hospital pharmacy with critical medications &amp; surgical supplies">
+          <img src="assets/gallery-sulakshaa-pharma.jpg?v=2" alt="Sulakshaa Pharma 24/7 In-House Pharmacy Storefront" loading="lazy">
+        </div>
+
+        <!-- 4. Daycare & Clinical Recovery Ward -->
+        <div class="gallery-card" data-category="infrastructure" tabindex="0" role="button" aria-label="Daycare &amp; Clinical Recovery Ward" data-full="assets/gallery-daycare-recovery-ward.jpg" data-title="Daycare &amp; Clinical Recovery Ward" data-sub="Hygienic, naturally lit observation bays with mobile recovery beds &amp; continuous vital monitoring">
+          <img src="assets/gallery-daycare-recovery-ward.jpg" alt="Sulakshaa Hospital Daycare &amp; Clinical Recovery Ward" loading="lazy">
+        </div>
+
+        <!-- 5. Endoscopy & Advanced Procedure Suite -->
+        <div class="gallery-card" data-category="equipment infrastructure" tabindex="0" role="button" aria-label="Endoscopy &amp; Advanced Procedure Suite" data-full="assets/gallery-endoscopy-procedure-suite.jpg" data-title="Endoscopy &amp; Advanced Procedure Suite" data-sub="High-definition endoscopic tower, precision surgical display &amp; dedicated procedure recovery bed">
+          <img src="assets/gallery-endoscopy-procedure-suite.jpg" alt="Sulakshaa Hospital Endoscopy and Advanced Procedure Suite" loading="lazy">
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Lightbox Preview Modal -->
+  <div class="gallery-lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Photo Preview">
+    <div class="lightbox-content-box">
+      <button type="button" class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Close photo preview">
+        <i data-lucide="x" class="icon-sm"></i>
+      </button>
+      <div class="lightbox-img-wrap">
+        <img src="" alt="" id="lightboxImg">
+      </div>
+      <div class="lightbox-meta">
+        <div>
+          <h3 id="lightboxTitle" style="font-size: 1.15rem; color: #0B2568; margin-bottom: 0.25rem;"></h3>
+          <p id="lightboxSub" style="font-size: 0.85rem; color: #556B88; margin: 0;"></p>
+        </div>
+        <a href="facilities.html" class="btn btn-outline btn-sm">
+          <i data-lucide="arrow-right" class="icon-xs"></i> View Facilities
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Standard Footer -->
+  <!-- ==========================================================================
+     Sulakshaa Multi Speciality Hospital - Shared Reusable Footer Component
+     Consistent across all website pages with responsive layout, 4 columns,
+     verified contact information, active social media links, and legal modal triggers.
+     ========================================================================== -->
+<footer class="site-footer" id="siteFooter">
+  <div class="container footer-container">
+    <div class="footer-top-grid">
+
+      <!-- Column 1: Hospital Brand Identity & About -->
+      <div class="footer-col footer-col-brand">
+        <a href="index.html#hero" class="footer-brand brand-identity footer-brand-badge" aria-label="Sulakshaa Multi Speciality Hospital Homepage">
+          <img src="assets/sulakshaa-logo.png?v=2" alt="Sulakshaa Logo Icon" class="brand-logo" width="48" height="48">
+          <div class="brand-divider" aria-hidden="true"></div>
+          <div class="brand-text-container">
+            <span class="brand-hospital-title">Sulakshaa</span>
+            <span class="brand-hospital-type">Multi Speciality Hospital</span>
+          </div>
+        </a>
+        <p class="footer-kannada-name">Sulakshaa Multi Speciality Hospital, Mysuru</p>
+        <p class="footer-mission">
+          Providing compassionate care, advanced medical specialities, precision diagnostics and dedicated patient support for Mysuru and surrounding regions.
+        </p>
+        <div class="footer-emergency-callout">
+          <i data-lucide="ambulance" class="icon-sm"></i>
+          <div>
+            <span>24/7 Casualty &amp; Chemist</span>
+            <strong>Open All 365 Days</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-nav">
+          <li><a href="index.html#hero"><i data-lucide="chevron-right" class="icon-xs"></i> Home</a></li>
+          <li><a href="about-details.html"><i data-lucide="chevron-right" class="icon-xs"></i> About Hospital</a></li>
+          <li><a href="departments.html"><i data-lucide="chevron-right" class="icon-xs"></i> Medical Specialities</a></li>
+          <li><a href="doctors.html"><i data-lucide="chevron-right" class="icon-xs"></i> Medical Team &amp; Specialists</a></li>
+          <li><a href="facilities.html"><i data-lucide="chevron-right" class="icon-xs"></i> Infrastructure &amp; Facilities</a></li>
+          <li><a href="gallery.html"><i data-lucide="chevron-right" class="icon-xs"></i> Hospital Gallery</a></li>
+          <li><a href="blog.html"><i data-lucide="chevron-right" class="icon-xs"></i> Health Articles &amp; Blog</a></li>
+          <li><a href="contact.html"><i data-lucide="chevron-right" class="icon-xs"></i> Contact &amp; Directions</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Medical Specialities / Departments -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Specialities</h3>
+        <ul class="footer-nav">
+          <li><a href="department-details.html?dept=emergency"><i data-lucide="chevron-right" class="icon-xs"></i> Accident &amp; Emergency</a></li>
+          <li><a href="department-details.html?dept=cardiac-care"><i data-lucide="chevron-right" class="icon-xs"></i> Cardiology</a></li>
+          <li><a href="department-details.html?dept=neurology"><i data-lucide="chevron-right" class="icon-xs"></i> Neuroscience</a></li>
+          <li><a href="department-details.html?dept=orthopedics"><i data-lucide="chevron-right" class="icon-xs"></i> Orthopaedics</a></li>
+          <li><a href="department-details.html?dept=paediatrics"><i data-lucide="chevron-right" class="icon-xs"></i> Paediatrics</a></li>
+          <li><a href="department-details.html?dept=maternity-care"><i data-lucide="chevron-right" class="icon-xs"></i> Obstetrics &amp; Gynaecology</a></li>
+          <li><a href="department-details.html?dept=gastroenterology"><i data-lucide="chevron-right" class="icon-xs"></i> Gastroenterology</a></li>
+          <li><a href="department-details.html?dept=nephrology"><i data-lucide="chevron-right" class="icon-xs"></i> Nephrology &amp; Urology</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact Information & Social Media -->
+      <div class="footer-col footer-col-contact">
+        <h3 class="footer-heading">Hospital Desk</h3>
+        <address class="footer-address">
+          <p>
+            <i data-lucide="map-pin" class="icon-xs"></i>
+            <span>Sulakshaa Multi Speciality Hospital, Mysuru, Karnataka, India</span>
+          </p>
+          <p>
+            <i data-lucide="phone" class="icon-xs"></i>
+            <span>Emergency: <a href="tel:+919535747478" class="footer-link">9535747478</a></span>
+          </p>
+          <p>
+            <i data-lucide="phone-call" class="icon-xs"></i>
+            <span>Reception: <a href="tel:08213525555" class="footer-link">0821-3525555</a> / <a href="tel:08213525544" class="footer-link">0821-3525544</a></span>
+          </p>
+          <p>
+            <i data-lucide="mail" class="icon-xs"></i>
+            <span>Email: <a href="mailto:reception@sulakshaamultispecialityhospital.com" class="footer-link">reception@sulakshaamultispecialityhospital.com</a></span>
+          </p>
+        </address>
+        <div class="footer-badge-item">
+          <i data-lucide="clock" class="icon-xs"></i>
+          <span>Emergency 24x7 | OPD Mon-Sat</span>
+        </div>
+        <div class="footer-socials" aria-label="Sulakshaa Hospital Social Media Links">
+          <a href="https://www.instagram.com/sulakshaahospital/" target="_blank" rel="noopener noreferrer" class="footer-social-link social-instagram" aria-label="Follow Sulakshaa Hospital on Instagram" title="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+          </a>
+          <a href="https://www.youtube.com/@SulakshaaHospital" target="_blank" rel="noopener noreferrer" class="footer-social-link social-youtube" aria-label="Subscribe to Sulakshaa Hospital on YouTube" title="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61580257447423" target="_blank" rel="noopener noreferrer" class="footer-social-link social-facebook" aria-label="Follow Sulakshaa Hospital on Facebook" title="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03.2-1.5 1.5-1.5H17.5V2.3A20.4 20.4 0 0 0 14.6 2C11.5 2 9.5 3.8 9.5 7.2v2.3H6.5v4h3v9.5h4.5V13.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer-bottom-bar">
+      <div class="footer-copyright">
+        <span>&copy; <span id="currentYear"></span> Sulakshaa Multi Speciality Hospital, Mysuru. All Rights Reserved.</span>
+        <span class="footer-credit">
+          <span class="footer-credit-sep">&bull;</span>
+          <a href="https://www.navabharathtechnologies.com/" target="_blank" rel="noopener noreferrer" class="footer-credit-link">Powered by Navabharath Technologies</a>
+        </span>
+      </div>
+      <div class="footer-legal-links">
+        <button type="button" class="legal-link-btn" id="openDisclaimerBtn">Medical Disclaimer</button>
+        <span class="legal-sep">&bull;</span>
+        <button type="button" class="legal-link-btn" id="openPrivacyBtn">Privacy Policy</button>
+        <span class="legal-sep">&bull;</span>
+        <button type="button" class="legal-link-btn" id="openTermsBtn">Terms of Use</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- Reusable Modal Dialog for Medical Disclaimer & Policies -->
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="modalTitle" class="modal-title">Medical Disclaimer</h3>
+        <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close dialog">
+          <i data-lucide="x" class="icon-sm"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Content injected dynamically via script.js or navigation.js -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modalOkBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Animated Back To Top Button with Scroll Progress -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Scroll back to top of page">
+    <svg class="progress-ring" width="46" height="46" viewBox="0 0 46 46">
+      <circle class="progress-ring-circle-bg" stroke="rgba(11, 37, 104, 0.12)" stroke-width="3" fill="transparent" r="20" cx="23" cy="23" />
+      <circle class="progress-ring-circle" id="progressRingCircle" stroke="var(--primary-blue)" stroke-width="3" stroke-dasharray="125.66" stroke-dashoffset="125.66" fill="transparent" r="20" cx="23" cy="23" stroke-linecap="round" />
+    </svg>
+    <i data-lucide="arrow-up" class="back-to-top-icon"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script>
+    // Initialize Lucide icons
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+
+    // Mobile Drawer Navigation Handler
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileClose = document.getElementById('mobileCloseBtn');
+    const mobileDrawer = document.getElementById('mobileNavMenu');
+    const mobileBackdrop = document.getElementById('mobileNavBackdrop');
+
+    function toggleMobileMenu(open) {
+      if (!mobileDrawer) return;
+      if (open) {
+        mobileDrawer.classList.add('is-open');
+        mobileDrawer.setAttribute('aria-hidden', 'false');
+        if (mobileBackdrop) mobileBackdrop.classList.add('is-active');
+        document.body.style.overflow = 'hidden';
+      } else {
+        mobileDrawer.classList.remove('is-open');
+        mobileDrawer.setAttribute('aria-hidden', 'true');
+        if (mobileBackdrop) mobileBackdrop.classList.remove('is-active');
+        document.body.style.overflow = '';
+      }
+    }
+
+    if (mobileBtn) mobileBtn.addEventListener('click', () => toggleMobileMenu(true));
+    if (mobileClose) mobileClose.addEventListener('click', () => toggleMobileMenu(false));
+    if (mobileBackdrop) mobileBackdrop.addEventListener('click', () => toggleMobileMenu(false));
+
+    // Gallery Category Filtering
+    const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+    const galleryCards = document.querySelectorAll('.gallery-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+
+        galleryCards.forEach(card => {
+          const categories = (card.getAttribute('data-category') || '').split(/\s+/);
+          if (filter === 'all' || categories.includes(filter)) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Lightbox Modal Logic
+    const lightbox = document.getElementById('lightboxModal');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxSub = document.getElementById('lightboxSub');
+    const lightboxClose = document.getElementById('lightboxCloseBtn');
+
+    galleryCards.forEach(card => {
+      const openCard = () => {
+        const fullImg = card.getAttribute('data-full');
+        const title = card.getAttribute('data-title');
+        const sub = card.getAttribute('data-sub');
+
+        lightboxImg.src = fullImg;
+        lightboxImg.alt = title;
+        lightboxTitle.textContent = title;
+        lightboxSub.textContent = sub;
+        lightbox.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      };
+
+      card.addEventListener('click', openCard);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openCard();
+        }
+      });
+    });
+
+    const closeLightbox = () => {
+      lightbox.classList.remove('is-open');
+      lightboxImg.src = '';
+      document.body.style.overflow = '';
+    };
+
+    if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+    if (lightbox) {
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('is-open')) {
+        closeLightbox();
+      }
+    });
+  </script>
+  <script src="navigation.js"></script>
+</body>
+</html>

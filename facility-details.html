@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facility Overview | Sulakshaa Multi Speciality Hospital, Mysuru</title>
+  
+  <meta name="description" content="Explore advanced medical infrastructure and specialized facilities at Sulakshaa Multi Speciality Hospital in Mysuru.">
+  <meta name="author" content="Sulakshaa Multi Speciality Hospital">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/sulakshaa-logo.png?v=2">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=45">
+
+  <style>
+    /* Facility Details Dedicated Page Styles */
+    .facility-detail-page {
+      background-color: var(--soft-background);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .facility-detail-main {
+      flex: 1;
+      padding-top: clamp(2rem, 3.5vw, 3rem);
+      padding-bottom: clamp(3rem, 5vw, 5rem);
+    }
+
+    .detail-breadcrumbs {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--secondary-text);
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .detail-breadcrumbs a {
+      color: var(--primary-blue);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .detail-breadcrumbs a:hover {
+      text-decoration: underline;
+    }
+
+    .detail-breadcrumbs span.current {
+      color: var(--primary-navy);
+      font-weight: 600;
+    }
+
+    .facility-detail-card {
+      background: #FFFFFF;
+      border: 1px solid var(--borders);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      margin-bottom: 2.5rem;
+    }
+
+    .facility-detail-header-bar {
+      padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.5rem, 3vw, 2.5rem) 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .facility-detail-category-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #DCFCE7;
+      color: #15803D;
+      border: 1px solid rgba(22, 163, 74, 0.25);
+      padding: 0.3rem 0.85rem;
+      border-radius: var(--radius-full);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .facility-detail-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 800;
+      color: var(--primary-navy);
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+
+    .facility-detail-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: clamp(1.75rem, 3vw, 2.75rem);
+      padding: clamp(1.5rem, 3vw, 2.5rem);
+      align-items: start;
+    }
+
+    .facility-detail-grid.no-image {
+      grid-template-columns: 1fr;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .facility-detail-grid.no-image .facility-detail-info {
+      width: 100%;
+    }
+
+    .facility-detail-grid.no-image .facility-features-checklist {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem 2rem;
+    }
+
+    @media (max-width: 640px) {
+      .facility-detail-grid.no-image .facility-features-checklist {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .facility-detail-media-wrap {
+      width: 100%;
+      height: clamp(260px, 32vw, 400px);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--borders);
+      background-color: var(--soft-background);
+    }
+
+    .facility-detail-media-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .facility-detail-media-wrap:hover img {
+      transform: scale(1.04);
+    }
+
+    .facility-detail-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .facility-detail-overview-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: 0.85rem;
+    }
+
+    .facility-detail-desc {
+      font-size: 0.95rem;
+      color: var(--secondary-text);
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+
+    .facility-detail-features-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary-blue);
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .facility-features-checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 2rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .facility-feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.90625rem;
+      color: var(--main-text);
+      font-weight: 500;
+    }
+
+    .facility-feature-item i,
+    .facility-feature-item svg {
+      color: #16A34A;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .facility-detail-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: auto;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* Facilities Quick Switcher Strip */
+    .facilities-quick-switcher {
+      background: #FFFFFF;
+      border: 1px solid var(--borders);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+    }
+
+    .switcher-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .switcher-title {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin: 0;
+    }
+
+    .switcher-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.85rem;
+    }
+
+    .switcher-link {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.75rem 0.95rem;
+      border: 1px solid var(--borders);
+      border-radius: var(--radius-md);
+      background: var(--soft-background);
+      text-decoration: none;
+      color: var(--primary-navy);
+      font-size: 0.825rem;
+      font-weight: 600;
+      transition: all var(--transition-fast);
+    }
+
+    .switcher-link:hover,
+    .switcher-link.active {
+      border-color: var(--primary-blue);
+      background: var(--light-blue);
+      color: var(--primary-blue);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .switcher-link i {
+      color: var(--primary-blue);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 991px) {
+      .facility-detail-grid {
+        grid-template-columns: 1fr;
+      }
+      .switcher-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .switcher-grid {
+        grid-template-columns: 1fr;
+      }
+      .facility-detail-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .facility-detail-actions .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+    /* Responsive Header & Action Buttons (Zero-overlap guarantee on all screens) */
+    .header-inner {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: clamp(0.5rem, 1.5vw, 1rem) !important;
+      width: 100% !important;
+    }
+
+    .brand-identity {
+      display: flex !important;
+      align-items: center !important;
+      flex-shrink: 0 !important;
+      min-width: 0 !important;
+    }
+
+    .header-actions {
+      display: flex !important;
+      align-items: center !important;
+      gap: 0.5rem !important;
+      flex-shrink: 0 !important;
+    }
+
+    .header-back-btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 0.35rem !important;
+      white-space: nowrap !important;
+      border-radius: 6px !important;
+      border: 1.5px solid #0B2568 !important;
+      color: #0B2568 !important;
+      background: transparent !important;
+      font-weight: 600 !important;
+      transition: all 0.2s ease !important;
+      text-decoration: none !important;
+    }
+
+    .header-back-btn:hover {
+      background-color: #0B2568 !important;
+      color: #FFFFFF !important;
+    }
+
+    @media (max-width: 768px) {
+      .header-back-btn {
+        padding: 0.4rem 0.65rem !important;
+        font-size: 0.8rem !important;
+      }
+      .header-back-text {
+        display: none !important;
+      }
+      .header-back-btn::after {
+        content: "Back" !important;
+        font-size: 0.8rem !important;
+        font-weight: 600 !important;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .header-actions {
+        gap: 0.35rem !important;
+      }
+      .header-back-btn {
+        padding: 0.38rem 0.55rem !important;
+        font-size: 0.78rem !important;
+        gap: 0.25rem !important;
+      }
+      .header-back-btn::after {
+        content: "Back" !important;
+        font-size: 0.78rem !important;
+        font-weight: 600 !important;
+      }
+      .header-actions #headerAppointmentBtn {
+        padding: 0.38rem 0.65rem !important;
+        font-size: 0.78rem !important;
+        gap: 0.25rem !important;
+        border-radius: 6px !important;
+      }
+      .header-actions #headerAppointmentBtn span {
+        font-size: 0 !important;
+      }
+      .header-actions #headerAppointmentBtn span::before {
+        content: "Book" !important;
+        font-size: 0.78rem !important;
+        font-weight: 600 !important;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .brand-logo {
+        height: 36px !important;
+        width: 36px !important;
+      }
+      .brand-divider {
+        height: 20px !important;
+        margin: 0 5px !important;
+      }
+      .brand-hospital-title {
+        font-size: 0.98rem !important;
+      }
+      .brand-hospital-type {
+        font-size: 0.48rem !important;
+      }
+      .header-back-btn {
+        width: 34px !important;
+        height: 34px !important;
+        padding: 0 !important;
+        justify-content: center !important;
+      }
+      .header-back-btn::after {
+        display: none !important;
+      }
+      .header-actions #headerAppointmentBtn {
+        width: 34px !important;
+        height: 34px !important;
+        padding: 0 !important;
+        justify-content: center !important;
+      }
+      .header-actions #headerAppointmentBtn span {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="facility-detail-page">
+
+  <!-- Top Bar Above Header (Ref Image 2) in Sulakshaa Logo Color (#0B2568) -->
+  <div class="site-top-bar" id="siteTopBar">
+    <div class="container">
+      <div class="top-bar-location">
+        <i data-lucide="map-pin" class="icon-xs"></i>
+        <span>Mysuru, Karnataka</span>
+      </div>
+      <div class="top-bar-right">
+        <span class="top-bar-link">
+          <i data-lucide="phone" class="icon-xs"></i>
+          <span><a href="tel:08213525555" style="color:inherit;text-decoration:none;">0821-3525555</a> / <a href="tel:08213525544" style="color:inherit;text-decoration:none;">0821-3525544</a></span>
+        </span>
+        <a href="tel:+919535747478" class="top-bar-link">
+          <i data-lucide="phone-call" class="icon-xs"></i>
+          <span>9535747478</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-identity" aria-label="Sulakshaa Multi Speciality Hospital Homepage">
+        <img src="assets/sulakshaa-logo.png?v=2" alt="Sulakshaa Logo Icon" class="brand-logo" width="48" height="48">
+        <div class="brand-divider" aria-hidden="true"></div>
+        <div class="brand-text-container">
+          <span class="brand-hospital-title">Sulakshaa</span>
+          <span class="brand-hospital-type">Multi Speciality Hospital</span>
+        </div>
+      </a>
+      
+      <div class="header-actions">
+        <a href="facilities.html" class="btn btn-outline btn-sm header-back-btn" aria-label="Back to Facilities">
+          <i data-lucide="arrow-left" class="icon-xs"></i> <span class="header-back-text">Back to Facilities</span>
+        </a>
+        <a href="contact.html#appointmentEnquiryContainer" class="btn btn-primary btn-sm" id="headerAppointmentBtn">
+          <i data-lucide="calendar-check" class="icon-xs"></i> <span>Book Appointment</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="facility-detail-main" id="mainContent">
+    <div class="container">
+      
+      <!-- Breadcrumbs -->
+      <nav class="detail-breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html"><i data-lucide="home" class="icon-xs"></i> Home</a>
+        <i data-lucide="chevron-right" class="icon-xs"></i>
+        <a href="facilities.html">Facilities &amp; Services</a>
+        <i data-lucide="chevron-right" class="icon-xs"></i>
+        <span class="current" id="breadcrumbFacilityName">Facility Overview</span>
+      </nav>
+
+      <!-- Facility Overview Card -->
+      <article class="facility-detail-card" id="facilityCardArea">
+        <header class="facility-detail-header-bar">
+          <span class="facility-detail-category-badge" id="facilityCategoryBadge">
+            <i data-lucide="shield-check" class="icon-xs"></i> 
+            <span id="facilityCategoryText">Emergency and Critical Care</span>
+          </span>
+          <h1 class="facility-detail-title" id="facilityTitle">24/7 Casualty &amp; Emergency Trauma Unit</h1>
+        </header>
+
+        <div class="facility-detail-grid" id="facilityGrid">
+          <!-- Facility Image on the Left / Top -->
+          <div class="facility-detail-media-wrap" id="facilityMediaWrap">
+            <img 
+              id="facilityImage" 
+              src="" 
+              alt="Sulakshaa Hospital Facility Photograph"
+              loading="eager"
+            >
+          </div>
+
+          <!-- Facility Description and Details on the Right -->
+          <div class="facility-detail-info">
+            <h2 class="facility-detail-overview-title">Clinical Scope &amp; Infrastructure Overview</h2>
+            <p class="facility-detail-desc" id="facilityDescription">
+              Immediate triage, resuscitation bays, point-of-care vital telemetry and on-duty emergency medical officers prepared 24 hours a day to manage acute emergencies. Direct corridor connection ensures rapid admission to intensive care and surgical suites.
+            </p>
+
+            <h3 class="facility-detail-features-title">
+              <i data-lucide="check-circle-2" class="icon-xs"></i> Key Confirmed Services &amp; Capabilities
+            </h3>
+            <ul class="facility-features-checklist" id="facilityFeaturesList">
+              <li class="facility-feature-item"><i data-lucide="check" class="icon-xs"></i> Zero-Wait Emergency Triage Protocol</li>
+              <li class="facility-feature-item"><i data-lucide="check" class="icon-xs"></i> Shock &amp; Acute Resuscitation Bays</li>
+              <li class="facility-feature-item"><i data-lucide="check" class="icon-xs"></i> Direct Rapid Corridor to OT &amp; ICU</li>
+              <li class="facility-feature-item"><i data-lucide="check" class="icon-xs"></i> 24/7 Trauma Specialists On-Duty</li>
+              <li class="facility-feature-item"><i data-lucide="check" class="icon-xs"></i> Bedside Multi-Parameter Vital Telemetry</li>
+            </ul>
+
+            <div class="facility-detail-actions">
+              <a href="contact.html#appointmentEnquiryContainer" class="btn btn-primary btn-lg shadow-lift">
+                <i data-lucide="calendar" class="icon-sm"></i>
+                <span>Book Appointment</span>
+              </a>
+              <a href="facilities.html" class="btn btn-outline btn-lg">
+                <i data-lucide="arrow-left" class="icon-sm"></i>
+                <span>Back to Facilities</span>
+              </a>
+              <a href="tel:+919535747478" class="btn btn-outline-emergency btn-lg" id="emergencyDirectBtn">
+                <i data-lucide="phone-call" class="icon-sm"></i>
+                <span>Call Helpline: 9535747478 / 0821-3525555</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- All Facilities Quick Switcher Strip -->
+      <section class="facilities-quick-switcher" aria-labelledby="switcherHeading">
+        <div class="switcher-header">
+          <h2 id="switcherHeading" class="switcher-title">Explore All Hospital Facilities</h2>
+          <a href="facilities.html" class="btn-link">View All Facilities &rarr;</a>
+        </div>
+        <div class="switcher-grid" id="switcherGrid">
+          <!-- Dynamically populated / links to ?id=... -->
+          <a href="facility-details.html?id=emergency-trauma" class="switcher-link" data-id="emergency-trauma">
+            <i data-lucide="shield-alert" class="icon-xs"></i>
+            <span>24/7 Casualty &amp; Trauma</span>
+          </a>
+          <a href="facility-details.html?id=radiology-imaging" class="switcher-link" data-id="radiology-imaging">
+            <i data-lucide="scan" class="icon-xs"></i>
+            <span>Diagnostic Imaging &amp; CT</span>
+          </a>
+          <a href="facility-details.html?id=clinical-laboratory" class="switcher-link" data-id="clinical-laboratory">
+            <i data-lucide="flask-conical" class="icon-xs"></i>
+            <span>Clinical Pathology Lab</span>
+          </a>
+          <a href="facility-details.html?id=intensive-care" class="switcher-link" data-id="intensive-care">
+            <i data-lucide="heart-pulse" class="icon-xs"></i>
+            <span>Intensive Care (ICU)</span>
+          </a>
+          <a href="facility-details.html?id=inpatient-recovery" class="switcher-link" data-id="inpatient-recovery">
+            <i data-lucide="bed" class="icon-xs"></i>
+            <span>Inpatient Rooms &amp; Suites</span>
+          </a>
+          <a href="facility-details.html?id=inhouse-pharmacy" class="switcher-link" data-id="inhouse-pharmacy">
+            <i data-lucide="store" class="icon-xs"></i>
+            <span>24/7 In-House Chemist</span>
+          </a>
+          <a href="facility-details.html?id=surgical-facilities" class="switcher-link" data-id="surgical-facilities">
+            <i data-lucide="activity" class="icon-xs"></i>
+            <span>Surgical Operation Theatres</span>
+          </a>
+          <a href="facility-details.html?id=outpatient-lounge" class="switcher-link" data-id="outpatient-lounge">
+            <i data-lucide="armchair" class="icon-xs"></i>
+            <span>OPD &amp; Patient Lounge</span>
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Hospital Footer -->
+  <!-- ==========================================================================
+     Sulakshaa Multi Speciality Hospital - Shared Reusable Footer Component
+     Consistent across all website pages with responsive layout, 4 columns,
+     verified contact information, active social media links, and legal modal triggers.
+     ========================================================================== -->
+<footer class="site-footer" id="siteFooter">
+  <div class="container footer-container">
+    <div class="footer-top-grid">
+
+      <!-- Column 1: Hospital Brand Identity & About -->
+      <div class="footer-col footer-col-brand">
+        <a href="index.html#hero" class="footer-brand brand-identity footer-brand-badge" aria-label="Sulakshaa Multi Speciality Hospital Homepage">
+          <img src="assets/sulakshaa-logo.png?v=2" alt="Sulakshaa Logo Icon" class="brand-logo" width="48" height="48">
+          <div class="brand-divider" aria-hidden="true"></div>
+          <div class="brand-text-container">
+            <span class="brand-hospital-title">Sulakshaa</span>
+            <span class="brand-hospital-type">Multi Speciality Hospital</span>
+          </div>
+        </a>
+        <p class="footer-kannada-name">Sulakshaa Multi Speciality Hospital, Mysuru</p>
+        <p class="footer-mission">
+          Providing compassionate care, advanced medical specialities, precision diagnostics and dedicated patient support for Mysuru and surrounding regions.
+        </p>
+        <div class="footer-emergency-callout">
+          <i data-lucide="ambulance" class="icon-sm"></i>
+          <div>
+            <span>24/7 Casualty &amp; Chemist</span>
+            <strong>Open All 365 Days</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-nav">
+          <li><a href="index.html#hero"><i data-lucide="chevron-right" class="icon-xs"></i> Home</a></li>
+          <li><a href="about-details.html"><i data-lucide="chevron-right" class="icon-xs"></i> About Hospital</a></li>
+          <li><a href="departments.html"><i data-lucide="chevron-right" class="icon-xs"></i> Medical Specialities</a></li>
+          <li><a href="doctors.html"><i data-lucide="chevron-right" class="icon-xs"></i> Medical Team &amp; Specialists</a></li>
+          <li><a href="facilities.html"><i data-lucide="chevron-right" class="icon-xs"></i> Infrastructure &amp; Facilities</a></li>
+          <li><a href="gallery.html"><i data-lucide="chevron-right" class="icon-xs"></i> Hospital Gallery</a></li>
+          <li><a href="blog.html"><i data-lucide="chevron-right" class="icon-xs"></i> Health Articles &amp; Blog</a></li>
+          <li><a href="contact.html"><i data-lucide="chevron-right" class="icon-xs"></i> Contact &amp; Directions</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Medical Specialities / Departments -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Specialities</h3>
+        <ul class="footer-nav">
+          <li><a href="department-details.html?dept=emergency"><i data-lucide="chevron-right" class="icon-xs"></i> Accident &amp; Emergency</a></li>
+          <li><a href="department-details.html?dept=cardiac-care"><i data-lucide="chevron-right" class="icon-xs"></i> Cardiology</a></li>
+          <li><a href="department-details.html?dept=neurology"><i data-lucide="chevron-right" class="icon-xs"></i> Neuroscience</a></li>
+          <li><a href="department-details.html?dept=orthopedics"><i data-lucide="chevron-right" class="icon-xs"></i> Orthopaedics</a></li>
+          <li><a href="department-details.html?dept=paediatrics"><i data-lucide="chevron-right" class="icon-xs"></i> Paediatrics</a></li>
+          <li><a href="department-details.html?dept=maternity-care"><i data-lucide="chevron-right" class="icon-xs"></i> Obstetrics &amp; Gynaecology</a></li>
+          <li><a href="department-details.html?dept=gastroenterology"><i data-lucide="chevron-right" class="icon-xs"></i> Gastroenterology</a></li>
+          <li><a href="department-details.html?dept=nephrology"><i data-lucide="chevron-right" class="icon-xs"></i> Nephrology &amp; Urology</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact Information & Social Media -->
+      <div class="footer-col footer-col-contact">
+        <h3 class="footer-heading">Hospital Desk</h3>
+        <address class="footer-address">
+          <p>
+            <i data-lucide="map-pin" class="icon-xs"></i>
+            <span>Sulakshaa Multi Speciality Hospital, Mysuru, Karnataka, India</span>
+          </p>
+          <p>
+            <i data-lucide="phone" class="icon-xs"></i>
+            <span>Emergency: <a href="tel:+919535747478" class="footer-link">9535747478</a></span>
+          </p>
+          <p>
+            <i data-lucide="phone-call" class="icon-xs"></i>
+            <span>Reception: <a href="tel:08213525555" class="footer-link">0821-3525555</a> / <a href="tel:08213525544" class="footer-link">0821-3525544</a></span>
+          </p>
+          <p>
+            <i data-lucide="mail" class="icon-xs"></i>
+            <span>Email: <a href="mailto:reception@sulakshaamultispecialityhospital.com" class="footer-link">reception@sulakshaamultispecialityhospital.com</a></span>
+          </p>
+        </address>
+        <div class="footer-badge-item">
+          <i data-lucide="clock" class="icon-xs"></i>
+          <span>Emergency 24x7 | OPD Mon-Sat</span>
+        </div>
+        <div class="footer-socials" aria-label="Sulakshaa Hospital Social Media Links">
+          <a href="https://www.instagram.com/sulakshaahospital/" target="_blank" rel="noopener noreferrer" class="footer-social-link social-instagram" aria-label="Follow Sulakshaa Hospital on Instagram" title="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+          </a>
+          <a href="https://www.youtube.com/@SulakshaaHospital" target="_blank" rel="noopener noreferrer" class="footer-social-link social-youtube" aria-label="Subscribe to Sulakshaa Hospital on YouTube" title="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61580257447423" target="_blank" rel="noopener noreferrer" class="footer-social-link social-facebook" aria-label="Follow Sulakshaa Hospital on Facebook" title="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03.2-1.5 1.5-1.5H17.5V2.3A20.4 20.4 0 0 0 14.6 2C11.5 2 9.5 3.8 9.5 7.2v2.3H6.5v4h3v9.5h4.5V13.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer-bottom-bar">
+      <div class="footer-copyright">
+        <span>&copy; <span id="currentYear"></span> Sulakshaa Multi Speciality Hospital, Mysuru. All Rights Reserved.</span>
+        <span class="footer-credit">
+          <span class="footer-credit-sep">&bull;</span>
+          <a href="https://www.navabharathtechnologies.com/" target="_blank" rel="noopener noreferrer" class="footer-credit-link">Powered by Navabharath Technologies</a>
+        </span>
+      </div>
+      <div class="footer-legal-links">
+        <button type="button" class="legal-link-btn" id="openDisclaimerBtn">Medical Disclaimer</button>
+        <span class="legal-sep">&bull;</span>
+        <button type="button" class="legal-link-btn" id="openPrivacyBtn">Privacy Policy</button>
+        <span class="legal-sep">&bull;</span>
+        <button type="button" class="legal-link-btn" id="openTermsBtn">Terms of Use</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- Reusable Modal Dialog for Medical Disclaimer & Policies -->
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="modalTitle" class="modal-title">Medical Disclaimer</h3>
+        <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close dialog">
+          <i data-lucide="x" class="icon-sm"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Content injected dynamically via script.js or navigation.js -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modalOkBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Facility Details Controller Script -->
+  <script>
+    // Verified Hospital Facilities Dataset
+    const FACILITIES_DATA = {
+      'emergency-trauma': {
+        title: '24/7 Casualty & Emergency Trauma Unit',
+        category: 'Emergency and Critical Care',
+        icon: 'shield-alert',
+        image: 'assets/facility-emergency-trauma.jpg',
+        description: 'Sulakshaa Multi Speciality Hospital delivers rapid casualty and trauma care with direct ambulance portico access, dedicated resuscitation bays, point-of-care vital telemetry and resident emergency medical officers on duty 24 hours a day to stabilize acute emergencies.',
+        features: [
+          'Zero-Wait Emergency Triage Protocol',
+          'Shock & Acute Resuscitation Bays',
+          'Direct Route to OT & ICU Without Delays',
+          '24/7 Emergency Medical Officers & Trauma Specialists',
+          'Bedside Multi-Parameter Vital Telemetry'
+        ]
+      },
+      'radiology-imaging': {
+        title: 'Advanced Diagnostic Imaging & CT Scanning',
+        category: 'Radiology and Imaging',
+        icon: 'scan',
+        image: 'assets/facility-ct-scan.jpg',
+        description: 'Equipped with precision multi-slice CT scanning, digital X-Ray and 4D color Doppler ultrasound. Our radiology infrastructure provides high-definition cross-sectional imaging for accurate clinical diagnosis and emergency trauma assessments.',
+        features: [
+          'Multi-Slice Spiral CT Scanning',
+          'Low-Dose High-Definition Digital X-Ray',
+          '4D Color Doppler Sonography',
+          'Instant Emergency Digital Reporting',
+          'Inpatient Bedside Diagnostic Radiology'
+        ]
+      },
+      'clinical-laboratory': {
+        title: 'Automated Clinical Pathology & Biochemistry Lab',
+        category: 'Laboratory and Diagnostics',
+        icon: 'flask-conical',
+        image: 'assets/facility-pathology-lab.jpg?v=2',
+        description: 'Our fully automated hospital pathology laboratory delivers rapid diagnostic turnaround for complete blood counts, cardiac biomarkers (Troponin I), arterial blood gas (ABG) and comprehensive metabolic profiles under stringent quality standards.',
+        features: [
+          'Same-Day Emergency Diagnostic Assays',
+          'Stat Cardiac Biomarkers & Enzymes',
+          'Comprehensive Clinical Biochemistry & Haematology',
+          'Barcoded Specimen Tracking Protocol',
+          'Sterile Blood Collection & Phlebotomy'
+        ]
+      },
+      'intensive-care': {
+        title: 'Monitored Intensive Care & Coronary Units (ICU)',
+        category: 'Intensive Care Unit (ICU)',
+        icon: 'heart-pulse',
+        image: 'assets/facility-intensive-care.jpg',
+        description: 'Purpose-engineered intensive care unit featuring continuous multi-parameter telemetry, invasive mechanical ventilators and dedicated 1:1 bedside nursing for acute medical, post-surgical and coronary patients requiring continuous vital monitoring.',
+        features: [
+          '24/7 Central Nursing Telemetry Monitoring',
+          'Advanced Mechanical Ventilators & Resuscitation',
+          'Sterile Modular Air Filtration Environment',
+          'Resident Intensivists & Critical Care Nurses On Duty',
+          'Defibrillators & Automated Syringe Infusion Pumps'
+        ]
+      },
+      'inpatient-recovery': {
+        title: 'Inpatient Recovery Suites & Private Rooms',
+        category: 'Inpatient Rooms and Recovery',
+        icon: 'bed',
+        image: 'assets/facility-inpatient-recovery.jpg?v=2',
+        description: 'Thoughtfully designed patient accommodations providing a hygienic and tranquil healing environment. Accommodations include private air-conditioned suites, semi-private rooms and general recovery wards with barrier-free wheelchair access.',
+        features: [
+          'Air-Conditioned Private & Deluxe Rooms',
+          'Semi-Private & General Patient Wards',
+          '100% Barrier-Free Wheelchair Access & Ramps',
+          'Dedicated Attendant Seating & Comfortable Lounges',
+          'Stretcher-Sized Bed Elevators'
+        ]
+      },
+      'inhouse-pharmacy': {
+        title: '24/7 In-House Chemist & Emergency Pharmacy',
+        category: 'In-House Pharmacy',
+        icon: 'store',
+        image: 'assets/facility-pharmacy.jpg?v=2',
+        description: 'Fully licensed on-campus hospital chemist providing round-the-clock availability of verified medications, critical care injectables, cardiology drugs, surgical disposables and outpatient prescription services.',
+        features: [
+          '24/7 Dispensing Counter on Ground Floor',
+          'Cold-Chain Biologics & Vaccine Storage',
+          'Emergency ICU & OT Supplies Readily Available',
+          'Computerized Batch & Expiry Verification',
+          'Generic & Branded Formulations'
+        ]
+      },
+      'surgical-facilities': {
+        title: 'Sterile Surgical Operation Theatres (OT)',
+        category: 'Surgical Facilities',
+        icon: 'activity',
+        image: 'assets/facility-operation-theatre.jpg',
+        description: 'Modern modular surgical suites equipped with laminar airflow HEPA filtration, advanced anesthesia workstations and an adjacent post-anesthesia care unit (PACU) supporting general, orthopedic and emergency procedures.',
+        features: [
+          'Laminar Airflow HEPA Sterilization',
+          'Advanced Anesthesia Delivery Workstations',
+          'Shadowless Surgical LED Illumination',
+          'Dedicated Post-Anesthesia Recovery Care (PACU)',
+          'Emergency Intraoperative Monitoring'
+        ]
+      },
+      'outpatient-lounge': {
+        title: 'OPD Consultation Clinics & Patient Waiting Lounge',
+        category: 'Consultation and Outpatient Services',
+        icon: 'armchair',
+        image: 'assets/facility-opd-lounge.jpg?v=2',
+        description: 'Spacious and welcoming outpatient reception wing featuring digital queue token systems, comfortable air-conditioned seating, private consulting chambers and prompt patient coordination desks.',
+        features: [
+          'Air-Conditioned Patient Waiting Lounge',
+          'Digital Token Queue Display System',
+          'Central Reception & Registration Desks',
+          'Drinking Water & Accessible Restrooms',
+          'Dedicated Doctor OPD Consultation Chambers'
+        ]
+      }
+    };
+
+    function loadFacilityDetails() {
+      const urlParams = new URLSearchParams(window.location.search);
+      let facilityId = urlParams.get('id') || 'emergency-trauma';
+      
+      if (!FACILITIES_DATA[facilityId]) {
+        facilityId = 'emergency-trauma';
+      }
+
+      const facility = FACILITIES_DATA[facilityId];
+
+      document.title = `${facility.title} | Sulakshaa Hospital`;
+      document.getElementById('breadcrumbFacilityName').textContent = facility.title;
+      document.getElementById('facilityTitle').textContent = facility.title;
+      document.getElementById('facilityCategoryText').textContent = facility.category;
+      document.getElementById('facilityDescription').textContent = facility.description;
+
+      const gridEl = document.getElementById('facilityGrid');
+      const mediaWrapEl = document.getElementById('facilityMediaWrap');
+      const imgEl = document.getElementById('facilityImage');
+
+      if (facility.image && facility.image.trim() !== '') {
+        if (mediaWrapEl) mediaWrapEl.style.display = 'block';
+        if (gridEl) gridEl.classList.remove('no-image');
+        if (imgEl) {
+          imgEl.src = facility.image;
+          imgEl.alt = `${facility.title} at Sulakshaa Multi Speciality Hospital`;
+        }
+      } else {
+        if (mediaWrapEl) mediaWrapEl.style.display = 'none';
+        if (gridEl) gridEl.classList.add('no-image');
+        if (imgEl) {
+          imgEl.src = '';
+          imgEl.alt = '';
+        }
+      }
+
+      const listEl = document.getElementById('facilityFeaturesList');
+      listEl.innerHTML = '';
+      facility.features.forEach(feat => {
+        const li = document.createElement('li');
+        li.className = 'facility-feature-item';
+        li.innerHTML = `<i data-lucide="check" class="icon-xs"></i> <span>${feat}</span>`;
+        listEl.appendChild(li);
+      });
+
+      // Highlight active switcher link
+      document.querySelectorAll('.switcher-link').forEach(link => {
+        if (link.getAttribute('data-id') === facilityId) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+
+      // Initialize Lucide icons
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    loadFacilityDetails();
+    window.addEventListener('DOMContentLoaded', loadFacilityDetails);
+  </script>
+  <script src="navigation.js"></script>
+  <!-- Animated Back To Top Button with Scroll Progress -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Scroll back to top of page">
+    <svg class="progress-ring" width="46" height="46" viewBox="0 0 46 46">
+      <circle class="progress-ring-circle-bg" stroke="rgba(11, 37, 104, 0.12)" stroke-width="3" fill="transparent" r="20" cx="23" cy="23" />
+      <circle class="progress-ring-circle" id="progressRingCircle" stroke="var(--primary-blue)" stroke-width="3" stroke-dasharray="125.66" stroke-dashoffset="125.66" fill="transparent" r="20" cx="23" cy="23" stroke-linecap="round" />
+    </svg>
+    <i data-lucide="arrow-up" class="back-to-top-icon"></i>
+  </button>
+</body>
+</html>
