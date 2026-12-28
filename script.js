@@ -566,6 +566,18 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     role: "Consultant Orthopaedic Surgeon"
   },
   {
+    name: "Dr. Suresh",
+    label: "Dr. Suresh (Neurology)",
+    departments: ["Neurology"],
+    role: "Consultant Neuro Physician"
+  },
+  {
+    name: "Dr. Sumangala",
+    label: "Dr. Sumangala (General Medicine)",
+    departments: ["General Medicine"],
+    role: "Consultant Physician"
+  },
+  {
     name: "Dr. H N Dinesh",
     label: "Dr. H N Dinesh (Surgical Gastroenterology)",
     departments: ["Gastroenterology"],
@@ -582,12 +594,6 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     label: "Dr Lokesh H M (Medical & Surgical Gastroenterology)",
     departments: ["Gastroenterology"],
     role: "Consultant Surgical Gastroenterologist"
-  },
-  {
-    name: "Dr. Thibbe Gowda C D",
-    label: "Dr. Thibbe Gowda C D (Paediatrics)",
-    departments: ["Paediatrics"],
-    role: "Chief Consultant Paediatrician"
   },
   {
     name: "Dr. Akshatha P Deshpande",
@@ -636,18 +642,6 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     label: "Dr Madhav D (ENT / OTO-Rhino-Laryngology)",
     departments: ["ENT"],
     role: "Consultant OTO-Rhino-Laryngologist (ENT Specialist)"
-  },
-  {
-    name: "Dr. Nishanth R K",
-    label: "Dr. Nishanth R K (Radiology)",
-    departments: ["Diagnostics"],
-    role: "Consultant Radiologist"
-  },
-  {
-    name: "Dr. Shashidhar",
-    label: "Dr. Shashidhar (Pathology)",
-    departments: ["Diagnostics"],
-    role: "Senior Consultant Pathologist & Lab Director"
   }
 ];
 
