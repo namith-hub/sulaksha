@@ -2077,76 +2077,38 @@
               <i data-lucide="chevron-down" class="dropdown-chevron"></i>
             </a>
             <div class="dept-mega-dropdown" id="deptMegaMenu" role="menu" aria-label="Departments Dropdown">
-              <div class="dept-mega-container">
-                <!-- COLUMN 1: CENTRES OF EXCELLENCE -->
-                <div class="dept-mega-col dept-mega-col-excellence">
-                  <div class="dept-col-header">
-                    <span class="dept-col-title">Centres of Excellence</span>
-                  </div>
-                  <ul class="dept-mega-list excellence-list">
-                    <li>
-                      <a href="department-details.html?dept=cardiac-care" class="dept-mega-link">
-                        <i data-lucide="heart-pulse" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Cardiology</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=orthopedics" class="dept-mega-link">
-                        <i data-lucide="bone" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Orthopaedics &amp; Joint Care</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=gastroenterology" class="dept-mega-link">
-                        <i data-lucide="activity" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Gastroenterology &amp; Hepatology</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=neurology" class="dept-mega-link">
-                        <i data-lucide="brain" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Neurology &amp; Brain Health</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=nephrology" class="dept-mega-link">
-                        <i data-lucide="shield-plus" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Nephrology &amp; Renal Care</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=emergency" class="dept-mega-link">
-                        <i data-lucide="ambulance" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Accident &amp; Emergency (24/7)</span>
-                      </a>
-                    </li>
-                  </ul>
-                </div>
-
-                <!-- COLUMN 2: SPECIALITIES -->
+              <div class="dept-mega-container" style="grid-template-columns: 1fr;">
+                <!-- SPECIALITIES (All Departments) -->
                 <div class="dept-mega-col dept-mega-col-specialities">
                   <div class="dept-col-header">
                     <span class="dept-col-title">Specialities</span>
                   </div>
                   <div class="dept-specialities-grid">
-                    <ul class="dept-mega-list">
-                      <li><a href="department-details.html?dept=emergency" class="dept-mega-link"><span class="dept-link-text">Accident &amp; Emergency</span></a></li>
-                      <li><a href="department-details.html?dept=anaesthesiology" class="dept-mega-link"><span class="dept-link-text">Anaesthesiology &amp; Critical Care</span></a></li>
-                      <li><a href="department-details.html?dept=cardiac-care" class="dept-mega-link"><span class="dept-link-text">Cardiology</span></a></li>
-                      <li><a href="department-details.html?dept=gastroenterology" class="dept-mega-link"><span class="dept-link-text">Gastroenterology</span></a></li>
-                      <li><a href="department-details.html?dept=general-medicine" class="dept-mega-link"><span class="dept-link-text">General Medicine</span></a></li>
-                      <li><a href="department-details.html?dept=general-surgery" class="dept-mega-link"><span class="dept-link-text">General Surgery</span></a></li>
-                    </ul>
-                    <ul class="dept-mega-list">
+                    <ul class="dept-mega-list specialities-list">
+                      <li><a href="department-details.html?dept=anaesthesiology" class="dept-mega-link"><span class="dept-link-text">Anaesthesiology</span></a></li>
+                      <li><a href="department-details.html?dept=cardiac-care" class="dept-mega-link"><span class="dept-link-text">Cardiology - Non Interventional</span></a></li>
+                      <li><a href="department-details.html?dept=critical-care" class="dept-mega-link"><span class="dept-link-text">Critical Care</span></a></li>
+                      <li><a href="department-details.html?dept=emergency" class="dept-mega-link"><span class="dept-link-text">Emergency Medicine</span></a></li>
+                      <li><a href="department-details.html?dept=endocrinology" class="dept-mega-link"><span class="dept-link-text">Endocrinology</span></a></li>
+                      <li><a href="department-details.html?dept=gastroenterology" class="dept-mega-link"><span class="dept-link-text">Gastroenterology (Medical, Surgical)</span></a></li>
+                      <li><a href="department-details.html?dept=general-medicine" class="dept-mega-link"><span class="dept-link-text">General Medicine &amp; Diabetology</span></a></li>
+                      <li><a href="department-details.html?dept=general-surgery" class="dept-mega-link"><span class="dept-link-text">General Surgery &amp; Laparoscopic Surgery</span></a></li>
+                      <li><a href="department-details.html?dept=nephrology" class="dept-mega-link"><span class="dept-link-text">Nephrology &amp; Dialysis</span></a></li>
+                      <li><a href="department-details.html?dept=neurology" class="dept-mega-link"><span class="dept-link-text">Neurology &amp; Neuro Surgery</span></a></li>
                       <li><a href="department-details.html?dept=maternity-care" class="dept-mega-link"><span class="dept-link-text">Obstetrics &amp; Gynaecology</span></a></li>
-                      <li><a href="department-details.html?dept=oncology" class="dept-mega-link"><span class="dept-link-text">Oncology</span></a></li>
-                      <li><a href="department-details.html?dept=orthopedics" class="dept-mega-link"><span class="dept-link-text">Orthopaedics</span></a></li>
-                      <li><a href="department-details.html?dept=paediatrics" class="dept-mega-link"><span class="dept-link-text">Paediatrics</span></a></li>
+                    </ul>
+                    <ul class="dept-mega-list specialities-list">
+                      <li><a href="department-details.html?dept=oncology" class="dept-mega-link"><span class="dept-link-text">Oncology (Medical, Surgical)</span></a></li>
+                      <li><a href="department-details.html?dept=orthopedics" class="dept-mega-link"><span class="dept-link-text">Orthopaedic Surgery &amp; Joint Replacement Surgery</span></a></li>
+                      <li><a href="department-details.html?dept=ent" class="dept-mega-link"><span class="dept-link-text">Otorhinolaryngology Surgery</span></a></li>
+                      <li><a href="department-details.html?dept=paediatrics" class="dept-mega-link"><span class="dept-link-text">Paediatrics &amp; Neonatology</span></a></li>
+                      <li><a href="department-details.html?dept=plastic-surgery" class="dept-mega-link"><span class="dept-link-text">Plastic &amp; Reconstructive Surgeries</span></a></li>
                       <li><a href="department-details.html?dept=psychiatry" class="dept-mega-link"><span class="dept-link-text">Psychiatry</span></a></li>
-                      <li><a href="department-details.html?dept=pulmonology" class="dept-mega-link"><span class="dept-link-text">Pulmonology</span></a></li>
+                      <li><a href="department-details.html?dept=pulmonology" class="dept-mega-link"><span class="dept-link-text">Respiratory Medicine</span></a></li>
+                      <li><a href="department-details.html?dept=rheumatology" class="dept-mega-link"><span class="dept-link-text">Rheumatology</span></a></li>
+                      <li><a href="department-details.html?dept=spine-surgery" class="dept-mega-link"><span class="dept-link-text">Spine Surgery</span></a></li>
                       <li><a href="department-details.html?dept=urology" class="dept-mega-link"><span class="dept-link-text">Urology</span></a></li>
-                      <li><a href="department-details.html?dept=nephrology" class="dept-mega-link"><span class="dept-link-text">Nephrology</span></a></li>
-                      <li><a href="department-details.html?dept=neurology" class="dept-mega-link"><span class="dept-link-text">Neurology</span></a></li>
+                      <li><a href="department-details.html?dept=vascular-surgery" class="dept-mega-link"><span class="dept-link-text">Vascular Surgery</span></a></li>
                     </ul>
                   </div>
                   <div class="dept-mega-footer">
@@ -2350,8 +2312,8 @@
                 <div class="stat-value-container">
                   <span class="stat-highlight-badge">Leadership</span>
                 </div>
-                <h3 class="stat-title">Specialist Physicians</h3>
-                <p class="stat-desc">Senior clinical leadership guided by Dr. Laxme Gowda and specialists</p>
+                <h3 class="stat-title">Dr. Laxme Gowda</h3>
+                <p class="stat-desc">Director &amp; Senior General Physician, Diabetologist &amp; Cardiologist</p>
               </div>
             </div>
 
@@ -2364,8 +2326,8 @@
                 <div class="stat-value-container">
                   <span class="stat-highlight-badge">Multispeciality</span>
                 </div>
-                <h3 class="stat-title">Inpatient &amp; ICU Care</h3>
-                <p class="stat-desc">Dedicated patient care wards, intensive monitoring &amp; recovery units</p>
+                <h3 class="stat-title">OPD, IPD, ICU Care &amp; Modular OT</h3>
+                <p class="stat-desc">Dedicated outpatient, inpatient wards, intensive monitoring &amp; modular operation theatres</p>
               </div>
             </div>
 
@@ -2694,7 +2656,7 @@
                 <img src="assets/specialty-anaesthesiology-care.jpg" alt="Institute of Anaesthesiology &amp; Critical Care" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Anaesthesiology &amp; Critical Care</h3>
+                <h3 class="dept-photo-title">Anaesthesiology</h3>
               </div>
             </article>
 
@@ -2703,7 +2665,7 @@
                 <img src="assets/specialty-emergency-care.jpg" alt="Emergency &amp; Critical Care" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Emergency &amp; Critical Care</h3>
+                <h3 class="dept-photo-title">Emergency Medicine</h3>
               </div>
             </article>
 
@@ -2712,7 +2674,7 @@
                 <img src="assets/specialty-general-surgery.jpg" alt="General &amp; Laparoscopic Surgery" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">General &amp; Laparoscopic Surgery</h3>
+                <h3 class="dept-photo-title">General Surgery &amp; Laparoscopic Surgery</h3>
               </div>
             </article>
 
@@ -2721,7 +2683,7 @@
                 <img src="assets/specialty-gastroenterology.png" alt="Gastroenterology" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Gastroenterology</h3>
+                <h3 class="dept-photo-title">Gastroenterology (Medical, Surgical)</h3>
               </div>
             </article>
 
@@ -2730,7 +2692,7 @@
                 <img src="assets/specialty-cardiology-heart.jpg" alt="Cardiology &amp; Cardiac Sciences" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Cardiology</h3>
+                <h3 class="dept-photo-title">Cardiology - Non Interventional</h3>
               </div>
             </article>
 
@@ -2739,7 +2701,7 @@
                 <img src="assets/specialty-ent-sciences.jpg" alt="ENT (Ear, Nose &amp; Throat)" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">ENT</h3>
+                <h3 class="dept-photo-title">Otorhinolaryngology Surgery</h3>
               </div>
             </article>
 
@@ -2748,7 +2710,7 @@
                 <img src="assets/specialty-neurology-brain.jpg" alt="Institute of Neuro Sciences" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Neuro Sciences</h3>
+                <h3 class="dept-photo-title">Neurology &amp; Neuro Surgery</h3>
               </div>
             </article>
 
@@ -2757,7 +2719,7 @@
                 <img src="assets/specialty-oncology-ribbon.jpg" alt="Institute of Oncology" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Oncology</h3>
+                <h3 class="dept-photo-title">Oncology (Medical, Surgical)</h3>
               </div>
             </article>
 
@@ -2766,7 +2728,7 @@
                 <img src="assets/specialty-nephrology-kidney.jpg" alt="Institute of Renal Sciences" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Renal Sciences</h3>
+                <h3 class="dept-photo-title">Nephrology &amp; Dialysis</h3>
               </div>
             </article>
 
@@ -2784,7 +2746,7 @@
                 <img src="assets/specialty-orthopaedics-rehab.jpg" alt="Orthopaedics &amp; Joint Care" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Orthopaedics</h3>
+                <h3 class="dept-photo-title">Orthopaedic Surgery &amp; Joint Replacement Surgery</h3>
               </div>
             </article>
 
@@ -2793,7 +2755,7 @@
                 <img src="assets/urology-genitourinary-surgery.jpg" alt="Institute of Urological Sciences" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Urological Sciences</h3>
+                <h3 class="dept-photo-title">Urology</h3>
               </div>
             </article>
 
@@ -2820,7 +2782,7 @@
                 <img src="assets/pulmonology-chest-medicine.png" alt="Institute of Pulmonology" class="dept-photo-img" loading="lazy">
               </div>
               <div class="dept-photo-badge">
-                <h3 class="dept-photo-title">Pulmonology &amp; Chest Medicine</h3>
+                <h3 class="dept-photo-title">Respiratory Medicine</h3>
               </div>
             </article>
 
@@ -3921,21 +3883,6 @@
           <li><a href="gallery.html"><i data-lucide="chevron-right" class="icon-xs"></i> Hospital Gallery</a></li>
           <li><a href="blog.html"><i data-lucide="chevron-right" class="icon-xs"></i> Health Articles &amp; Blog</a></li>
           <li><a href="contact.html"><i data-lucide="chevron-right" class="icon-xs"></i> Contact &amp; Directions</a></li>
-        </ul>
-      </div>
-
-      <!-- Column 3: Medical Specialities / Departments -->
-      <div class="footer-col">
-        <h3 class="footer-heading">Specialities</h3>
-        <ul class="footer-nav">
-          <li><a href="department-details.html?dept=emergency"><i data-lucide="chevron-right" class="icon-xs"></i> Accident &amp; Emergency</a></li>
-          <li><a href="department-details.html?dept=cardiac-care"><i data-lucide="chevron-right" class="icon-xs"></i> Cardiology</a></li>
-          <li><a href="department-details.html?dept=neurology"><i data-lucide="chevron-right" class="icon-xs"></i> Neuroscience</a></li>
-          <li><a href="department-details.html?dept=orthopedics"><i data-lucide="chevron-right" class="icon-xs"></i> Orthopaedics</a></li>
-          <li><a href="department-details.html?dept=paediatrics"><i data-lucide="chevron-right" class="icon-xs"></i> Paediatrics</a></li>
-          <li><a href="department-details.html?dept=maternity-care"><i data-lucide="chevron-right" class="icon-xs"></i> Obstetrics &amp; Gynaecology</a></li>
-          <li><a href="department-details.html?dept=gastroenterology"><i data-lucide="chevron-right" class="icon-xs"></i> Gastroenterology</a></li>
-          <li><a href="department-details.html?dept=nephrology"><i data-lucide="chevron-right" class="icon-xs"></i> Nephrology &amp; Urology</a></li>
         </ul>
       </div>
 

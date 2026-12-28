@@ -172,6 +172,9 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      image-rendering: -webkit-optimize-contrast;
+      backface-visibility: hidden;
+      transform: translateZ(0);
       transition: transform 0.4s ease;
     }
 
@@ -574,76 +577,38 @@
               <i data-lucide="chevron-down" class="dropdown-chevron"></i>
             </a>
             <div class="dept-mega-dropdown" id="deptMegaMenu" role="menu" aria-label="Departments Dropdown">
-              <div class="dept-mega-container">
-                <!-- COLUMN 1: CENTRES OF EXCELLENCE -->
-                <div class="dept-mega-col dept-mega-col-excellence">
-                  <div class="dept-col-header">
-                    <span class="dept-col-title">Centres of Excellence</span>
-                  </div>
-                  <ul class="dept-mega-list excellence-list">
-                    <li>
-                      <a href="department-details.html?dept=cardiac-care" class="dept-mega-link">
-                        <i data-lucide="heart-pulse" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Cardiology</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=orthopedics" class="dept-mega-link">
-                        <i data-lucide="bone" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Orthopaedics &amp; Joint Care</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=gastroenterology" class="dept-mega-link">
-                        <i data-lucide="activity" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Gastroenterology &amp; Hepatology</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=neurology" class="dept-mega-link">
-                        <i data-lucide="brain" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Neurology &amp; Brain Health</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=nephrology" class="dept-mega-link">
-                        <i data-lucide="shield-plus" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Nephrology &amp; Renal Care</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=emergency" class="dept-mega-link">
-                        <i data-lucide="ambulance" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Accident &amp; Emergency (24/7)</span>
-                      </a>
-                    </li>
-                  </ul>
-                </div>
-
-                <!-- COLUMN 2: SPECIALITIES -->
+              <div class="dept-mega-container" style="grid-template-columns: 1fr;">
+                <!-- SPECIALITIES (All Departments) -->
                 <div class="dept-mega-col dept-mega-col-specialities">
                   <div class="dept-col-header">
                     <span class="dept-col-title">Specialities</span>
                   </div>
                   <div class="dept-specialities-grid">
-                    <ul class="dept-mega-list">
-                      <li><a href="department-details.html?dept=emergency" class="dept-mega-link"><span class="dept-link-text">Accident &amp; Emergency</span></a></li>
-                      <li><a href="department-details.html?dept=anaesthesiology" class="dept-mega-link"><span class="dept-link-text">Anaesthesiology &amp; Critical Care</span></a></li>
-                      <li><a href="department-details.html?dept=cardiac-care" class="dept-mega-link"><span class="dept-link-text">Cardiology</span></a></li>
-                      <li><a href="department-details.html?dept=gastroenterology" class="dept-mega-link"><span class="dept-link-text">Gastroenterology</span></a></li>
-                      <li><a href="department-details.html?dept=general-medicine" class="dept-mega-link"><span class="dept-link-text">General Medicine</span></a></li>
-                      <li><a href="department-details.html?dept=general-surgery" class="dept-mega-link"><span class="dept-link-text">General Surgery</span></a></li>
-                    </ul>
-                    <ul class="dept-mega-list">
+                    <ul class="dept-mega-list specialities-list">
+                      <li><a href="department-details.html?dept=anaesthesiology" class="dept-mega-link"><span class="dept-link-text">Anaesthesiology</span></a></li>
+                      <li><a href="department-details.html?dept=cardiac-care" class="dept-mega-link"><span class="dept-link-text">Cardiology - Non Interventional</span></a></li>
+                      <li><a href="department-details.html?dept=critical-care" class="dept-mega-link"><span class="dept-link-text">Critical Care</span></a></li>
+                      <li><a href="department-details.html?dept=emergency" class="dept-mega-link"><span class="dept-link-text">Emergency Medicine</span></a></li>
+                      <li><a href="department-details.html?dept=endocrinology" class="dept-mega-link"><span class="dept-link-text">Endocrinology</span></a></li>
+                      <li><a href="department-details.html?dept=gastroenterology" class="dept-mega-link"><span class="dept-link-text">Gastroenterology (Medical, Surgical)</span></a></li>
+                      <li><a href="department-details.html?dept=general-medicine" class="dept-mega-link"><span class="dept-link-text">General Medicine &amp; Diabetology</span></a></li>
+                      <li><a href="department-details.html?dept=general-surgery" class="dept-mega-link"><span class="dept-link-text">General Surgery &amp; Laparoscopic Surgery</span></a></li>
+                      <li><a href="department-details.html?dept=nephrology" class="dept-mega-link"><span class="dept-link-text">Nephrology &amp; Dialysis</span></a></li>
+                      <li><a href="department-details.html?dept=neurology" class="dept-mega-link"><span class="dept-link-text">Neurology &amp; Neuro Surgery</span></a></li>
                       <li><a href="department-details.html?dept=maternity-care" class="dept-mega-link"><span class="dept-link-text">Obstetrics &amp; Gynaecology</span></a></li>
-                      <li><a href="department-details.html?dept=oncology" class="dept-mega-link"><span class="dept-link-text">Oncology</span></a></li>
-                      <li><a href="department-details.html?dept=orthopedics" class="dept-mega-link"><span class="dept-link-text">Orthopaedics</span></a></li>
-                      <li><a href="department-details.html?dept=paediatrics" class="dept-mega-link"><span class="dept-link-text">Paediatrics</span></a></li>
+                    </ul>
+                    <ul class="dept-mega-list specialities-list">
+                      <li><a href="department-details.html?dept=oncology" class="dept-mega-link"><span class="dept-link-text">Oncology (Medical, Surgical)</span></a></li>
+                      <li><a href="department-details.html?dept=orthopedics" class="dept-mega-link"><span class="dept-link-text">Orthopaedic Surgery &amp; Joint Replacement Surgery</span></a></li>
+                      <li><a href="department-details.html?dept=ent" class="dept-mega-link"><span class="dept-link-text">Otorhinolaryngology Surgery</span></a></li>
+                      <li><a href="department-details.html?dept=paediatrics" class="dept-mega-link"><span class="dept-link-text">Paediatrics &amp; Neonatology</span></a></li>
+                      <li><a href="department-details.html?dept=plastic-surgery" class="dept-mega-link"><span class="dept-link-text">Plastic &amp; Reconstructive Surgeries</span></a></li>
                       <li><a href="department-details.html?dept=psychiatry" class="dept-mega-link"><span class="dept-link-text">Psychiatry</span></a></li>
-                      <li><a href="department-details.html?dept=pulmonology" class="dept-mega-link"><span class="dept-link-text">Pulmonology</span></a></li>
+                      <li><a href="department-details.html?dept=pulmonology" class="dept-mega-link"><span class="dept-link-text">Respiratory Medicine</span></a></li>
+                      <li><a href="department-details.html?dept=rheumatology" class="dept-mega-link"><span class="dept-link-text">Rheumatology</span></a></li>
+                      <li><a href="department-details.html?dept=spine-surgery" class="dept-mega-link"><span class="dept-link-text">Spine Surgery</span></a></li>
                       <li><a href="department-details.html?dept=urology" class="dept-mega-link"><span class="dept-link-text">Urology</span></a></li>
-                      <li><a href="department-details.html?dept=nephrology" class="dept-mega-link"><span class="dept-link-text">Nephrology</span></a></li>
-                      <li><a href="department-details.html?dept=neurology" class="dept-mega-link"><span class="dept-link-text">Neurology</span></a></li>
+                      <li><a href="department-details.html?dept=vascular-surgery" class="dept-mega-link"><span class="dept-link-text">Vascular Surgery</span></a></li>
                     </ul>
                   </div>
                   <div class="dept-mega-footer">
@@ -860,8 +825,8 @@
           </div>
         </a>
 
-        <!-- Card 4: Monitored Intensive Care & Coronary Units (ICU) -->
-        <a href="facility-details.html?id=intensive-care" class="facilities-page-card" aria-label="View Monitored Intensive Care & Coronary Units (ICU) Details">
+        <!-- Card 4: Monitored Intensive Care Unit (ICU) -->
+        <a href="facility-details.html?id=intensive-care" class="facilities-page-card" aria-label="View Monitored Intensive Care Unit (ICU) Details">
           <div class="facilities-page-media">
             <img 
               src="assets/facility-intensive-care.jpg" 
@@ -873,7 +838,7 @@
             <span class="facilities-badge">
               <i data-lucide="heart-pulse" class="icon-xs"></i> Intensive Care Unit (ICU)
             </span>
-            <h3 class="facilities-title">Monitored Intensive Care &amp; Coronary Units (ICU)</h3>
+            <h3 class="facilities-title">Monitored Intensive Care Unit (ICU)</h3>
             <p class="facilities-desc">Multi-parameter bedside telemetry, invasive mechanical ventilators, centralized monitoring stations and 1:1 dedicated critical-care nursing for acute conditions.</p>
             <span class="facilities-card-link">
               <span>Explore Facility Specifications</span> <i data-lucide="arrow-right" class="icon-xs"></i>
@@ -965,6 +930,48 @@
           </div>
         </a>
 
+        <!-- Card 9: Endoscopy Suite -->
+        <a href="facility-details.html?id=endoscopy" class="facilities-page-card" aria-label="View Endoscopy Suite Details">
+          <div class="facilities-page-media">
+            <img 
+              src="assets/gallery-endoscopy-procedure-suite.jpg" 
+              alt="High-Definition Endoscopy Suite at Sulakshaa Hospital" 
+              loading="lazy"
+            >
+          </div>
+          <div class="facilities-page-body">
+            <span class="facilities-badge">
+              <i data-lucide="microscope" class="icon-xs"></i> Gastroenterology &amp; Diagnostics
+            </span>
+            <h3 class="facilities-title">Endoscopy</h3>
+            <p class="facilities-desc">High-definition upper GI endoscopy for accurate evaluation of esophageal, stomach and duodenal conditions with minimal discomfort.</p>
+            <span class="facilities-card-link">
+              <span>Explore Facility Specifications</span> <i data-lucide="arrow-right" class="icon-xs"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- Card 10: Colonoscopy Suite -->
+        <a href="facility-details.html?id=colonoscopy" class="facilities-page-card" aria-label="View Colonoscopy Suite Details">
+          <div class="facilities-page-media">
+            <img 
+              src="assets/gallery-endoscopy-procedure-suite.jpg" 
+              alt="Colonoscopy Procedure Suite at Sulakshaa Hospital" 
+              loading="lazy"
+            >
+          </div>
+          <div class="facilities-page-body">
+            <span class="facilities-badge">
+              <i data-lucide="microscope" class="icon-xs"></i> Gastroenterology &amp; Diagnostics
+            </span>
+            <h3 class="facilities-title">Colonoscopy</h3>
+            <p class="facilities-desc">Advanced lower GI colonoscopy for colorectal screening, polyp detection, biopsy and minimally invasive therapeutic interventions.</p>
+            <span class="facilities-card-link">
+              <span>Explore Facility Specifications</span> <i data-lucide="arrow-right" class="icon-xs"></i>
+            </span>
+          </div>
+        </a>
+
       </div>
 
       <!-- Facilities CTA Banner -->
@@ -1031,21 +1038,6 @@
           <li><a href="gallery.html"><i data-lucide="chevron-right" class="icon-xs"></i> Hospital Gallery</a></li>
           <li><a href="blog.html"><i data-lucide="chevron-right" class="icon-xs"></i> Health Articles &amp; Blog</a></li>
           <li><a href="contact.html"><i data-lucide="chevron-right" class="icon-xs"></i> Contact &amp; Directions</a></li>
-        </ul>
-      </div>
-
-      <!-- Column 3: Medical Specialities / Departments -->
-      <div class="footer-col">
-        <h3 class="footer-heading">Specialities</h3>
-        <ul class="footer-nav">
-          <li><a href="department-details.html?dept=emergency"><i data-lucide="chevron-right" class="icon-xs"></i> Accident &amp; Emergency</a></li>
-          <li><a href="department-details.html?dept=cardiac-care"><i data-lucide="chevron-right" class="icon-xs"></i> Cardiology</a></li>
-          <li><a href="department-details.html?dept=neurology"><i data-lucide="chevron-right" class="icon-xs"></i> Neuroscience</a></li>
-          <li><a href="department-details.html?dept=orthopedics"><i data-lucide="chevron-right" class="icon-xs"></i> Orthopaedics</a></li>
-          <li><a href="department-details.html?dept=paediatrics"><i data-lucide="chevron-right" class="icon-xs"></i> Paediatrics</a></li>
-          <li><a href="department-details.html?dept=maternity-care"><i data-lucide="chevron-right" class="icon-xs"></i> Obstetrics &amp; Gynaecology</a></li>
-          <li><a href="department-details.html?dept=gastroenterology"><i data-lucide="chevron-right" class="icon-xs"></i> Gastroenterology</a></li>
-          <li><a href="department-details.html?dept=nephrology"><i data-lucide="chevron-right" class="icon-xs"></i> Nephrology &amp; Urology</a></li>
         </ul>
       </div>
 

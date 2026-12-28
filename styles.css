@@ -6553,7 +6553,7 @@ button, input, select, textarea {
 .footer-top-grid,
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  grid-template-columns: 1.5fr 1fr 1.2fr;
   gap: clamp(1.5rem, 3vw, 2.25rem);
   align-items: start;
   margin-bottom: 1.35rem;

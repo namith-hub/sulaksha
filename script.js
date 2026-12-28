@@ -494,8 +494,8 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     role: "Chief Consultant Obstetrician & Gynecologist"
   },
   {
-    name: "Surg Lt Cdr (Dr) Prajwal S, Retd",
-    label: "Surg Lt Cdr (Dr) Prajwal S, Retd (IVF & Fertility / OBG)",
+    name: "Dr. Prajwal S",
+    label: "Dr. Prajwal S (IVF & Fertility / OBG)",
     departments: ["Obstetrics & Gynaecology"],
     role: "Fertility Specialist & Laparoscopic Surgeon"
   },
@@ -534,6 +534,36 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     label: "Dr. Anudeep T C (Plastic Surgery)",
     departments: ["Plastic Surgery"],
     role: "Consultant Plastic, Reconstructive & Aesthetic Surgeon"
+  },
+  {
+    name: "Dr. Shashikanth",
+    label: "Dr. Shashikanth (Cardiology)",
+    departments: ["Cardiology"],
+    role: "Consultant Cardiologist"
+  },
+  {
+    name: "Dr. Lakshmikanth",
+    label: "Dr. Lakshmikanth (Obstetrics & Gynaecology)",
+    departments: ["Obstetrics & Gynaecology"],
+    role: "Consultant Obstetrician & Gynaecologist"
+  },
+  {
+    name: "Dr. Vasuki",
+    label: "Dr. Vasuki (Orthopaedics)",
+    departments: ["Orthopaedics"],
+    role: "Consultant Orthopaedic Surgeon"
+  },
+  {
+    name: "Dr. Arpitha B",
+    label: "Dr. Arpitha B (Anaesthesiology)",
+    departments: ["Anaesthesiology"],
+    role: "Visiting Consultant - Cardiac Anaesthesia"
+  },
+  {
+    name: "Dr. Santosh",
+    label: "Dr. Santosh (Orthopaedics)",
+    departments: ["Orthopaedics"],
+    role: "Consultant Orthopaedic Surgeon"
   },
   {
     name: "Dr. H N Dinesh",

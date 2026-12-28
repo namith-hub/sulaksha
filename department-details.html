@@ -1154,76 +1154,38 @@
               <i data-lucide="chevron-down" class="dropdown-chevron"></i>
             </a>
             <div class="dept-mega-dropdown" id="deptMegaMenu" role="menu" aria-label="Departments Dropdown">
-              <div class="dept-mega-container">
-                <!-- COLUMN 1: CENTRES OF EXCELLENCE -->
-                <div class="dept-mega-col dept-mega-col-excellence">
-                  <div class="dept-col-header">
-                    <span class="dept-col-title">Centres of Excellence</span>
-                  </div>
-                  <ul class="dept-mega-list excellence-list">
-                    <li>
-                      <a href="department-details.html?dept=cardiac-care" class="dept-mega-link">
-                        <i data-lucide="heart-pulse" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Cardiology</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=orthopedics" class="dept-mega-link">
-                        <i data-lucide="bone" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Orthopaedics &amp; Joint Care</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=gastroenterology" class="dept-mega-link">
-                        <i data-lucide="activity" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Gastroenterology &amp; Hepatology</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=neurology" class="dept-mega-link">
-                        <i data-lucide="brain" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Neurology &amp; Brain Health</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=nephrology" class="dept-mega-link">
-                        <i data-lucide="shield-plus" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Nephrology &amp; Renal Care</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="department-details.html?dept=emergency" class="dept-mega-link">
-                        <i data-lucide="ambulance" class="dept-link-icon"></i>
-                        <span class="dept-link-text">Accident &amp; Emergency (24/7)</span>
-                      </a>
-                    </li>
-                  </ul>
-                </div>
-
-                <!-- COLUMN 2: SPECIALITIES -->
+              <div class="dept-mega-container" style="grid-template-columns: 1fr;">
+                <!-- SPECIALITIES (All Departments) -->
                 <div class="dept-mega-col dept-mega-col-specialities">
                   <div class="dept-col-header">
                     <span class="dept-col-title">Specialities</span>
                   </div>
                   <div class="dept-specialities-grid">
-                    <ul class="dept-mega-list">
-                      <li><a href="department-details.html?dept=emergency" class="dept-mega-link"><span class="dept-link-text">Accident &amp; Emergency</span></a></li>
-                      <li><a href="department-details.html?dept=anaesthesiology" class="dept-mega-link"><span class="dept-link-text">Anaesthesiology &amp; Critical Care</span></a></li>
-                      <li><a href="department-details.html?dept=cardiac-care" class="dept-mega-link"><span class="dept-link-text">Cardiology</span></a></li>
-                      <li><a href="department-details.html?dept=gastroenterology" class="dept-mega-link"><span class="dept-link-text">Gastroenterology</span></a></li>
-                      <li><a href="department-details.html?dept=general-medicine" class="dept-mega-link"><span class="dept-link-text">General Medicine</span></a></li>
-                      <li><a href="department-details.html?dept=general-surgery" class="dept-mega-link"><span class="dept-link-text">General Surgery</span></a></li>
-                    </ul>
-                    <ul class="dept-mega-list">
+                    <ul class="dept-mega-list specialities-list">
+                      <li><a href="department-details.html?dept=anaesthesiology" class="dept-mega-link"><span class="dept-link-text">Anaesthesiology</span></a></li>
+                      <li><a href="department-details.html?dept=cardiac-care" class="dept-mega-link"><span class="dept-link-text">Cardiology - Non Interventional</span></a></li>
+                      <li><a href="department-details.html?dept=critical-care" class="dept-mega-link"><span class="dept-link-text">Critical Care</span></a></li>
+                      <li><a href="department-details.html?dept=emergency" class="dept-mega-link"><span class="dept-link-text">Emergency Medicine</span></a></li>
+                      <li><a href="department-details.html?dept=endocrinology" class="dept-mega-link"><span class="dept-link-text">Endocrinology</span></a></li>
+                      <li><a href="department-details.html?dept=gastroenterology" class="dept-mega-link"><span class="dept-link-text">Gastroenterology (Medical, Surgical)</span></a></li>
+                      <li><a href="department-details.html?dept=general-medicine" class="dept-mega-link"><span class="dept-link-text">General Medicine &amp; Diabetology</span></a></li>
+                      <li><a href="department-details.html?dept=general-surgery" class="dept-mega-link"><span class="dept-link-text">General Surgery &amp; Laparoscopic Surgery</span></a></li>
+                      <li><a href="department-details.html?dept=nephrology" class="dept-mega-link"><span class="dept-link-text">Nephrology &amp; Dialysis</span></a></li>
+                      <li><a href="department-details.html?dept=neurology" class="dept-mega-link"><span class="dept-link-text">Neurology &amp; Neuro Surgery</span></a></li>
                       <li><a href="department-details.html?dept=maternity-care" class="dept-mega-link"><span class="dept-link-text">Obstetrics &amp; Gynaecology</span></a></li>
-                      <li><a href="department-details.html?dept=oncology" class="dept-mega-link"><span class="dept-link-text">Oncology</span></a></li>
-                      <li><a href="department-details.html?dept=orthopedics" class="dept-mega-link"><span class="dept-link-text">Orthopaedics</span></a></li>
-                      <li><a href="department-details.html?dept=paediatrics" class="dept-mega-link"><span class="dept-link-text">Paediatrics</span></a></li>
+                    </ul>
+                    <ul class="dept-mega-list specialities-list">
+                      <li><a href="department-details.html?dept=oncology" class="dept-mega-link"><span class="dept-link-text">Oncology (Medical, Surgical)</span></a></li>
+                      <li><a href="department-details.html?dept=orthopedics" class="dept-mega-link"><span class="dept-link-text">Orthopaedic Surgery &amp; Joint Replacement Surgery</span></a></li>
+                      <li><a href="department-details.html?dept=ent" class="dept-mega-link"><span class="dept-link-text">Otorhinolaryngology Surgery</span></a></li>
+                      <li><a href="department-details.html?dept=paediatrics" class="dept-mega-link"><span class="dept-link-text">Paediatrics &amp; Neonatology</span></a></li>
+                      <li><a href="department-details.html?dept=plastic-surgery" class="dept-mega-link"><span class="dept-link-text">Plastic &amp; Reconstructive Surgeries</span></a></li>
                       <li><a href="department-details.html?dept=psychiatry" class="dept-mega-link"><span class="dept-link-text">Psychiatry</span></a></li>
-                      <li><a href="department-details.html?dept=pulmonology" class="dept-mega-link"><span class="dept-link-text">Pulmonology</span></a></li>
+                      <li><a href="department-details.html?dept=pulmonology" class="dept-mega-link"><span class="dept-link-text">Respiratory Medicine</span></a></li>
+                      <li><a href="department-details.html?dept=rheumatology" class="dept-mega-link"><span class="dept-link-text">Rheumatology</span></a></li>
+                      <li><a href="department-details.html?dept=spine-surgery" class="dept-mega-link"><span class="dept-link-text">Spine Surgery</span></a></li>
                       <li><a href="department-details.html?dept=urology" class="dept-mega-link"><span class="dept-link-text">Urology</span></a></li>
-                      <li><a href="department-details.html?dept=nephrology" class="dept-mega-link"><span class="dept-link-text">Nephrology</span></a></li>
-                      <li><a href="department-details.html?dept=neurology" class="dept-mega-link"><span class="dept-link-text">Neurology</span></a></li>
+                      <li><a href="department-details.html?dept=vascular-surgery" class="dept-mega-link"><span class="dept-link-text">Vascular Surgery</span></a></li>
                     </ul>
                   </div>
                   <div class="dept-mega-footer">
@@ -1567,21 +1529,6 @@
         </ul>
       </div>
 
-      <!-- Column 3: Medical Specialities / Departments -->
-      <div class="footer-col">
-        <h3 class="footer-heading">Specialities</h3>
-        <ul class="footer-nav">
-          <li><a href="department-details.html?dept=emergency"><i data-lucide="chevron-right" class="icon-xs"></i> Accident &amp; Emergency</a></li>
-          <li><a href="department-details.html?dept=cardiac-care"><i data-lucide="chevron-right" class="icon-xs"></i> Cardiology</a></li>
-          <li><a href="department-details.html?dept=neurology"><i data-lucide="chevron-right" class="icon-xs"></i> Neuroscience</a></li>
-          <li><a href="department-details.html?dept=orthopedics"><i data-lucide="chevron-right" class="icon-xs"></i> Orthopaedics</a></li>
-          <li><a href="department-details.html?dept=paediatrics"><i data-lucide="chevron-right" class="icon-xs"></i> Paediatrics</a></li>
-          <li><a href="department-details.html?dept=maternity-care"><i data-lucide="chevron-right" class="icon-xs"></i> Obstetrics &amp; Gynaecology</a></li>
-          <li><a href="department-details.html?dept=gastroenterology"><i data-lucide="chevron-right" class="icon-xs"></i> Gastroenterology</a></li>
-          <li><a href="department-details.html?dept=nephrology"><i data-lucide="chevron-right" class="icon-xs"></i> Nephrology &amp; Urology</a></li>
-        </ul>
-      </div>
-
       <!-- Column 4: Contact Information & Social Media -->
       <div class="footer-col footer-col-contact">
         <h3 class="footer-heading">Hospital Desk</h3>
@@ -1789,35 +1736,47 @@
   "cardiac-care": {
     "name": "Cardiology",
     "heroTitle": "Best Cardiology Hospital in Mysore",
-    "category": "Centre of Clinical Excellence",
+    "category": "Heart Health Through Early Diagnosis and Expert Care.",
     "image": "assets/cardiology-heart-ecg.jpg",
     "overviewImg": "assets/journey-cardiology.jpg",
-    "intro": "Comprehensive cardiovascular assessment, preventive heart evaluations and acute cardiac stabilization in Mysuru.",
-    "overview": "Our Cardiology department delivers specialized clinical and preventive cardiovascular care for ischemic heart disease, rhythm disorders and heart failure. Equipped with digital 12-lead ECG, 2D echocardiography and a 24/7 cardiac ICU telemetry monitoring unit.",
+    "intro": "Comprehensive medical evaluation, diagnosis, treatment and preventive care for patients with heart and cardiovascular diseases.",
+    "overview": "The Department of Non-Interventional Cardiology at Sulakshaa Multispecialty Hospital provides comprehensive medical evaluation, diagnosis, treatment and preventive care for patients with heart and cardiovascular diseases. Our department focuses on the early detection and medical management of cardiac conditions, including coronary artery disease, hypertension, heart failure, cardiac arrhythmias and other cardiovascular disorders. Our cardiology team works closely with other medical and surgical specialities to provide personalised treatment plans, risk assessment and long-term cardiac care.",
     "conditions": [
-      "Coronary Artery Disease (CAD)",
-      "Essential Systemic Hypertension",
-      "Cardiac Arrhythmias & Atrial Fibrillation",
-      "Congestive Heart Failure (CHF)",
-      "Atherosclerosis & Hyperlipidemia",
-      "Valvular Heart Disease"
+      "Coronary Artery Disease & Stable Angina",
+      "Hypertension & Hypertensive Emergencies",
+      "Acute & Chronic Heart Failure",
+      "Cardiac Arrhythmias (Atrial Fibrillation, SVT)",
+      "Dyslipidaemia & Cardiovascular Risk Factors",
+      "Unexplained Palpitations & Syncope"
     ],
     "services": [
       {
-        "title": "Resting 12-Lead Electrocardiogram (ECG)",
-        "desc": "Instant bedside multi-channel cardiac rhythm evaluation with immediate cardiologist review."
+        "title": "1. General Cardiology",
+        "desc": "Comprehensive cardiac evaluation, diagnosis and management of coronary artery disease, chest pain, breathlessness, palpitations and long-term cardiac follow-up."
       },
       {
-        "title": "2D Echocardiography & Color Doppler",
-        "desc": "Precision ultrasonic visualization of cardiac chambers, heart valves and ejection fraction."
+        "title": "2. Hypertension Management",
+        "desc": "Diagnosis and treatment of high blood pressure, resistant and secondary hypertension, hypertensive emergencies, and lifestyle counselling."
       },
       {
-        "title": "Preventive Cardiac Health Profiling",
-        "desc": "Comprehensive biomarker testing, lipid profiling and individual cardiovascular risk stratification."
+        "title": "3. Heart Failure Management",
+        "desc": "Medical management of acute and chronic heart failure, fluid overload, optimisation of medications and long-term monitoring."
       },
       {
-        "title": "Coronary Care & ICU Telemetry",
-        "desc": "24/7 continuous cardiac rhythm monitoring in dedicated high-dependency critical care beds."
+        "title": "4. Coronary Artery Disease Management",
+        "desc": "Evaluation of stable angina, medical management of CAD, acute coronary syndromes and secondary prevention after myocardial infarction."
+      },
+      {
+        "title": "5. Cardiac Arrhythmia Management",
+        "desc": "Evaluation of abnormal heart rhythms, atrial fibrillation, supraventricular tachycardia, bradycardia, tachycardia and syncope."
+      },
+      {
+        "title": "6. Preventive Cardiology",
+        "desc": "Cardiovascular risk assessment, lipid and cholesterol management, diabetes-related cardiac risk, and smoking cessation counselling."
+      },
+      {
+        "title": "7. Non-Invasive Cardiac Investigations",
+        "desc": "Electrocardiography (ECG), 2D Echocardiography with Doppler, exercise stress testing (TMT), Holter monitoring and ABPM."
       }
     ],
     "faqs": [
@@ -1838,35 +1797,59 @@
   "orthopedics": {
     "name": "Orthopaedics",
     "heroTitle": "Best Orthopaedics Hospital in Mysore",
-    "category": "Surgical & Trauma Centre of Excellence",
+    "category": "Restoring Movement. Relieving Pain. Rebuilding Lives.",
     "image": "assets/specialty-orthopaedics-rehab.jpg",
     "overviewImg": "assets/orthopaedics-knee-joint.jpg",
-    "intro": "Advanced management of bone fractures, degenerative arthritis, sports injuries, spine discomfort and joint reconstruction.",
-    "overview": "Our Orthopaedics centre delivers specialized musculoskeletal care, surgical fracture stabilization and rehabilitation for bone and joint disorders. Equipped with high-resolution digital radiography, modern fracture casting suites and dedicated physiotherapy units.",
+    "intro": "Comprehensive evaluation, diagnosis and treatment for conditions affecting bones, joints, muscles, ligaments, tendons and the musculoskeletal system.",
+    "overview": "The Department of Orthopaedic Surgery & Joint Replacement Surgery at Sulakshaa Multispecialty Hospital provides comprehensive evaluation, diagnosis and treatment for conditions affecting bones, joints, muscles, ligaments, tendons and the musculoskeletal system. We provide both conservative and surgical treatment options, including fracture management, arthroscopic procedures, joint replacement surgeries and reconstructive orthopaedic interventions.",
     "conditions": [
-      "Traumatic Bone Fractures & Dislocations",
-      "Osteoarthritis (Knee & Hip Arthritis)",
-      "Ligament & Meniscal Tears (ACL / PCL)",
-      "Cervical & Lumbar Spondylosis",
-      "Osteoporosis & Osteopenia",
-      "Rotator Cuff Tears & Adhesive Capsulitis"
+      "Upper & Lower Limb Fractures & Dislocations",
+      "Advanced Osteoarthritis of Knee & Hip",
+      "ACL, PCL & Meniscal Sports Injuries",
+      "Rotator Cuff & Shoulder Instability",
+      "Osteomyelitis & Septic Arthritis",
+      "Paediatric & Foot/Ankle Deformities"
     ],
     "services": [
       {
-        "title": "Emergency Fracture Fixation & Plaster Casting",
-        "desc": "Closed reduction, modern synthetic immobilization and surgical fixation for traumatic bone fractures."
+        "title": "1. General Orthopaedics",
+        "desc": "Diagnosis and treatment of bone and joint pain, joint stiffness, ligament/tendon injuries and degenerative joint conditions."
       },
       {
-        "title": "Joint Preservation & Arthritis Clinic",
-        "desc": "Evidence-based arthritis management, intra-articular injections and mobility enhancement programs."
+        "title": "2. Fracture and Trauma Management",
+        "desc": "Management of simple and complex fractures, internal and external fixation, dislocations and orthopaedic trauma surgery."
       },
       {
-        "title": "High-Resolution Digital Skeletal X-Ray",
-        "desc": "Precision low-dose radiographic imaging for instant bone alignment and joint space assessment."
+        "title": "3. Joint Replacement Surgery",
+        "desc": "Total knee replacement, total hip replacement, partial knee replacement, revision joint replacement and post-operative rehabilitation."
       },
       {
-        "title": "Specialized Orthopaedic Rehabilitation",
-        "desc": "Structured post-surgical and post-injury physiotherapy to restore range of motion and joint strength."
+        "title": "4. Knee Surgery",
+        "desc": "Arthroscopic knee surgery, ACL/PCL reconstruction, meniscal injury management and osteoarthritis care."
+      },
+      {
+        "title": "5. Hip Surgery",
+        "desc": "Hip fractures, hip osteoarthritis, hip replacement surgery, avascular necrosis evaluation and hip dislocations."
+      },
+      {
+        "title": "6. Shoulder and Upper Limb Surgery",
+        "desc": "Rotator cuff injuries, shoulder dislocation, frozen shoulder, elbow, wrist and hand tendon/ligament repair."
+      },
+      {
+        "title": "7. Sports Medicine and Arthroscopy",
+        "desc": "Arthroscopic knee and shoulder procedures, ligament and cartilage repair, sports injury rehabilitation and prevention."
+      },
+      {
+        "title": "8. Paediatric Orthopaedics",
+        "desc": "Congenital limb deformities, clubfoot, childhood fractures, limb length discrepancy and paediatric gait abnormalities."
+      },
+      {
+        "title": "9. Spine, Bone Infection & Foot/Ankle",
+        "desc": "Back and neck pain evaluation, osteomyelitis, septic arthritis, ankle fractures, heel pain and Achilles tendon injuries."
+      },
+      {
+        "title": "10. Orthopaedic Rehabilitation",
+        "desc": "Post-fracture and post-joint replacement physiotherapy, mobility training, muscle strengthening and gait training."
       }
     ],
     "faqs": [
@@ -1883,35 +1866,59 @@
   "gastroenterology": {
     "name": "Medical & Surgical Gastroenterology",
     "heroTitle": "Best Medical & Surgical Gastroenterology Hospital in Mysore",
-    "category": "Digestive, Liver & Surgical GI Centre",
+    "category": "Complete Digestive Care. Better Health. A Healthier Tomorrow.",
     "image": "assets/specialty-gastroenterology.png",
     "overviewImg": "assets/gastroenterology-laparoscopy-model.jpg",
-    "intro": "Comprehensive medical and surgical care for diseases of the digestive system, including the oesophagus, stomach, intestines, liver, pancreas and gallbladder.",
-    "overview": "Our Medical & Surgical Gastroenterology department delivers comprehensive clinical evaluations, advanced diagnostic endoscopy and precision laparoscopic surgery for diseases of the gastrointestinal tract, liver and pancreatobiliary system. Supported by modern endoscopic suites, dedicated surgical theatres and 24/7 high-dependency medical care.",
+    "intro": "Comprehensive medical and surgical evaluation, diagnosis and treatment for diseases affecting the digestive system, liver, pancreas and biliary tract.",
+    "overview": "The Department of Gastroenterology at Sulakshaa Multispecialty Hospital provides comprehensive medical and surgical evaluation, diagnosis and treatment for diseases affecting the digestive system, liver, pancreas and biliary tract. Through a combination of advanced diagnostic evaluation, medical management, endoscopic procedures and surgical interventions, we aim to provide comprehensive care for patients with digestive health problems.",
     "conditions": [
-      "Gastroesophageal Reflux Disease (GERD) & Acid Peptic Disorders",
-      "Gallbladder Calculi (Gallstones) & Cholecystitis",
-      "Peptic Ulcer Disease & Gastrointestinal Bleeding",
-      "Acute & Chronic Pancreatitis",
-      "Chronic Liver Disease & Hepatic Steatosis (Fatty Liver)",
-      "Colorectal Polyps & Gastrointestinal Neoplasms"
+      "Acidity, GERD & Peptic Ulcer Disease",
+      "Fatty Liver, Hepatitis & Cirrhosis",
+      "Ulcerative Colitis & Crohn's Disease (IBD)",
+      "Acute & Chronic Pancreatitis & Gallstones",
+      "Upper & Lower Gastrointestinal Bleeding",
+      "Colorectal Disorders, Piles, Fissure & Fistula"
     ],
     "services": [
       {
-        "title": "Diagnostic & Therapeutic GI Endoscopy",
-        "desc": "Upper gastrointestinal endoscopy and colonoscopy for mucosal examination, biopsies and endoscopic intervention for digestive disorders."
+        "title": "1. General Gastroenterology",
+        "desc": "Diagnosis and management of abdominal pain, acidity, GERD, peptic ulcer disease, dysphagia, gastritis, chronic constipation and diarrhoea."
       },
       {
-        "title": "Advanced Laparoscopic GI Surgery",
-        "desc": "Minimally invasive keyhole surgical procedures including laparoscopic cholecystectomy, appendectomy and intestinal surgical management."
+        "title": "2. Liver Diseases and Hepatology",
+        "desc": "Fatty liver disease, hepatitis, alcoholic liver disease, cirrhosis, portal hypertension, jaundice, hepatic encephalopathy and ascites."
       },
       {
-        "title": "Medical Hepatology & Pancreatobiliary Care",
-        "desc": "Evidence-based medical management for fatty liver disease, hepatic cirrhosis, viral hepatitis and inflammatory pancreatic conditions."
+        "title": "3. Inflammatory Bowel Disease",
+        "desc": "Diagnosis and management of ulcerative colitis and Crohn's disease, flare-up control, nutritional support and long-term monitoring."
       },
       {
-        "title": "Gastrointestinal Surgical Oncology",
-        "desc": "Comprehensive surgical evaluation and tumor resection for benign and malignant conditions of the stomach, colon, liver and pancreas."
+        "title": "4. Pancreatic and Biliary Disorders",
+        "desc": "Acute and chronic pancreatitis, gallstone disease, common bile duct stones, biliary obstruction and pancreatic cyst assessment."
+      },
+      {
+        "title": "5. Gastrointestinal Endoscopy Services",
+        "desc": "Upper GI endoscopy (UGIE), diagnostic and therapeutic endoscopy, colonoscopy, endoscopic biopsy, polypectomy and foreign body removal."
+      },
+      {
+        "title": "6. Gastrointestinal Bleeding Management",
+        "desc": "Evaluation and endoscopic haemostasis for upper and lower GI bleeding, bleeding peptic ulcers and variceal bleeding."
+      },
+      {
+        "title": "7. Surgical Gastroenterology",
+        "desc": "Surgery for oesophageal, stomach, intestinal and colorectal disorders, GI perforations, intestinal obstruction and GI malignancies."
+      },
+      {
+        "title": "8. Hepatobiliary and Pancreatic Surgery",
+        "desc": "Gallbladder surgery, cholecystectomy, biliary tract disorders, liver and pancreatic surgery and multidisciplinary oncology care."
+      },
+      {
+        "title": "9. Colorectal and Intestinal Disorders",
+        "desc": "Irritable bowel syndrome, colorectal polyps, haemorrhoids, fistula, fissure, colorectal cancer evaluation and intestinal obstruction."
+      },
+      {
+        "title": "10. Nutritional and Preventive GI Care",
+        "desc": "Nutritional assessment, dietary counselling for digestive and liver diseases, IBD diet planning and malabsorption management."
       }
     ],
     "faqs": [
@@ -1928,35 +1935,59 @@
   "general-medicine": {
     "name": "General Medicine",
     "heroTitle": "Best General Medicine Hospital in Mysore",
-    "category": "Primary & Multi-System Care",
+    "category": "Comprehensive Medical Care. Better Diabetes Control. Healthier Living.",
     "image": "assets/general-medicine-consultation.png",
     "overviewImg": "assets/dr-laxme-gowda.png",
-    "intro": "Mysuru’s trusted clinical destination for adult health, diabetes control, viral fever triage and multisystem medical conditions.",
-    "overview": "Our General Medicine department delivers comprehensive clinical evaluation, preventive health screening and inpatient management for acute and chronic adult illnesses. Equipped with 24/7 automated diagnostic lab support, dedicated medical wards and high-dependency care units.",
+    "intro": "Comprehensive medical care for adults, focusing on the prevention, diagnosis and treatment of a wide range of acute and chronic medical conditions.",
+    "overview": "The Department of General Medicine & Diabetology at Sulakshaa Multispecialty Hospital provides comprehensive medical care for adults, focusing on the prevention, diagnosis and treatment of a wide range of acute and chronic medical conditions. The diabetology service provides specialised care for patients with Type 1 diabetes, Type 2 diabetes, gestational diabetes and diabetes-related complications, with an emphasis on achieving optimal blood glucose control and preventing long-term complications.",
     "conditions": [
-      "Type 2 Diabetes Mellitus",
-      "Essential Systemic Hypertension",
-      "Tropical Infectious Diseases (Dengue & Malaria)",
-      "Bacterial & Viral Pneumonia",
-      "Hypothyroidism & Hyperthyroidism",
-      "Dyslipidemia & Metabolic Syndrome"
+      "Acute Febrile Illnesses & Infectious Diseases",
+      "Type 1, Type 2 & Gestational Diabetes",
+      "Hypertension & Cardiovascular Risk Factors",
+      "Bronchial Asthma, COPD & Pneumonia",
+      "Electrolyte Imbalances & Acute Kidney Injury",
+      "Geriatric & Lifestyle Metabolic Disorders"
     ],
     "services": [
       {
-        "title": "Comprehensive Master Health Checkup",
-        "desc": "Full-body clinical evaluation, vital monitoring and automated blood chemistry profiling."
+        "title": "1. General Internal Medicine",
+        "desc": "Evaluation and treatment of adult medical conditions, fever, common infections, multisystem comorbidities and preventive screening."
       },
       {
-        "title": "Diabetes Management & Glycemic Control",
-        "desc": "Personalized blood sugar stabilization, HbA1c monitoring and microvascular complication prevention."
+        "title": "2. Diabetes Mellitus Management",
+        "desc": "Type 1, Type 2 and gestational diabetes management, insulin initiation and optimisation, oral medications and HbA1c monitoring."
       },
       {
-        "title": "Acute Febrile Illness & Fever Ward",
-        "desc": "Rapid diagnostic screening, intravenous rehydration and specialist monitoring for seasonal fevers."
+        "title": "3. Diabetic Complications Management",
+        "desc": "Screening and care for diabetic kidney disease, neuropathy, diabetic foot, retinopathy coordination and cardiovascular risk."
       },
       {
-        "title": "Inpatient Medical Care & High Dependency Unit",
-        "desc": "Round-the-clock nursing supervision, physician rounds and medical stabilization for complex multi-system illness."
+        "title": "4. Hypertension and Cardiovascular Risk",
+        "desc": "Diagnosis and treatment of hypertension, resistant hypertension, dyslipidaemia and prevention of heart attack and stroke."
+      },
+      {
+        "title": "5. Infectious Diseases",
+        "desc": "Bacterial and viral infections, respiratory and urinary tract infections, dengue, malaria and sepsis coordination."
+      },
+      {
+        "title": "6. Respiratory and Pulmonary Conditions",
+        "desc": "Management of bronchial asthma, COPD, acute respiratory infections, chronic cough, pneumonia and breathlessness."
+      },
+      {
+        "title": "7. Renal and Metabolic Disorders",
+        "desc": "Initial evaluation of kidney diseases, acute kidney injury, electrolyte imbalances, fluid and acid-base disturbances."
+      },
+      {
+        "title": "8. Geriatric Medicine",
+        "desc": "Comprehensive medical assessment of elderly patients, multiple chronic illnesses, medication optimisation and healthy ageing."
+      },
+      {
+        "title": "9. Lifestyle and Metabolic Disease Management",
+        "desc": "Management of obesity, metabolic syndrome, dyslipidaemia, nutritional counselling and smoking cessation guidance."
+      },
+      {
+        "title": "10. Preventive Medicine and Health Check-ups",
+        "desc": "Comprehensive health assessments, diabetes and hypertension screening, adult vaccination guidance and pre-operative evaluation."
       }
     ],
     "faqs": [
@@ -1973,35 +2004,59 @@
   "nephrology": {
     "name": "Nephrology",
     "heroTitle": "Best Nephrology Hospital in Mysore",
-    "category": "Renal Medicine & Kidney Care",
+    "category": "Protecting Kidney Health. Supporting Better Living.",
     "image": "assets/specialty-nephrology-kidney.jpg",
     "overviewImg": "assets/nephrology-kidney-diagram.jpg",
-    "intro": "Comprehensive clinical management for acute and chronic kidney disease, diabetic nephropathy and hypertension-related renal care.",
-    "overview": "Our Nephrology department delivers specialized medical evaluation and therapeutic management for kidney disorders, fluid imbalances and renal failure. Equipped with automated renal function profiling, color Doppler ultrasonography and dedicated medical ICU support.",
+    "intro": "Comprehensive medical care for patients with kidney diseases, renal disorders and conditions affecting kidney function.",
+    "overview": "The Department of Nephrology & Dialysis at Sulakshaa Multispecialty Hospital provides comprehensive medical care for patients with kidney diseases, renal disorders and conditions affecting kidney function. Our department focuses on the prevention, early diagnosis and management of acute and chronic kidney diseases, hypertension-related kidney complications, electrolyte imbalances, diabetic kidney disease and end-stage renal disease.",
     "conditions": [
-      "Chronic Kidney Disease (CKD Stages 1–5)",
-      "Diabetic Nephropathy & Proteinuria",
-      "Acute Kidney Injury (AKI)",
-      "Hypertensive Nephrosclerosis",
+      "Acute Kidney Injury (AKI) & Chronic Kidney Disease (CKD)",
+      "Diabetic Nephropathy & Renal Hypertension",
       "Glomerulonephritis & Nephrotic Syndrome",
-      "Polycystic Kidney Disease (PKD)"
+      "Electrolyte & Acid-Base Imbalances",
+      "End-Stage Renal Disease Requiring Dialysis",
+      "Lupus Nephritis & Autoimmune Kidney Disorders"
     ],
     "services": [
       {
-        "title": "Renal Function & eGFR Profiling",
-        "desc": "Automated serum creatinine, blood urea, electrolytes and glomerular filtration rate estimation."
+        "title": "1. General Nephrology",
+        "desc": "Evaluation and management of acute and chronic renal disorders, proteinuria, haematuria and kidney function monitoring."
       },
       {
-        "title": "Renal Color Doppler Ultrasonography",
-        "desc": "Non-invasive acoustic imaging of renal parenchymal architecture and renal artery vascular flow."
+        "title": "2. Chronic Kidney Disease Management",
+        "desc": "Early detection and staging of CKD, diabetic and hypertensive kidney disease, anaemia, bone disorders and dietary counselling."
       },
       {
-        "title": "Diabetic Kidney Protection Protocol",
-        "desc": "Targeted blood pressure optimization, proteinuria suppression and microalbuminuria control."
+        "title": "3. Dialysis Services",
+        "desc": "Maintenance haemodialysis, emergency dialysis, dialysis for AKI, complication management and dialysis access coordination."
       },
       {
-        "title": "Inpatient Critical Care Nephrology",
-        "desc": "Specialist fluid balance regulation, electrolyte correction and high-dependency monitoring for renal failure."
+        "title": "4. Electrolyte and Acid-Base Disorders",
+        "desc": "Management of sodium, potassium, calcium and phosphorus imbalances, metabolic acidosis and severe dehydration."
+      },
+      {
+        "title": "5. Glomerular and Autoimmune Kidney Diseases",
+        "desc": "Evaluation and management of glomerulonephritis, nephrotic syndrome, nephritic syndrome and lupus nephritis."
+      },
+      {
+        "title": "6. Hypertension and Renal Disorders",
+        "desc": "Evaluation of renal and resistant hypertension, secondary hypertension and blood pressure optimisation in CKD."
+      },
+      {
+        "title": "7. Diabetic Kidney Disease",
+        "desc": "Screening for diabetic nephropathy, proteinuria assessment and prevention of progression to advanced CKD."
+      },
+      {
+        "title": "8. Critical Care Nephrology",
+        "desc": "AKI management in critically ill patients, sepsis renal support and ICU renal replacement therapy coordination."
+      },
+      {
+        "title": "9. Renal Replacement Therapy & Transplant Care",
+        "desc": "Haemodialysis and peritoneal dialysis assessment, kidney transplant counselling and post-transplant monitoring."
+      },
+      {
+        "title": "10. Preventive Kidney Care",
+        "desc": "Kidney health screening, medication-related kidney injury prevention and regular renal function monitoring."
       }
     ],
     "faqs": [
@@ -2018,36 +2073,47 @@
   "urology": {
     "name": "Urology",
     "heroTitle": "Best Urology Hospital in Mysore",
-    "category": "Genitourinary Specialty Centre",
+    "category": "Advanced Urological Care. Protecting Kidney Health. Restoring Confidence.",
     "image": "assets/urology-genitourinary-surgery.jpg",
     "overviewImg": "assets/urology-urinary-anatomy-model.jpg",
-    "intro": "Comprehensive diagnosis and evidence-based clinical management for kidney stones, prostate enlargement (BPH), urinary tract infections and bladder health.",
-    "overview": "Our Urology Department provides specialized medical and surgical care through advanced diagnostic capabilities and modern treatment techniques. With a focus on precision, clinical excellence and patient comfort, our experienced team offers comprehensive evaluation and management of conditions affecting the kidneys, urinary tract, bladder, prostate and male reproductive system.",
-    "conditionsTitle": "Specialized Areas of Care",
+    "intro": "Comprehensive evaluation, diagnosis and treatment of disorders affecting the kidneys, urinary bladder, ureters, urethra and male reproductive system.",
+    "overview": "The Department of Urology at Sulakshaa Multispecialty Hospital provides comprehensive evaluation, diagnosis and treatment of disorders affecting the kidneys, urinary bladder, ureters, urethra and male reproductive system. We provide medical and surgical treatment through appropriate diagnostic evaluation, endoscopic procedures, minimally invasive interventions and specialised urological surgeries.",
     "conditions": [
-      "Kidney Stone Diagnosis and Advanced Stone Treatment",
-      "Prostate Enlargement and Related Urinary Disorders",
-      "Complex and Recurrent Urinary Tract Infections",
-      "Diagnostic Evaluation of Blood in Urine",
-      "Bladder Control Disorders and Voiding Difficulties",
-      "Male Reproductive Health Conditions and Varicocele Management"
+      "Kidney, Ureteric & Bladder Stones",
+      "Enlarged Prostate (BPH) & Urinary Retention",
+      "Urinary Tract Infections & Haematuria",
+      "Bladder Dysfunction & Urinary Incontinence",
+      "Urological Cancers (Kidney, Bladder, Prostate)",
+      "Male Infertility, Varicocele & Paediatric Urology"
     ],
     "services": [
       {
-        "title": "Kidney & Ureteric Stone Evaluation (NCCT KUB)",
-        "desc": "Low-dose non-contrast CT imaging (NCCT KUB) to detect and assess the location and size of kidney and ureteric stones."
+        "title": "1. General Urology & Emergencies",
+        "desc": "Evaluation of haematuria, UTIs, urinary obstruction, acute urinary retention, renal colic and emergency catheterisation."
       },
       {
-        "title": "Uroflowmetry & Residual Volume Scan",
-        "desc": "Computerized evaluation of urinary stream velocity and bladder emptying efficacy."
+        "title": "2. Kidney Stone Management",
+        "desc": "Diagnosis and treatment of kidney, ureteric and bladder stones, URS, RIRS, PCNL and stone recurrence prevention."
       },
       {
-        "title": "Prostate Health & Serum PSA Testing",
-        "desc": "Comprehensive digital prostate assessment and biomarker monitoring."
+        "title": "3. Prostate & Bladder Disorders",
+        "desc": "BPH management, TURP, overactive bladder, urinary incontinence, bladder outlet obstruction and cystoscopy."
       },
       {
-        "title": "Emergency Urological Triage",
-        "desc": "24/7 relief for acute renal colic pain and emergency urinary retention."
+        "title": "4. Urological Endoscopy & Minimally Invasive Care",
+        "desc": "Diagnostic cystoscopy, ureteroscopy, endoscopic stone removal, DJ stent insertion/removal and transurethral procedures."
+      },
+      {
+        "title": "5. Urological Oncology",
+        "desc": "Evaluation and surgical management of kidney, bladder, prostate and testicular tumours with multidisciplinary planning."
+      },
+      {
+        "title": "6. Male Reproductive & Genitourinary Care",
+        "desc": "Erectile dysfunction, male infertility, varicocele, phimosis, hydrocele and urethral stricture management."
+      },
+      {
+        "title": "7. Paediatric Urology & Preventive Care",
+        "desc": "Childhood UTIs, vesicoureteral reflux, undescended testes, hydration/dietary guidance and long-term follow-up."
       }
     ],
     "faqs": [
@@ -2060,35 +2126,59 @@
   "emergency": {
     "name": "Accident & Emergency",
     "heroTitle": "Best Accident & Emergency Hospital in Mysore",
-    "category": "24/7 Life-Saving Critical Care",
+    "category": "Every Second Matters. Every Life Counts.",
     "image": "assets/emergency-critical-care.jpg",
     "overviewImg": "assets/emergency-trauma-stretcher.jpg",
-    "intro": "Immediate emergency response with 24x7 life-saving critical care, trauma surgery, resuscitation bays and ICU support.",
-    "overview": "Our Accident & Emergency department operates 24/7 to deliver immediate resuscitation, trauma triage and acute medical intervention for life-threatening conditions. Equipped with multi-bed resuscitation bays, point-of-care diagnostics and immediate ICU and surgical backup.",
+    "intro": "Immediate medical attention, rapid assessment, stabilisation and treatment for patients presenting with acute illnesses, injuries and life-threatening medical emergencies.",
+    "overview": "The Department of Emergency Medicine at Sulakshaa Multispecialty Hospital provides immediate medical attention, rapid assessment, stabilisation and treatment for patients presenting with acute illnesses, injuries and life-threatening medical emergencies. Our emergency care team is committed to delivering prompt and coordinated medical services, ensuring timely diagnosis, effective resuscitation and appropriate treatment. Working in close coordination with specialists, surgeons, anaesthesiologists and critical care physicians, we aim to provide seamless emergency care from initial presentation through stabilisation and further treatment.",
     "conditions": [
-      "Acute Myocardial Infarction (Heart Attack)",
-      "Severe Accidental Polytrauma & Head Injury",
-      "Acute Ischemic & Hemorrhagic Stroke",
-      "Acute Respiratory Distress Syndrome (ARDS)",
-      "Septic Shock & Severe Systemic Infection",
-      "Acute Peritonitis & Abdominal Emergencies"
+      "Cardiac Emergencies & Acute Coronary Syndrome",
+      "Acute Stroke, Seizures & Neurological Emergencies",
+      "Road Traffic Accidents & Polytrauma",
+      "Acute Respiratory Failure & Severe Asthma",
+      "Poisoning, Drug Overdose & Venomous Bites",
+      "Acute Abdominal & Surgical Emergencies"
     ],
     "services": [
       {
-        "title": "24/7 Emergency Resuscitation Bay",
-        "desc": "Immediate airway stabilization, defibrillation, central oxygen delivery and continuous multi-parameter telemetry."
+        "title": "1. Medical Emergencies",
+        "desc": "Evaluation and management of acute medical conditions, chest pain, breathlessness, sepsis, altered sensorium, dehydration and diabetic emergencies."
       },
       {
-        "title": "Rapid Trauma & Fracture Triage",
-        "desc": "On-call emergency orthopedic and general surgical evaluation for road traffic injuries and fractures."
+        "title": "2. Cardiac Emergencies",
+        "desc": "Acute coronary syndrome, myocardial infarction, cardiac arrhythmias, acute heart failure, hypertensive emergencies, CPR and post-resuscitation stabilisation."
       },
       {
-        "title": "Point-of-Care Stat Diagnostics",
-        "desc": "Instant bedside 12-lead ECG, troponin cardiac markers, blood gas analysis and emergency X-rays."
+        "title": "3. Neurological Emergencies",
+        "desc": "Acute stroke evaluation, seizures and status epilepticus, sudden loss of consciousness, meningitis, encephalitis and head injuries."
       },
       {
-        "title": "Dedicated Ambulance & Portico Reception",
-        "desc": "Seamless emergency stretcher access with dedicated triage nurses and emergency medical officers."
+        "title": "4. Trauma and Accident Care",
+        "desc": "Road traffic accident management, polytrauma, head and spinal injuries, fractures, dislocations, bleeding and shock stabilisation."
+      },
+      {
+        "title": "5. Respiratory Emergencies",
+        "desc": "Acute respiratory failure, severe asthma, COPD exacerbation, severe pneumonia, pulmonary oedema, airway obstruction and emergency oxygen support."
+      },
+      {
+        "title": "6. Poisoning and Toxicological Emergencies",
+        "desc": "Accidental poisoning, drug overdose, chemical and household poisoning, snakebite, scorpion sting and toxicological complications."
+      },
+      {
+        "title": "7. Surgical and Gastrointestinal Emergencies",
+        "desc": "Acute abdominal emergencies, GI bleeding, acute pancreatitis, appendicitis, intestinal obstruction and emergency surgical referral."
+      },
+      {
+        "title": "8. Emergency Procedures and Resuscitation",
+        "desc": "CPR, Advanced Cardiac Life Support (ACLS), airway management, emergency intubation, defibrillation, vascular access and emergency suturing."
+      },
+      {
+        "title": "9. Emergency Diagnostic Services",
+        "desc": "Emergency ECG, point-of-care blood glucose testing, rapid lab investigations, emergency imaging coordination and bedside ultrasound."
+      },
+      {
+        "title": "10. Emergency Observation and Stabilisation",
+        "desc": "Short-term emergency observation, continuous monitoring of unstable patients, ICU transfer coordination and safe discharge planning."
       }
     ],
     "faqs": [
@@ -2105,35 +2195,59 @@
   "neurology": {
     "name": "Neurology",
     "heroTitle": "Best Neurology Hospital in Mysore",
-    "category": "Brain & Nervous System Sciences",
+    "category": "Advanced Brain and Spine Care. Protecting Every Connection.",
     "image": "assets/specialty-neurology-brain.jpg",
     "overviewImg": "assets/neurology-scan-analysis.jpg",
-    "intro": "Specialist care for stroke rehabilitation, migraine, seizures, cognitive health and nerve disorders.",
-    "overview": "Our Neurology department delivers comprehensive clinical evaluation, diagnostic neuro-imaging and therapeutic management for disorders of the brain, spinal cord and nerves. Equipped with multi-slice CT neuro-imaging, dedicated stroke triage protocols and continuous ICU telemetry.",
+    "intro": "Comprehensive evaluation, diagnosis, medical and surgical management of disorders affecting the brain, spinal cord, peripheral nerves and neuromuscular system.",
+    "overview": "The Department of Neurology & Neurosurgery at Sulakshaa Multispecialty Hospital provides comprehensive evaluation, diagnosis, medical and surgical management of disorders affecting the brain, spinal cord, peripheral nerves and neuromuscular system. Our neurologists and neurosurgeons work closely with radiologists, anaesthesiologists, rehabilitation specialists and critical care physicians to ensure coordinated treatment and recovery.",
     "conditions": [
-      "Acute Ischemic & Hemorrhagic Stroke",
-      "Epilepsy & Seizure Disorders",
-      "Chronic Migraine & Cluster Headaches",
-      "Parkinson's Disease & Tremor Syndromes",
-      "Diabetic Peripheral Neuropathy",
-      "Vestibular Dysfunction & Vertigo Disorders"
+      "Acute Ischaemic & Haemorrhagic Stroke",
+      "Epilepsy, Seizures & Status Epilepticus",
+      "Migraine & Chronic Headache Disorders",
+      "Parkinson's Disease & Movement Disorders",
+      "Peripheral Neuropathy & Neuromuscular Disorders",
+      "Brain Tumours, Hydrocephalus & Head Injuries"
     ],
     "services": [
       {
-        "title": "Emergency Acute Stroke Protocol",
-        "desc": "Stat multi-slice brain CT imaging, vital stabilization and immediate neuro-intensive monitoring."
+        "title": "1. General Neurology",
+        "desc": "Comprehensive neurological evaluation for weakness, numbness, balance disorders, neurological infections and long-term follow-up."
       },
       {
-        "title": "Specialized Headache & Migraine Clinic",
-        "desc": "Comprehensive neurological assessment, trigger analysis and evidence-based preventive therapies."
+        "title": "2. Stroke Management",
+        "desc": "Acute ischaemic and haemorrhagic stroke management, thrombolysis evaluation, TIA care and secondary stroke prevention."
       },
       {
-        "title": "Seizure & Epilepsy Care",
-        "desc": "Clinical classification, optimal anticonvulsant medication titration and lifestyle safety guidance."
+        "title": "3. Epilepsy and Seizure Disorders",
+        "desc": "Diagnosis and management of epilepsy, first-time and recurrent seizures, status epilepticus and EEG-based evaluation."
       },
       {
-        "title": "Peripheral Neuropathy Evaluation",
-        "desc": "Targeted clinical examination, diabetic foot sensory screening and neuropathic symptom relief."
+        "title": "4. Headache and Migraine Disorders",
+        "desc": "Evaluation and preventive treatment of migraine, tension-type headaches, cluster headaches and chronic daily headaches."
+      },
+      {
+        "title": "5. Movement Disorders",
+        "desc": "Management of Parkinson's disease, tremors, dystonia, essential tremor and supportive rehabilitation."
+      },
+      {
+        "title": "6. Peripheral Nerve & Neuromuscular Disorders",
+        "desc": "Diabetic neuropathy, Guillain-Barré syndrome, myasthenia gravis, myopathy and nerve compression syndromes."
+      },
+      {
+        "title": "7. Neurosurgical Services",
+        "desc": "Surgical management of brain tumours, intracranial haemorrhage, traumatic brain injuries and hydrocephalus."
+      },
+      {
+        "title": "8. Brain and Spinal Cord Disorders",
+        "desc": "Evaluation and surgical care of intracranial lesions, spinal cord compression and selected spinal tumours."
+      },
+      {
+        "title": "9. Neurodiagnostic Services",
+        "desc": "Electroencephalography (EEG), nerve conduction studies (NCS), electromyography (EMG) and CT/MRI coordination."
+      },
+      {
+        "title": "10. Neurocritical Care & Rehabilitation",
+        "desc": "ICU neurological monitoring, raised intracranial pressure management, post-stroke and post-surgical rehabilitation."
       }
     ],
     "faqs": [
@@ -2150,35 +2264,59 @@
   "maternity-care": {
     "name": "Obstetrics & Gynaecology",
     "heroTitle": "Best Maternity Hospital in Mysore",
-    "category": "Maternal & Women’s Health Centre",
+    "category": "Caring for Women. Nurturing Life. Empowering Generations.",
     "image": "assets/gynecology-pregnant-consultation.jpg",
     "overviewImg": "assets/gallery-daycare-recovery-ward.jpg",
-    "intro": "Comprehensive maternal health, antenatal monitoring, safe deliveries and women's wellness throughout life.",
-    "overview": "Our Obstetrics & Gynaecology department delivers personalized maternity care, advanced gynecological therapies and preventive screening across every stage of a woman’s life. Equipped with high-resolution pelvic ultrasound, sterile labor delivery suites and dedicated post-natal recovery rooms.",
+    "intro": "Comprehensive healthcare services for women across all stages of life, from adolescence and reproductive health to pregnancy, childbirth, menopause and beyond.",
+    "overview": "The Department of Obstetrics & Gynaecology at Sulakshaa Multispecialty Hospital provides comprehensive healthcare services for women across all stages of life, from adolescence and reproductive health to pregnancy, childbirth, menopause and beyond. Our obstetricians and gynaecologists work closely with paediatricians, neonatologists, anaesthesiologists and other specialists to ensure coordinated care for mothers and newborns.",
     "conditions": [
-      "High-Risk Pregnancy & Gestational Complications",
-      "Polycystic Ovarian Syndrome (PCOS / PCOD)",
-      "Uterine Leiomyomas (Fibroids)",
-      "Endometriosis & Adenomyosis",
-      "Pelvic Inflammatory Disease (PID)",
-      "Pelvic Organ Prolapse & Cervical Dysplasia"
+      "Antenatal Care & High-Risk Pregnancies",
+      "Normal & Caesarean Deliveries",
+      "PCOS, Menstrual Disorders & Abnormal Bleeding",
+      "Uterine Fibroids, Endometriosis & Ovarian Cysts",
+      "Infertility & Adolescent Gynaecology",
+      "Menopause & Gynaecological Cancer Screening"
     ],
     "services": [
       {
-        "title": "Comprehensive Antenatal & Prenatal Care",
-        "desc": "Trimester-wise maternal checkups, fetal growth monitoring, blood pressure tracking and nutritional advice."
+        "title": "1. General Obstetrics",
+        "desc": "Comprehensive antenatal care, routine check-ups, maternal and foetal monitoring, nutritional counselling and birth planning."
       },
       {
-        "title": "High-Resolution Pelvic Ultrasonography",
-        "desc": "Detailed pelvic imaging to assess fetal development, uterine anatomy, ovaries and endometrial thickness."
+        "title": "2. High-Risk Pregnancy Management",
+        "desc": "Management of pregnancy complicated by hypertension, gestational diabetes, multiple pregnancies, IUGR and preterm labour."
       },
       {
-        "title": "PCOS & Hormonal Disorder Management",
-        "desc": "Evidence-based medical therapy, ovulation regulation, insulin resistance management and lifestyle plans."
+        "title": "3. Labour and Delivery Services",
+        "desc": "Normal vaginal delivery, assisted delivery, Caesarean section, foetal heart rate monitoring and emergency obstetric care."
       },
       {
-        "title": "Modern Labor Suites & Post-Natal Wards",
-        "desc": "Sterile, comfortable delivery rooms supported 24/7 by experienced obstetricians and neonatal nurses."
+        "title": "4. Maternal and Postnatal Care",
+        "desc": "Post-delivery maternal monitoring, breastfeeding support, postnatal nutrition and family planning counselling."
+      },
+      {
+        "title": "5. Gynaecological Disorders",
+        "desc": "Menstrual disorders, abnormal uterine bleeding, PCOS, uterine fibroids, endometriosis, adenomyosis and ovarian cysts."
+      },
+      {
+        "title": "6. Gynaecological Surgical Services",
+        "desc": "Hysterectomy, myomectomy, ovarian cystectomy, ectopic pregnancy surgery, diagnostic/operative laparoscopy and hysteroscopy."
+      },
+      {
+        "title": "7. Infertility and Reproductive Health",
+        "desc": "Initial fertility evaluation, ovulation disorder assessment, PCOS-related fertility care and preconception counselling."
+      },
+      {
+        "title": "8. Adolescent & Menopause Health",
+        "desc": "Adolescent menstrual care, menopausal symptom management, osteoporosis risk assessment and preventive screening."
+      },
+      {
+        "title": "9. Gynaecological Cancer Screening",
+        "desc": "Cervical cancer screening, Pap smear, HPV evaluation and breast health screening coordination."
+      },
+      {
+        "title": "10. Family Planning & Emergency Care",
+        "desc": "Contraceptive guidance, IUCD insertion/removal, ectopic pregnancy and obstetric haemorrhage emergencies."
       }
     ],
     "faqs": [
@@ -2195,35 +2333,47 @@
   "paediatrics": {
     "name": "Paediatrics",
     "heroTitle": "Best Paediatric Hospital in Mysore",
-    "category": "Child Health & Adolescent Medicine",
+    "category": "Healthy Beginnings. Happy Childhoods. Brighter Futures.",
     "image": "assets/gallery-reception-lobby.jpg",
     "overviewImg": "assets/facilities-hero-banner.jpg",
-    "intro": "Compassionate child health, immunization schedules, newborn screening and developmental milestones tracking.",
-    "overview": "Our Paediatrics department delivers child-centered medical care, routine developmental assessments and acute inpatient treatment in a warm, reassuring environment. Equipped with cold-chain vaccine storage, pediatric nebulization units and round-the-clock emergency casualty coverage.",
+    "intro": "Comprehensive healthcare services for newborns, infants, children and adolescents, focusing on growth, development, illness prevention and treatment.",
+    "overview": "The Department of Paediatrics & Neonatology at Sulakshaa Multispecialty Hospital provides comprehensive healthcare services for newborns, infants, children and adolescents, focusing on their growth, development, prevention of illnesses and treatment of childhood medical conditions. The neonatology service focuses on the care of newborn babies, including premature infants, low-birth-weight babies and newborns requiring specialised medical attention.",
     "conditions": [
-      "Pediatric Bronchial Asthma & Bronchiolitis",
-      "Acute Pediatric Viral & Bacterial Infections",
-      "Neonatal Hyperbilirubinemia (Jaundice)",
-      "Childhood Nutritional Deficiencies & Rickets",
-      "Pediatric Acute Gastroenteritis",
-      "Atopic Dermatitis & Childhood Eczema"
+      "Newborn Care, Premature & Low-Birth-Weight Infants",
+      "Childhood Fever, Asthma & Respiratory Infections",
+      "Childhood Immunisation & Growth Monitoring",
+      "Paediatric Gastrointestinal & Nutritional Disorders",
+      "Febrile Seizures & Paediatric Emergencies",
+      "Developmental & Behavioural Assessments"
     ],
     "services": [
       {
-        "title": "Complete Pediatric Immunization Program",
-        "desc": "National and IAP schedule vaccinations maintained under strict certified cold-chain refrigeration."
+        "title": "1. General Paediatrics",
+        "desc": "Comprehensive paediatric consultations, fever and infections, respiratory/GI infections, childhood allergies and acute/chronic conditions."
       },
       {
-        "title": "Growth & Developmental Milestone Screening",
-        "desc": "Systematic tracking of physical growth curves, motor milestones, cognitive progression and speech."
+        "title": "2. Neonatal Care & NICU",
+        "desc": "Immediate newborn assessment, care of premature and low-birth-weight babies, neonatal jaundice, sepsis and respiratory support."
       },
       {
-        "title": "Pediatric Nebulization & Respiratory Care",
-        "desc": "Gentle aerosol bronchodilator therapy for acute wheezing, bronchitis and childhood asthma."
+        "title": "3. Growth & Development Monitoring",
+        "desc": "Physical growth, height/weight tracking, developmental milestones, motor/language assessment and early delay identification."
       },
       {
-        "title": "24/7 Pediatric Emergency Triage",
-        "desc": "Immediate medical attention for febrile convulsions, accidental falls, dehydration and high fevers."
+        "title": "4. Childhood Immunisation",
+        "desc": "Routine childhood vaccination, age-appropriate guidance, catch-up vaccination counselling and immunisation record maintenance."
+      },
+      {
+        "title": "5. Paediatric Respiratory & GI Disorders",
+        "desc": "Childhood asthma, bronchiolitis, pneumonia, acute diarrhoeal illnesses, dehydration, abdominal pain and nutritional counselling."
+      },
+      {
+        "title": "6. Paediatric Infectious & Emergency Care",
+        "desc": "Viral/bacterial infections, dengue, malaria, febrile seizures, allergic reactions and stabilisation of critically ill children."
+      },
+      {
+        "title": "7. Adolescent, Behavioural & Preventive Care",
+        "desc": "Adolescent health, puberty and obesity assessment, developmental/autism screening and routine child health check-ups."
       }
     ],
     "faqs": [
@@ -2240,39 +2390,47 @@
   "pulmonology": {
     "name": "Pulmonology",
     "heroTitle": "Best Pulmonology Hospital in Mysore",
-    "category": "Respiratory Medicine & Chest Centre",
+    "category": "Breathing Better. Living Healthier.",
     "image": "assets/pulmonology-lungs-hero.jpg",
     "overviewImg": "assets/pulmonology-lungs-anatomy.jpg",
-    "intro": "Specialized chest medicine for asthma, COPD, pneumonia, sleep apnea and persistent cough management.",
-    "overview": "Our Pulmonology department delivers advanced diagnostic testing and evidence-based medical treatment for lung, airway and sleep-related breathing disorders. Equipped with computerized spirometry, aerosol nebulization suites, high-resolution chest imaging and non-invasive ICU ventilation.",
+    "intro": "Comprehensive evaluation, diagnosis and treatment for diseases affecting the lungs, airways and respiratory system.",
+    "overview": "The Department of Respiratory Medicine at Sulakshaa Multispecialty Hospital provides comprehensive evaluation, diagnosis and treatment for diseases affecting the lungs, airways and respiratory system. Our department focuses on the management of bronchial asthma, chronic obstructive pulmonary disease (COPD), pneumonia, tuberculosis, interstitial lung diseases and sleep-related breathing disorders.",
     "conditions": [
-      "Bronchial Asthma",
+      "Bronchial Asthma & Allergic Airway Disease",
       "Chronic Obstructive Pulmonary Disease (COPD)",
-      "Pneumonia & Bronchitis",
-      "Allergic Rhinitis & Sinusitis",
-      "Sleep Apnea",
-      "Post-Infectious Pulmonary Fibrosis"
+      "Pneumonia & Pulmonary Tuberculosis",
+      "Interstitial Lung Disease (ILD) & Fibrosis",
+      "Obstructive Sleep Apnoea & Snoring",
+      "Acute Respiratory Failure & Chronic Cough"
     ],
     "services": [
       {
-        "title": "Computerized Spirometry & Lung Function (PFT)",
-        "desc": "Precise electronic evaluation of airway resistance, forced vital capacity and bronchodilator reversibility."
+        "title": "1. General Respiratory & Asthma Care",
+        "desc": "Evaluation of chronic cough, breathlessness, bronchial asthma, inhaler technique education and long-term asthma control."
       },
       {
-        "title": "Aerosolized Nebulization & Respiratory Care",
-        "desc": "Rapid relief for acute bronchospasm and wheezing through monitored medical inhalation therapy."
+        "title": "2. COPD & Pulmonary Rehabilitation",
+        "desc": "COPD, chronic bronchitis and emphysema management, exacerbation care, oxygen assessment and breathing exercises."
       },
       {
-        "title": "HRCT – High-Resolution Computed Tomography",
-        "desc": "Diagnostic cross-sectional thoracic imaging to evaluate interstitial lung disease, parenchymal architecture and pulmonary infections."
+        "title": "3. Respiratory Infections & Tuberculosis",
+        "desc": "Community-acquired pneumonia, pulmonary and extrapulmonary tuberculosis, post-TB lung care and fungal infections."
       },
       {
-        "title": "CECT – Contrast-Enhanced Computed Tomography",
-        "desc": "Contrast-enhanced chest computed tomography for detailed anatomical assessment of mediastinal anatomy, thoracic vasculature and chest lesions."
+        "title": "4. Interstitial & Occupational Lung Diseases",
+        "desc": "ILD, pulmonary fibrosis, hypersensitivity pneumonitis, occupational asthma and smoking cessation counselling."
       },
       {
-        "title": "Invasive & Non-Invasive Respiratory Support",
-        "desc": "Respiratory support services including CPAP, BiPAP and invasive mechanical ventilation for patients requiring respiratory care."
+        "title": "5. Sleep Medicine & Breathing Disorders",
+        "desc": "Obstructive sleep apnoea evaluation, sleep study coordination and CPAP assessment and guidance."
+      },
+      {
+        "title": "6. Pulmonary Function & Diagnostic Services",
+        "desc": "Spirometry, PFT, bronchodilator reversibility, six-minute walk test and chest X-ray/CT interpretation."
+      },
+      {
+        "title": "7. Bronchoscopy & Critical Respiratory Care",
+        "desc": "Diagnostic bronchoscopy, BAL, acute respiratory failure, non-invasive ventilation and ICU coordination."
       }
     ],
     "faqs": [
@@ -2334,35 +2492,59 @@
   "general-surgery": {
     "name": "General Surgery",
     "heroTitle": "Best General Surgery Hospital in Mysore",
-    "category": "Minimally Invasive Surgical Centre",
+    "category": "Advanced Surgical Care. Minimally Invasive. Maximum Commitment.",
     "image": "assets/general-surgery-operation-theatre.jpg",
     "overviewImg": "assets/facility-operation-theatre.jpg",
-    "intro": "Advanced minimally invasive laparoscopy, hernia repair, appendectomy and acute surgical operations.",
-    "overview": "Our General Surgery centre delivers precision minimally invasive laparoscopic procedures and general surgical interventions for abdominal and soft-tissue conditions. Equipped with modular operating theatres, laminar airflow HEPA filtration and a continuous post-anesthesia recovery unit.",
+    "intro": "Comprehensive surgical evaluation, treatment and post-operative care for abdominal, gastrointestinal, soft tissue and other surgical conditions.",
+    "overview": "The Department of General Surgery & Laparoscopic Surgery at Sulakshaa Multispecialty Hospital provides comprehensive surgical evaluation, treatment and post-operative care for a wide range of abdominal, gastrointestinal, soft tissue and other surgical conditions. Our department offers both conventional open surgical procedures and minimally invasive laparoscopic techniques, with an emphasis on patient safety, surgical precision, faster recovery and improved treatment outcomes.",
     "conditions": [
-      "Inguinal, Umbilical & Incisional Hernias",
-      "Acute Appendicitis",
-      "Cholelithiasis & Cholecystitis (Gallstones)",
-      "Perianal Fistula, Fissure & Hemorrhoids",
-      "Diabetic Foot Ulcerations & Soft Tissue Abscesses",
-      "Benign Subcutaneous Neoplasms (Lipomas & Cysts)"
+      "Inguinal, Umbilical, Incisional & Ventral Hernias",
+      "Gallstones & Acute Cholecystitis",
+      "Acute Appendicitis & Intestinal Obstruction",
+      "Breast Lumps, Thyroid Swellings & Goitre",
+      "Haemorrhoids (Piles), Fissure & Fistula-in-Ano",
+      "Lipomas, Sebaceous Cysts & Soft Tissue Abscesses"
     ],
     "services": [
       {
-        "title": "Minimally Invasive Laparoscopic Surgery",
-        "desc": "Keyhole laparoscopic appendectomy and hernia repairs resulting in minimal pain, tiny scars and rapid discharge."
+        "title": "1. General Surgical Services",
+        "desc": "Elective and emergency surgical procedures, abdominal surgical disorders, soft tissue conditions, surgical infections and wound care."
       },
       {
-        "title": "Modular Operation Theatres with HEPA Airflow",
-        "desc": "Sterile surgical suites adhering to strict infection control with positive-pressure laminar airflow."
+        "title": "2. Laparoscopic & Minimally Invasive Surgery",
+        "desc": "Laparoscopic cholecystectomy, appendicectomy, hernia repair, diagnostic laparoscopy and adhesiolysis."
       },
       {
-        "title": "Post-Anesthesia Care Unit (PACU)",
-        "desc": "Continuous multi-parameter hemodynamic monitoring by specialized surgical recovery nursing teams."
+        "title": "3. Hernia Surgery",
+        "desc": "Open and laparoscopic repair of inguinal, umbilical, incisional, ventral and recurrent hernias."
       },
       {
-        "title": "Advanced Diabetic Foot & Wound Clinic",
-        "desc": "Surgical wound debridement, negative-pressure wound therapy and specialized antiseptic dressings."
+        "title": "4. Gallbladder and Biliary Surgery",
+        "desc": "Surgical management of gallstone disease, laparoscopic cholecystectomy, acute cholecystitis and gallbladder polyps."
+      },
+      {
+        "title": "5. Appendix and Intestinal Surgery",
+        "desc": "Open and laparoscopic appendicectomy, intestinal obstruction, perforation and abdominal infections."
+      },
+      {
+        "title": "6. Gastrointestinal Surgery",
+        "desc": "Stomach, small bowel and colorectal surgery, peptic ulcer complications and selected GI tumours."
+      },
+      {
+        "title": "7. Breast Surgery",
+        "desc": "Evaluation of breast lumps, benign breast diseases, abscess drainage, breast biopsy and breast-conserving procedures."
+      },
+      {
+        "title": "8. Thyroid and Endocrine Surgery",
+        "desc": "Evaluation of thyroid swellings, thyroidectomy, multinodular goitre and parathyroid disorders."
+      },
+      {
+        "title": "9. Proctology and Anorectal Surgery",
+        "desc": "Management of haemorrhoids (piles), anal fissure, fistula-in-ano, perianal abscess, pilonidal sinus and rectal prolapse."
+      },
+      {
+        "title": "10. Emergency, Trauma & Minor Surgery",
+        "desc": "Emergency abdominal surgery, trauma interventions, excision of lipomas and sebaceous cysts, and pre/post-operative care."
       }
     ],
     "faqs": [
@@ -2379,35 +2561,47 @@
   "plastic-surgery": {
     "name": "Plastic Surgery",
     "heroTitle": "Best Plastic & Reconstructive Surgery Hospital in Mysore",
-    "category": "Plastic, Reconstructive & Aesthetic Surgery Centre",
+    "category": "Restoring Form. Rebuilding Function. Renewing Confidence.",
     "image": "assets/general-surgery-operation-theatre.jpg",
     "overviewImg": "assets/facility-operation-theatre.jpg",
-    "intro": "Comprehensive reconstructive, aesthetic and microsurgical care including rhinoplasty, facial aesthetics, body contouring, fat grafting and trauma reconstruction.",
-    "overview": "Our Plastic, Reconstructive & Aesthetic Surgery department combines surgical precision with artistic restoration. Led by fellowship-trained specialists, the centre offers both complex reconstructive procedures—such as post-trauma, oncoplastic and burn reconstruction—and advanced aesthetic treatments including rhinoplasty, autologous fat grafting, body contouring, hair restoration and non-surgical facial rejuvenation.",
+    "intro": "Comprehensive surgical evaluation and treatment for patients requiring reconstructive, restorative and selected aesthetic surgical procedures.",
+    "overview": "The Department of Plastic & Reconstructive Surgery at Sulakshaa Multispecialty Hospital provides comprehensive surgical evaluation and treatment for patients requiring reconstructive, restorative and selected aesthetic surgical procedures. Our department focuses on restoring the form, function and appearance of body structures affected by congenital abnormalities, trauma, burns, infections, tumours and other acquired conditions.",
     "conditions": [
-      "Facial & Nasal Deformities (Rhinoplasty)",
-      "Post-Trauma & Oncoplastic Reconstructive Defects",
-      "Gynecomastia & Body Contouring Concerns",
-      "Androgenetic Alopecia & Hair Loss",
-      "Facial Aging, Fine Lines & Volume Loss",
-      "Post-Burn Scars & Soft Tissue Reconstruction"
+      "Traumatic Soft Tissue & Facial Injuries",
+      "Burn Injuries, Post-Burn Scars & Contractures",
+      "Hand, Tendon & Nerve Injuries",
+      "Chronic Non-Healing & Diabetic Wounds",
+      "Post-Mastectomy & Post-Tumour Reconstruction",
+      "Congenital & Acquired Deformities & Scar Revision"
     ],
     "services": [
       {
-        "title": "Rhinoplasty & Facial Aesthetic Surgery",
-        "desc": "Precision surgical reshaping of the nose and facial contours tailored to natural harmony and breathing function."
+        "title": "1. General & Reconstructive Surgery",
+        "desc": "Soft tissue reconstruction following trauma, infections or tumour excision, local and regional flap reconstruction and defect closure."
       },
       {
-        "title": "Reconstructive & Microsurgery",
-        "desc": "Complex flap reconstruction, oncoplastic repair, trauma reconstruction and post-burn ear and soft-tissue restoration."
+        "title": "2. Burn Management & Reconstruction",
+        "desc": "Burn wound assessment, skin grafting for burn wounds, post-burn scar management and contracture release procedures."
       },
       {
-        "title": "Autologous Fat Grafting & Body Contouring",
-        "desc": "Safe, natural-looking volume restoration, liposuction, gynecomastia surgery and post-bariatric body sculpting."
+        "title": "3. Skin Grafting & Flap Surgery",
+        "desc": "Split-thickness and full-thickness skin grafting, local/regional flaps and coverage of exposed bones and tendons."
       },
       {
-        "title": "Non-Surgical Facial Rejuvenation & Hair Restoration",
-        "desc": "Botulinum toxin (BOTOX), hyaluronic acid fillers, thread lifts, skin boosters and regenerative cellular therapies for hair restoration."
+        "title": "4. Hand & Microsurgical Procedures",
+        "desc": "Hand injuries, tendon and nerve repair, congenital hand abnormalities and microsurgical reconstruction."
+      },
+      {
+        "title": "5. Facial, Maxillofacial & Breast Reconstruction",
+        "desc": "Facial trauma reconstruction, scar management, post-mastectomy breast reconstruction and oncology coordination."
+      },
+      {
+        "title": "6. Aesthetic & Cosmetic Surgery",
+        "desc": "Scar revision, removal of benign skin lesions, contour correction and individualised aesthetic treatment planning."
+      },
+      {
+        "title": "7. Wound Care, Deformity & Rehabilitation",
+        "desc": "Chronic non-healing wounds, pressure sores, diabetic wound reconstruction, keloid management and post-surgical rehabilitation."
       }
     ],
     "faqs": [
@@ -2421,38 +2615,286 @@
       }
     ]
   },
-  "ent": {
-    "name": "ENT (Ear, Nose & Throat)",
-    "heroTitle": "Best ENT Hospital in Mysore",
-    "category": "Otorhinolaryngology & Head-Neck Centre",
-    "image": "assets/specialty-ent-sciences.jpg",
-    "overviewImg": "assets/ent-anatomy-cross-section.jpg",
-    "intro": "Precision endoscopic diagnosis and care for sinusitis, hearing loss, vertigo, tonsils and nasal disorders.",
-    "overview": "Our ENT department delivers specialized diagnostic evaluations and medical management for disorders of the ear, nose, throat, voice and balance system. Equipped with diagnostic video otoscopy, rigid nasal endoscopy, pure tone audiometry and emergency foreign body removal facilities.",
+  "endocrinology": {
+    "name": "Endocrinology",
+    "heroTitle": "Best Endocrinology & Hormone Care Hospital in Mysore",
+    "category": "Balancing Hormones. Improving Health. Transforming Lives.",
+    "image": "assets/general-medicine-consultation.png",
+    "overviewImg": "assets/facility-pathology-lab.jpg",
+    "intro": "Specialised evaluation, diagnosis and management of hormonal disorders, metabolic conditions and diseases affecting the endocrine system.",
+    "overview": "The Department of Endocrinology at Sulakshaa Multispecialty Hospital provides specialised evaluation, diagnosis and management of hormonal disorders, metabolic conditions and diseases affecting the endocrine system. Our department focuses on the management of diabetes, thyroid disorders, obesity, hormonal imbalances, adrenal disorders, pituitary conditions and metabolic bone diseases. Our endocrinology team provides comprehensive care through detailed clinical assessment, appropriate investigations, individualised treatment and long-term monitoring.",
     "conditions": [
-      "Chronic Suppurative Otitis Media (CSOM)",
-      "Sensorineural & Conductive Hearing Loss",
-      "Chronic Rhinosinusitis & Nasal Polyposis",
-      "Deviated Nasal Septum (DNS) & Turbinate Hypertrophy",
-      "Chronic Tonsillitis & Adenoid Hypertrophy",
-      "Benign Paroxysmal Positional Vertigo (BPPV)"
+      "Type 1, Type 2 & Gestational Diabetes Mellitus",
+      "Hypothyroidism, Hyperthyroidism & Thyroid Nodules",
+      "Obesity, Metabolic Syndrome & Dyslipidaemia",
+      "Polycystic Ovary Syndrome (PCOS) & Hormonal Imbalance",
+      "Osteoporosis & Metabolic Bone Disorders",
+      "Pituitary & Adrenal Gland Disorders"
     ],
     "services": [
       {
-        "title": "Diagnostic Nasal Endoscopy (DNE)",
-        "desc": "High-definition endoscopic visualization of the nasal cavity, sinus ostia and nasopharynx."
+        "title": "1. Diabetes Mellitus Management",
+        "desc": "Diagnosis and management of Type 1, Type 2 and gestational diabetes, insulin therapy optimisation, CGM guidance and complication prevention."
       },
       {
-        "title": "Video Otoscopy & Ear Microsuction",
-        "desc": "High-resolution magnified ear examination and safe, painless removal of impacted cerumen and debris."
+        "title": "2. Thyroid Disorders",
+        "desc": "Hypothyroidism, hyperthyroidism, thyroid nodules, goitre, thyroiditis, autoimmune thyroid disorders and thyroid care during pregnancy."
       },
       {
-        "title": "Pure Tone Audiometry (PTA) Screening",
-        "desc": "Calibrated diagnostic hearing assessments to detect hearing loss degrees and auditory thresholds."
+        "title": "3. Obesity and Metabolic Disorders",
+        "desc": "Medical evaluation of obesity, metabolic syndrome, insulin resistance, dyslipidaemia, weight management and nutritional guidance."
       },
       {
-        "title": "Emergency ENT Care & Foreign Body Removal",
-        "desc": "Immediate clinical relief for severe epistaxis (nosebleeds), acute ear trauma and foreign body impactions."
+        "title": "4. Pituitary Disorders",
+        "desc": "Pituitary adenoma evaluation, hyperprolactinaemia, acromegaly, Cushing's disease, hypopituitarism and diabetes insipidus."
+      },
+      {
+        "title": "5. Adrenal Disorders",
+        "desc": "Cushing's syndrome, Addison's disease, adrenal insufficiency, primary aldosteronism, pheochromocytoma and hormonal monitoring."
+      },
+      {
+        "title": "6. Reproductive and Hormonal Disorders",
+        "desc": "PCOS, menstrual irregularity, male hypogonadism, female hormonal disorders, infertility-related endocrine conditions and menopause assessment."
+      },
+      {
+        "title": "7. Metabolic Bone Disorders",
+        "desc": "Osteoporosis evaluation, Vitamin D deficiency, calcium and phosphorus disorders, hyperparathyroidism and fracture prevention."
+      },
+      {
+        "title": "8. Paediatric and Adolescent Endocrinology",
+        "desc": "Growth and development disorders, short stature, early/delayed puberty, childhood diabetes and paediatric thyroid disorders."
+      },
+      {
+        "title": "9. Endocrine Emergencies",
+        "desc": "Diabetic ketoacidosis (DKA), hyperosmolar hyperglycaemic state (HHS), severe hypoglycaemia, thyroid storm, myxoedema coma and adrenal crisis."
+      },
+      {
+        "title": "10. Endocrine Investigations and Follow-Up",
+        "desc": "Comprehensive hormonal evaluation, thyroid function testing, HbA1c assessment, metabolic risk assessment and long-term follow-up."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "When should I consult an endocrinologist?",
+        "a": "You should consult an endocrinologist for uncontrolled diabetes, thyroid disorders, unexplained weight changes, PCOS, osteoporosis or suspected hormonal imbalances."
+      }
+    ]
+  },
+  "rheumatology": {
+    "name": "Rheumatology",
+    "heroTitle": "Best Rheumatology & Autoimmune Care Hospital in Mysore",
+    "category": "Controlling Inflammation. Restoring Mobility. Improving Lives.",
+    "image": "assets/orthopedics-joint-replacement.png",
+    "overviewImg": "assets/facility-opd-lounge.jpg",
+    "intro": "Specialised evaluation, diagnosis and medical management of autoimmune, inflammatory and musculoskeletal disorders affecting joints, muscles and connective tissues.",
+    "overview": "The Department of Rheumatology at Sulakshaa Multispecialty Hospital provides specialised evaluation, diagnosis and medical management of autoimmune, inflammatory and musculoskeletal disorders affecting joints, muscles, bones and connective tissues. With an emphasis on early diagnosis, disease control, preservation of joint function and improved quality of life, we strive to help patients lead healthier and more active lives.",
+    "conditions": [
+      "Rheumatoid Arthritis & Psoriatic Arthritis",
+      "Systemic Lupus Erythematosus (SLE)",
+      "Ankylosing Spondylitis & Spondyloarthritis",
+      "Gout & Crystal-Induced Arthritis",
+      "Vasculitis & Connective Tissue Diseases",
+      "Osteoarthritis & Osteoporosis"
+    ],
+    "services": [
+      {
+        "title": "1. General Rheumatology & Arthritis Care",
+        "desc": "Evaluation of chronic joint pain, stiffness, swelling, autoimmune diseases and long-term disease monitoring."
+      },
+      {
+        "title": "2. Rheumatoid & Psoriatic Arthritis",
+        "desc": "Early diagnosis, DMARD therapy, biological therapy assessment, disease activity monitoring and joint damage prevention."
+      },
+      {
+        "title": "3. Systemic Lupus Erythematosus (SLE)",
+        "desc": "Lupus diagnosis and management, skin/joint/kidney involvement assessment and immunosuppressive monitoring."
+      },
+      {
+        "title": "4. Spondyloarthritis & Ankylosing Spondylitis",
+        "desc": "Inflammatory back pain, axial and peripheral spondyloarthritis, sacroiliitis treatment and spinal mobility care."
+      },
+      {
+        "title": "5. Gout & Crystal-Induced Arthritis",
+        "desc": "Acute gout attacks, hyperuricaemia treatment, CPPD management and dietary/lifestyle counselling."
+      },
+      {
+        "title": "6. Vasculitis & Connective Tissue Diseases",
+        "desc": "Systemic vasculitis, scleroderma, Sjögren's syndrome, myositis, polymyalgia rheumatica and Raynaud's phenomenon."
+      },
+      {
+        "title": "7. Osteoarthritis, Bone Health & Diagnostics",
+        "desc": "Osteoarthritis, osteoporosis, RF/anti-CCP/ANA testing, joint imaging and physiotherapy rehabilitation."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can autoimmune arthritis be controlled?",
+        "a": "Yes. With early diagnosis and modern DMARDs or biologic therapies, joint inflammation can be effectively controlled to prevent long-term joint damage."
+      }
+    ]
+  },
+  "vascular-surgery": {
+    "name": "Vascular Surgery",
+    "heroTitle": "Best Vascular & Endovascular Surgery Hospital in Mysore",
+    "category": "Restoring Circulation. Preserving Limbs. Protecting Lives.",
+    "image": "assets/general-surgery-operation-theatre.jpg",
+    "overviewImg": "assets/facility-operation-theatre.jpg",
+    "intro": "Comprehensive evaluation, diagnosis and surgical management of diseases affecting the arteries, veins and lymphatic blood vessels throughout the body.",
+    "overview": "The Department of Vascular Surgery at Sulakshaa Multispecialty Hospital provides comprehensive evaluation, diagnosis and surgical management of diseases affecting the arteries, veins and lymphatic blood vessels throughout the body. Our department focuses on peripheral arterial disease, varicose veins, deep vein thrombosis, diabetic vascular complications, vascular injuries and aneurysms.",
+    "conditions": [
+      "Peripheral Arterial Disease (PAD) & Limb Ischaemia",
+      "Varicose Veins & Chronic Venous Insufficiency",
+      "Deep Vein Thrombosis (DVT) & Venous Ulcers",
+      "Diabetic Foot Circulation & Non-Healing Wounds",
+      "Abdominal Aortic & Peripheral Aneurysms",
+      "AV Fistula & Haemodialysis Vascular Access"
+    ],
+    "services": [
+      {
+        "title": "1. General Vascular & PAD Care",
+        "desc": "Evaluation of poor circulation, limb pain/swelling, intermittent claudication, critical limb ischaemia and revascularisation."
+      },
+      {
+        "title": "2. Varicose Veins & Venous Disorders",
+        "desc": "Varicose veins, chronic venous insufficiency, venous ulcers, compression therapy and minimally invasive venous procedures."
+      },
+      {
+        "title": "3. Deep Vein Thrombosis (DVT)",
+        "desc": "Acute DVT diagnosis and management, clot risk assessment, post-thrombotic syndrome and thromboembolic prevention."
+      },
+      {
+        "title": "4. Diabetic Vascular & Limb Salvage",
+        "desc": "Diabetic foot circulation assessment, vascular ulcer care, revascularisation and amputation prevention strategies."
+      },
+      {
+        "title": "5. Aneurysm & Carotid Artery Disorders",
+        "desc": "Abdominal aortic and peripheral aneurysms, EVAR, carotid artery stenosis and stroke prevention planning."
+      },
+      {
+        "title": "6. Endovascular & Vascular Trauma Surgery",
+        "desc": "Peripheral angioplasty, stenting, diagnostic angiography, traumatic arterial/venous repair and acute limb ischaemia."
+      },
+      {
+        "title": "7. Vascular Access, Lymphoedema & Diagnostics",
+        "desc": "AV fistula creation and revision for haemodialysis, lymphoedema care, arterial/venous Doppler and ABI assessment."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is varicose vein treatment painful?",
+        "a": "Modern minimally invasive endovenous laser and radiofrequency procedures are performed under local anesthesia with minimal discomfort and same-day discharge."
+      }
+    ]
+  },
+  "critical-care": {
+    "name": "Critical Care",
+    "heroTitle": "Best Critical Care & ICU Hospital in Mysore",
+    "category": "Advanced Critical Care. Compassion When It Matters Most.",
+    "image": "assets/anaesthesiology-critical-care.png",
+    "overviewImg": "assets/facility-intensive-care.jpg",
+    "intro": "Specialised, round-the-clock medical care for critically ill patients requiring intensive monitoring, advanced life support and multidisciplinary treatment.",
+    "overview": "The Department of Critical Care Medicine at Sulakshaa Multispecialty Hospital provides specialised, round-the-clock medical care for critically ill patients requiring intensive monitoring, advanced life support and multidisciplinary treatment. Our Intensive Care Unit (ICU) is dedicated to managing life-threatening medical and surgical emergencies, severe infections, respiratory failure, cardiac emergencies, neurological complications and multi-organ dysfunction.",
+    "conditions": [
+      "Sepsis, Septic Shock & Multi-Organ Dysfunction",
+      "Acute Respiratory Distress Syndrome (ARDS)",
+      "Cardiogenic Shock & Acute Heart Failure",
+      "Acute Stroke, Status Epilepticus & Coma",
+      "Polytrauma, Severe Head Injury & Haemorrhage",
+      "Diabetic Ketoacidosis (DKA) & Severe Poisoning"
+    ],
+    "services": [
+      {
+        "title": "1. Medical Intensive Care",
+        "desc": "Management of sepsis, septic shock, MODS, ARDS, acute kidney injury, DKA/HHS, severe poisoning and acute liver failure."
+      },
+      {
+        "title": "2. Respiratory Critical Care",
+        "desc": "Invasive mechanical ventilation, non-invasive ventilation (NIV), HFNC, severe pneumonia, ARDS ventilation and tracheostomy care."
+      },
+      {
+        "title": "3. Cardiovascular Critical Care",
+        "desc": "Cardiogenic shock, complicated myocardial infarction, acute heart failure, arrhythmias, hypertensive emergencies and post-resuscitation care."
+      },
+      {
+        "title": "4. Neurological Critical Care",
+        "desc": "Acute stroke, status epilepticus, meningitis, encephalitis, coma, Guillain-Barré syndrome and myasthenic crisis."
+      },
+      {
+        "title": "5. Emergency and Trauma Critical Care",
+        "desc": "Polytrauma, severe head injury, shock, major bleeding, blood transfusion support and post-operative critical care."
+      },
+      {
+        "title": "6. Advanced ICU Procedures",
+        "desc": "Central venous catheterisation, arterial line placement, endotracheal intubation, bedside POCUS, echocardiography and RRT support."
+      },
+      {
+        "title": "7. Specialised Critical Care Services",
+        "desc": "24/7 continuous monitoring, infection control, ICU nutrition, pain/sedation/delirium management and family counselling."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is the ICU staffed 24/7?",
+        "a": "Yes, our Intensive Care Unit is staffed 24/7 by critical care specialists, resident doctors and trained ICU nurses."
+      }
+    ]
+  },
+  "ent": {
+    "name": "ENT (Ear, Nose & Throat)",
+    "heroTitle": "Best ENT Hospital in Mysore",
+    "category": "Better Hearing. Clearer Breathing. Healthier Living.",
+    "image": "assets/specialty-ent-sciences.jpg",
+    "overviewImg": "assets/ent-anatomy-cross-section.jpg",
+    "intro": "Comprehensive evaluation, diagnosis and treatment of disorders affecting the ear, nose, throat, head and neck.",
+    "overview": "The Department of Otorhinolaryngology (ENT) Surgery at Sulakshaa Multispecialty Hospital provides comprehensive evaluation, diagnosis and treatment of disorders affecting the ear, nose, throat, head and neck. We provide medical and surgical treatment through appropriate diagnostic evaluation, endoscopic procedures and specialised ENT surgical interventions.",
+    "conditions": [
+      "Ear Infections, Hearing Loss & Tinnitus",
+      "Allergic Rhinitis, Chronic Sinusitis & Nasal Polyps",
+      "Recurrent Tonsillitis & Adenoid Enlargement",
+      "Hoarseness, Voice & Swallowing Disorders",
+      "Vertigo, BPPV & Balance Disorders",
+      "Head & Neck Swellings & Salivary Gland Disorders"
+    ],
+    "services": [
+      {
+        "title": "1. General ENT Services",
+        "desc": "Comprehensive ENT consultation for ear pain, nasal obstruction, throat discomfort, recurrent infections and swallowing difficulties."
+      },
+      {
+        "title": "2. Ear Disorders & Hearing Rehabilitation",
+        "desc": "Otitis media, eardrum perforations, tinnitus, pure tone audiometry (PTA), tympanometry and hearing aid counselling."
+      },
+      {
+        "title": "3. Nose and Sinus Disorders",
+        "desc": "Allergic rhinitis, chronic sinusitis, deviated nasal septum, nasal polyps, recurrent nosebleeds and smell disorders."
+      },
+      {
+        "title": "4. Endoscopic ENT Procedures",
+        "desc": "Diagnostic nasal endoscopy, diagnostic laryngoscopy, flexible nasopharyngoscopy and endoscopic biopsy."
+      },
+      {
+        "title": "5. Throat and Laryngeal Disorders",
+        "desc": "Recurrent tonsillitis, adenoid enlargement, pharyngitis, laryngitis, vocal cord disorders and sleep-related airway conditions."
+      },
+      {
+        "title": "6. ENT Surgical Services",
+        "desc": "Tonsillectomy, adenoidectomy, septoplasty, functional endoscopic sinus surgery (FESS), myringotomy, tympanoplasty and mastoid surgery."
+      },
+      {
+        "title": "7. Head and Neck Surgery",
+        "desc": "Evaluation of neck swellings, salivary gland disorders, benign head and neck lesions and oncology coordination."
+      },
+      {
+        "title": "8. Paediatric ENT Services",
+        "desc": "Childhood ear infections, hearing loss assessment, enlarged tonsils/adenoids and foreign body removal."
+      },
+      {
+        "title": "9. Vertigo and Balance Disorders",
+        "desc": "Dizziness and vertigo evaluation, BPPV manoeuvres, vestibular disorders and neurology coordination."
+      },
+      {
+        "title": "10. Emergency ENT, Voice & Swallowing",
+        "desc": "Severe nosebleeds, airway ENT emergencies, persistent hoarseness and speech/swallowing rehabilitation."
       }
     ],
     "faqs": [
@@ -2468,81 +2910,129 @@
   },
   "anaesthesiology": {
     "name": "Anaesthesiology",
-    "heroTitle": "Best Anaesthesiology & Critical Care in Mysore",
-    "category": "Perioperative Medicine & Intensive Care",
+    "heroTitle": "Department of Anaesthesiology | Sulakshaa Multispecialty Hospital",
+    "category": "Safe Anaesthesia. Painless Procedures. Better Recovery.",
     "image": "assets/specialty-anaesthesiology-care.jpg",
     "overviewImg": "assets/anaesthesiology-ot-surgery.jpg",
-    "intro": "Vigilant perioperative anesthesia, continuous surgical telemetry, pain management and ICU ventilator care.",
-    "overview": "Our Anaesthesiology & Critical Care department provides comprehensive pre-operative risk assessment, vigilant intraoperative anesthesia and post-operative critical care. Equipped with multi-channel vital telemetry, advanced anesthesia workstations and continuous intensive care ventilator monitoring.",
+    "intro": "Comprehensive anaesthesia, perioperative care, pain management and emergency anaesthesia services to ensure patient safety and comfort throughout surgical and diagnostic procedures.",
+    "overview": "The Department of Anaesthesiology at Sulakshaa Multispecialty Hospital provides comprehensive anaesthesia, perioperative care, pain management and emergency anaesthesia services to ensure patient safety and comfort throughout surgical and diagnostic procedures. Our department plays a vital role in the surgical journey of every patient, beginning with pre-anaesthesia evaluation and preparation, continuing through safe administration of anaesthesia during surgery, and extending to post-operative recovery and pain management. Our team of qualified anaesthesiologists works closely with surgeons, physicians, nurses and critical care specialists to deliver individualised anaesthesia care based on each patient's medical condition, surgical requirements and risk profile.",
     "conditions": [
-      "Pre-Operative Cardiopulmonary Comorbidities",
-      "Critical Airway Compromise & Difficult Intubation",
-      "Severe Sepsis & Hemodynamic Instability",
-      "Acute Respiratory Failure & Ventilator Dependence",
-      "Acute Post-Surgical Pain Syndromes",
-      "Multi-Organ Dysfunction Syndrome (MODS)"
+      "General & Regional Anaesthesia",
+      "Obstetric & Paediatric Anaesthesia",
+      "Pre-Anaesthesia Evaluation (PAC) & Perioperative Care",
+      "Acute Post-Operative Pain Management & ERAS",
+      "Emergency Anaesthesia & Difficult Airway Management",
+      "High-Risk Surgical & Comorbid Patient Anaesthesia"
     ],
     "services": [
       {
-        "title": "Pre-Anesthetic Checkup (PAC) Clinic",
-        "desc": "Comprehensive organ function review, cardiopulmonary optimization and personalized anesthesia planning."
+        "title": "1. General Anaesthesia",
+        "desc": "Administration of general anaesthesia for major and minor surgical procedures, airway management and endotracheal intubation, intraoperative monitoring of vital parameters, haemodynamic and respiratory stability, and smooth emergence and recovery."
       },
       {
-        "title": "Multi-Modal Anesthesia Delivery",
-        "desc": "Precision general, spinal, epidural and targeted ultrasound-guided peripheral nerve block techniques."
+        "title": "2. Regional Anaesthesia",
+        "desc": "Spinal, epidural and combined spinal-epidural anaesthesia, peripheral nerve blocks, ultrasound-guided regional anaesthesia, upper and lower limb nerve blocks, and regional techniques for orthopaedic procedures and post-operative pain relief."
       },
       {
-        "title": "Intraoperative Vital Telemetry Monitoring",
-        "desc": "Continuous real-time tracking of invasive blood pressure, capnography, ECG and oxygen saturation."
+        "title": "3. Obstetric Anaesthesia",
+        "desc": "Anaesthesia services for Caesarean section, spinal and epidural anaesthesia, labour analgesia during childbirth, emergency obstetric anaesthesia, and perioperative management of high-risk obstetric patients."
       },
       {
-        "title": "24/7 Intensivist & Critical Care Coverage",
-        "desc": "Senior anesthesiologists managing high-dependency beds, ventilator care and immediate code response."
+        "title": "4. Paediatric Anaesthesia",
+        "desc": "Anaesthesia for infants and children undergoing surgical procedures, pre-anaesthesia assessment, paediatric airway management, age-appropriate anaesthesia techniques, and post-operative pain management in children."
+      },
+      {
+        "title": "5. Anaesthesia for Specialities & Surgical Procedures",
+        "desc": "Anaesthesia for general surgical, orthopaedic and trauma, gynaecological, urological, ENT, ophthalmic, laparoscopic and minimally invasive procedures, as well as emergency and major surgical interventions."
+      },
+      {
+        "title": "6. Pre-Anaesthesia Evaluation & Perioperative Care",
+        "desc": "Comprehensive pre-anaesthesia check-up (PAC), cardiac and respiratory fitness evaluation, airway assessment, optimisation of associated medical conditions before surgery, patient counselling, and individualised anaesthesia planning."
+      },
+      {
+        "title": "7. Post-Operative Pain Management",
+        "desc": "Assessment and management of acute post-operative pain, multimodal analgesia, patient-controlled analgesia (PCA), epidural analgesia, regional nerve blocks, PONV management, and Enhanced Recovery After Surgery (ERAS) support."
+      },
+      {
+        "title": "8. Emergency Anaesthesia & Airway Management",
+        "desc": "Emergency airway management, rapid sequence induction (RSI), emergency anaesthesia for trauma patients, difficult airway management, resuscitation support, and coordination with emergency medicine and critical care teams."
+      },
+      {
+        "title": "9. Advanced Anaesthesia Procedures & Interventions",
+        "desc": "Endotracheal intubation, supraglottic airway and LMA insertion, ultrasound-guided nerve blocks, spinal and epidural procedures, central venous catheterisation, arterial line insertion, and invasive/non-invasive haemodynamic monitoring."
+      },
+      {
+        "title": "10. Specialised Anaesthesia Services",
+        "desc": "Anaesthesia for high-risk surgical patients, cardiac and respiratory comorbidities, elderly patients, diabetes and hypertension, sedation for diagnostic procedures, day-care surgery, PACU management, and post-operative ICU coordination."
       }
     ],
     "faqs": [
       {
-        "q": "What is a Pre-Anesthetic Checkup (PAC)?",
-        "a": "A PAC evaluates your medical history, allergies, cardiopulmonary health and current medications before surgery to ensure maximum anesthesia safety."
+        "q": "What is a Pre-Anaesthetic Checkup (PAC)?",
+        "a": "A PAC evaluates your medical history, allergies, cardiopulmonary health, airway and diagnostic reports before surgery to optimise your condition and plan the safest individualised anaesthesia."
       },
       {
         "q": "Why is fasting required prior to surgery?",
-        "a": "Fasting prevents stomach contents from entering the lungs (aspiration) while your protective airway reflexes are asleep under anesthesia."
+        "a": "Fasting prevents stomach contents from entering the lungs (aspiration) while your protective airway reflexes are asleep under anaesthesia."
       }
     ]
   },
   "oncology": {
     "name": "Oncology",
     "heroTitle": "Best Oncology & Cancer Care in Mysore",
-    "category": "Preventive & Medical Oncology Centre",
+    "category": "Fighting Cancer with Expertise, Hope and Compassion.",
     "image": "assets/specialty-oncology-ribbon.jpg",
     "overviewImg": "assets/oncology-cancer-cell-microscopy.jpg",
-    "intro": "Compassionate cancer screening, early symptom triage, histological coordination and multidisciplinary guidance.",
-    "overview": "Our Oncology service provides compassionate cancer screening, early symptom evaluation and multidisciplinary clinical coordination. Equipped with automated tumor marker testing, diagnostic cross-sectional imaging and seamless pathology coordination.",
+    "intro": "Comprehensive evaluation, diagnosis and treatment for patients with cancer and related conditions through medical and surgical oncology services.",
+    "overview": "The Department of Oncology at Sulakshaa Multispecialty Hospital provides comprehensive evaluation, diagnosis and treatment for patients with cancer and related conditions through medical and surgical oncology services. Our oncology team works closely with surgeons, radiologists, pathologists, anaesthesiologists, physicians and palliative care specialists to develop treatment plans based on the type, stage and clinical condition of each patient.",
     "conditions": [
-      "Breast Carcinoma & Benign Breast Neoplasms",
-      "Cervical Dysplasia & Gynecological Malignancies",
-      "Oral Cavity Pre-Malignant Lesions & Carcinomas",
-      "Colorectal & Gastrointestinal Malignancies",
-      "Malignant Lymphomas & Lymphadenopathy",
-      "Neoplastic Pain & Cancer Cachexia Syndromes"
+      "Breast Cancer & Benign Breast Lesions",
+      "Gastrointestinal & Colorectal Malignancies",
+      "Gynaecological Cancers (Cervical, Ovarian, Uterine)",
+      "Head, Neck & Oral Cavity Cancers",
+      "Solid Organ & Haematological Malignancies",
+      "Cancer-Related Pain & Palliative Care Needs"
     ],
     "services": [
       {
-        "title": "Comprehensive Cancer Screening Checkup",
-        "desc": "Targeted multi-organ clinical assessments, tumor marker analysis and preventive health profiling."
+        "title": "1. Medical Oncology",
+        "desc": "Evaluation and medical management of solid organ and haematological malignancies, systemic anticancer planning and long-term follow-up."
       },
       {
-        "title": "Histopathology & Biopsy Coordination",
-        "desc": "Precise tissue processing, cytology evaluation and immunohistochemistry with accredited laboratories."
+        "title": "2. Surgical Oncology",
+        "desc": "Surgical evaluation and excision of malignant tumours, oncological breast, GI, thyroid and soft tissue surgeries."
       },
       {
-        "title": "Multidisciplinary Second Opinion Board",
-        "desc": "Thorough review of diagnostic radiology, clinical staging and individualized medical plans."
+        "title": "3. Breast Oncology",
+        "desc": "Evaluation of breast lumps, breast-conserving surgery, mastectomy, axillary lymph node surgery and adjuvant treatment coordination."
       },
       {
-        "title": "Supportive Pain & Palliative Care",
-        "desc": "Specialist relief for cancer-related discomfort, nausea, appetite loss and chronic pain management."
+        "title": "4. Gastrointestinal Oncology",
+        "desc": "Evaluation and surgical management of oesophageal, stomach, colorectal, liver, pancreatic and gallbladder cancers."
+      },
+      {
+        "title": "5. Gynaecological Oncology",
+        "desc": "Evaluation and surgical management of cervical, ovarian, uterine, endometrial, vulvar and vaginal cancers."
+      },
+      {
+        "title": "6. Head and Neck Oncology",
+        "desc": "Evaluation and surgical management of oral cavity, tongue, throat, laryngeal, thyroid and salivary gland tumours."
+      },
+      {
+        "title": "7. Chemotherapy & Systemic Treatment",
+        "desc": "Individualised chemotherapy planning, administration, side-effect management and treatment response monitoring."
+      },
+      {
+        "title": "8. Cancer Diagnosis and Staging",
+        "desc": "Tumour biopsy coordination, histopathology, cancer staging, CT/MRI/PET-CT coordination and tumour marker assessment."
+      },
+      {
+        "title": "9. Supportive and Palliative Care",
+        "desc": "Cancer pain management, nutritional support, nausea/fatigue control and psychological counselling for patients and families."
+      },
+      {
+        "title": "10. Cancer Prevention and Screening",
+        "desc": "Breast, cervical and oral cancer screening guidance, tobacco cessation counselling and post-treatment surveillance."
       }
     ],
     "faqs": [
@@ -2559,35 +3049,47 @@
   "psychiatry": {
     "name": "Psychiatry",
     "heroTitle": "Best Psychiatry Hospital in Mysore",
-    "category": "Mental Health & Behavioral Sciences",
+    "category": "Mental Wellness Matters. Compassion Begins with Understanding.",
     "image": "assets/specialty-psychiatry.jpg",
     "overviewImg": "assets/gallery-daycare-recovery-ward.jpg",
-    "intro": "Confidential, empathetic mental health care, counseling, anxiety management and evidence-based behavioral therapy.",
-    "overview": "Our Psychiatry & Behavioral Health department provides confidential clinical consultations, psychological counseling and medical therapy for emotional and mental well-being. Delivered in a private, supportive setting by experienced psychiatrists and clinical psychologists.",
+    "intro": "Comprehensive mental healthcare services for individuals experiencing emotional, behavioural, psychological and psychiatric difficulties.",
+    "overview": "The Department of Psychiatry at Sulakshaa Multispecialty Hospital provides comprehensive mental healthcare services for individuals experiencing emotional, behavioural, psychological and psychiatric difficulties. Our department focuses on the prevention, early identification, diagnosis and treatment of depression, anxiety disorders, stress-related conditions, bipolar disorder, schizophrenia, sleep disorders and substance use disorders.",
     "conditions": [
-      "Generalized Anxiety Disorder (GAD) & Panic Disorder",
-      "Major Depressive Disorder (MDD)",
-      "Obsessive-Compulsive Disorder (OCD)",
-      "Chronic Insomnia & Sleep Architecture Disorders",
-      "Bipolar Affective Disorder (BPAD)",
-      "Mild Cognitive Impairment & Dementia Syndromes"
+      "Depression, Bipolar & Mood Disorders",
+      "Generalised Anxiety, Panic, OCD & PTSD",
+      "Schizophrenia & Psychotic Disorders",
+      "Insomnia & Stress-Related Sleep Disorders",
+      "Alcohol, Tobacco & Substance Use Disorders",
+      "Child, Adolescent & Geriatric Mental Health"
     ],
     "services": [
       {
-        "title": "Confidential Psychiatric Evaluation",
-        "desc": "Thorough, dignified diagnostic assessment in dedicated private consultation suites."
+        "title": "1. General Psychiatry",
+        "desc": "Comprehensive psychiatric evaluation, diagnosis, medication management, long-term follow-up and family mental health education."
       },
       {
-        "title": "Pharmacotherapy & Medication Management",
-        "desc": "Evidence-based neurochemical stabilization regimens with close follow-up and monitoring."
+        "title": "2. Depression & Mood Disorders",
+        "desc": "Major depressive disorder, persistent depressive disorder, bipolar affective disorder and relapse prevention."
       },
       {
-        "title": "Cognitive & Sleep Hygiene Counseling",
-        "desc": "Structured behavioural strategies and relaxation techniques to restore natural sleep patterns."
+        "title": "3. Anxiety & Stress-Related Disorders",
+        "desc": "Generalised anxiety, panic disorder, social anxiety, phobias, OCD, PTSD, adjustment disorders and stress coping strategies."
       },
       {
-        "title": "Family Guidance & Psychoeducation",
-        "desc": "Compassionate caregiver counseling to foster understanding, emotional resilience and recovery at home."
+        "title": "4. Psychotic & Sleep Disorders",
+        "desc": "Schizophrenia, acute psychotic episodes, delusional disorders, insomnia and sleep hygiene counselling."
+      },
+      {
+        "title": "5. Substance Use & Addiction Psychiatry",
+        "desc": "Alcohol and tobacco dependence assessment, withdrawal management, de-addiction counselling and relapse prevention."
+      },
+      {
+        "title": "6. Child, Adolescent & Geriatric Psychiatry",
+        "desc": "ADHD, autism-related concerns, adolescent depression, dementia behavioural symptoms and caregiver counselling."
+      },
+      {
+        "title": "7. Counselling, Crisis & Neuropsychiatry",
+        "desc": "Individual and family counselling, acute psychiatric crisis intervention, and post-stroke/epilepsy psychiatric care."
       }
     ],
     "faqs": [
@@ -2604,35 +3106,47 @@
   "spine-surgery": {
     "name": "Spine Surgery",
     "heroTitle": "Best Spine Surgery Hospital in Mysore",
-    "category": "Neuro-Spinal & Orthopaedic Spine Centre",
+    "category": "Advanced Spine Care. Restoring Strength. Reclaiming Movement.",
     "image": "assets/specialty-spine-surgery.jpg",
     "overviewImg": "assets/orthopaedics-spine-model.jpg",
-    "intro": "Advanced management of spinal disc herniations, degenerative spondylosis, scoliosis, robotic minimally invasive spine surgery and neuropathic spine care in Mysuru.",
-    "overview": "Our Spine Surgery centre delivers advanced medical and surgical care for spinal disc disease, nerve compression and spinal deformities. Equipped with micro-endoscopic surgical instrumentation, digital spinal radiography and specialized post-operative rehabilitation.",
+    "intro": "Comprehensive evaluation, diagnosis and surgical management of disorders affecting the cervical, thoracic and lumbar spine.",
+    "overview": "The Department of Spine Surgery at Sulakshaa Multispecialty Hospital provides comprehensive evaluation, diagnosis and surgical management of disorders affecting the cervical, thoracic and lumbar spine. Our department focuses on slipped discs, degenerative disc disease, spinal stenosis, spondylolisthesis, spinal deformities, spinal fractures and spinal infections.",
     "conditions": [
-      "Lumbar & Cervical Disc Herniations (Slip Disc)",
-      "Lumbar Canal Stenosis & Neurogenic Claudication",
-      "Degenerative Spondylolisthesis & Spinal Instability",
-      "Traumatic Vertebral Fractures & Spinal Cord Injuries",
-      "Cervical & Lumbar Radiculopathy (Sciatica)",
-      "Structural Spinal Deformities (Scoliosis & Kyphosis)"
+      "Cervical & Lumbar Disc Prolapse (Slipped Disc)",
+      "Sciatica, Radiculopathy & Spinal Stenosis",
+      "Cervical & Lumbar Spondylosis",
+      "Scoliosis, Kyphosis & Spinal Deformities",
+      "Vertebral Fractures & Spinal Trauma",
+      "Spinal Tumours & Spinal Tuberculosis"
     ],
     "services": [
       {
-        "title": "Minimally Invasive Spine Surgery (MISS)",
-        "desc": "Micro-endoscopic decompression and discectomy through minimal keyhole incisions for faster recovery."
+        "title": "1. General, Cervical & Lumbar Spine Care",
+        "desc": "Evaluation of neck and back pain, cervical/lumbar spondylosis, disc prolapse, sciatica and radiculopathy."
       },
       {
-        "title": "Spinal Fusion & Stabilization",
-        "desc": "Precision titanium pedicle screw fixation and cage reconstruction for spinal instability."
+        "title": "2. Minimally Invasive Spine Surgery",
+        "desc": "Minimally invasive lumbar decompression, microdiscectomy, endoscopic spine surgery and nerve compression relief."
       },
       {
-        "title": "Spinal Trauma & Fracture Care",
-        "desc": "Emergency surgical stabilization and neural decompression for acute traumatic spinal injuries."
+        "title": "3. Spinal Decompression & Disc Surgery",
+        "desc": "Cervical and lumbar discectomy, microdiscectomy, laminectomy, laminotomy and stenosis decompression."
       },
       {
-        "title": "Conservative Spine & Pain Clinic",
-        "desc": "Targeted epidural injections, facet joint blocks and structured spinal physiotherapy rehabilitation."
+        "title": "4. Spinal Fusion & Stabilisation",
+        "desc": "Cervical and lumbar spinal fusion, posterior instrumentation and management of spinal instability."
+      },
+      {
+        "title": "5. Spinal Deformity & Trauma Management",
+        "desc": "Scoliosis and kyphosis correction, vertebral fractures, traumatic instability and spinal cord compression."
+      },
+      {
+        "title": "6. Spinal Tumours, Infections & Paediatric Spine",
+        "desc": "Metastatic and primary spinal tumours, spinal tuberculosis, vertebral osteomyelitis and paediatric scoliosis."
+      },
+      {
+        "title": "7. Spinal Pain & Post-Surgical Rehabilitation",
+        "desc": "Epidural injection coordination, facet joint assessment, physiotherapy and ergonomic/posture education."
       }
     ],
     "faqs": [
@@ -3049,6 +3563,10 @@
         'pulmonology': (d) => /pulmonology|chest\s*medicine|respiratory/i.test(d.speciality) || /pulmonology|chest\s*medicine|respiratory/i.test(d.department),
         'dermatology': (d) => /dermatology|skin/i.test(d.speciality) || /dermatology|skin/i.test(d.department),
         'plastic-surgery': (d) => /plastic|reconstructive|aesthetic/i.test(d.speciality) || /plastic|reconstructive|aesthetic/i.test(d.department) || /plastic\s*surgeon/i.test(d.role),
+        'endocrinology': (d) => /endocrin/i.test(d.speciality) || /endocrin/i.test(d.department),
+        'rheumatology': (d) => /rheumat/i.test(d.speciality) || /rheumat/i.test(d.department),
+        'vascular-surgery': (d) => /vascular/i.test(d.speciality) || /vascular/i.test(d.department),
+        'critical-care': (d) => /critical\s*care|icu|anaesth/i.test(d.speciality) || /critical\s*care|icu|anaesth/i.test(d.department),
         'anaesthesiology': (d) => /anaesth|anaeth|anesth/i.test(d.speciality) || /anaesth|anaeth|anesth/i.test(d.department),
         'emergency': (d) => /emergency|trauma|casualty/i.test(d.speciality) || /emergency|trauma|casualty/i.test(d.department)
       };
