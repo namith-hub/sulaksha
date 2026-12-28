@@ -572,12 +572,6 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     role: "Consultant Neuro Physician"
   },
   {
-    name: "Dr. Sumangala",
-    label: "Dr. Sumangala (General Medicine)",
-    departments: ["General Medicine"],
-    role: "Consultant Physician"
-  },
-  {
     name: "Dr. H N Dinesh",
     label: "Dr. H N Dinesh (Surgical Gastroenterology)",
     departments: ["Gastroenterology"],
