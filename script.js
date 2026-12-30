@@ -578,12 +578,6 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     role: "Senior Consultant General Surgeon, Endoscopic & Laparoscopic Surgeon"
   },
   {
-    name: "Dr. Deepak B Gowda",
-    label: "Dr. Deepak B Gowda (Surgical Gastroenterology & GI Oncology)",
-    departments: ["Gastroenterology", "Oncology"],
-    role: "Consultant Surgical Gastroenterologist & GI Oncologist"
-  },
-  {
     name: "Dr Lokesh H M",
     label: "Dr Lokesh H M (Medical & Surgical Gastroenterology)",
     departments: ["Gastroenterology"],
@@ -630,12 +624,6 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     label: "Dr. Narendra Kumar M S (Psychiatry)",
     departments: ["Psychiatry"],
     role: "Consultant Psychiatrist"
-  },
-  {
-    name: "Dr Madhav D",
-    label: "Dr Madhav D (ENT / OTO-Rhino-Laryngology)",
-    departments: ["ENT"],
-    role: "Consultant OTO-Rhino-Laryngologist (ENT Specialist)"
   }
 ];
 
