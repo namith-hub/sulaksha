@@ -572,12 +572,6 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     role: "Senior Consultant General Surgeon, Endoscopic & Laparoscopic Surgeon"
   },
   {
-    name: "Dr Lokesh H M",
-    label: "Dr Lokesh H M (Medical & Surgical Gastroenterology)",
-    departments: ["Gastroenterology"],
-    role: "Consultant Surgical Gastroenterologist"
-  },
-  {
     name: "Dr. Akshatha P Deshpande",
     label: "Dr. Akshatha P Deshpande (Paediatrics)",
     departments: ["Paediatrics"],

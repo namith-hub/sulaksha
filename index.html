@@ -3161,32 +3161,6 @@
               </div>
             </article>
 
-            <!-- Doctor 6: Dr Lokesh H M -->
-            <article class="doctor-slider-card">
-              <div class="doctor-avatar-frame">
-                <img src="assets/dr-lokesh-h-m.jpg"
-                  alt="Dr Lokesh H M, MBBS, MS, MCh (Surg Gastro) at Sulakshaa Hospital" class="doctor-avatar-img"
-                  loading="lazy">
-              </div>
-              <div class="doctor-card-content">
-                <h3 class="doctor-card-name">Dr Lokesh H M</h3>
-                <p class="doctor-card-spec">Surgical Gastroenterology</p>
-                <div class="doctor-card-divider" aria-hidden="true"></div>
-                <p class="doctor-card-qual">MBBS, MS, MCh (Surg Gastro)</p>
-              </div>
-              <div class="doctor-card-actions" style="display: flex; flex-direction: column; gap: 0.5rem; width: 100%;">
-                <a href="doctors.html" class="btn btn-sm"
-                  style="background: #0B2568; color: #ffffff; border-radius: 6px; font-weight: 600; text-align: center; text-decoration: none; padding: 0.5rem 0.75rem;">
-                  View Profile
-                </a>
-                <a href="contact.html#appointmentEnquiryContainer"
-                  class="btn btn-primary btn-sm doctor-card-book-btn featured-doc-book-btn" data-doctor="Dr Lokesh H M"
-                  data-dept="Surgical Gastroenterology">
-                  <i data-lucide="calendar" class="icon-xs"></i> Book Appointment
-                </a>
-              </div>
-            </article>
-
             <!-- Doctor 8: Dr. Akshatha P Deshpande -->
             <article class="doctor-slider-card">
               <div class="doctor-avatar-frame">
@@ -3356,44 +3330,55 @@
     </section>
 
 
-    <!-- 9. Emergency Care Banner -->
-    <section class="emergency-banner-section" aria-labelledby="emergency-banner-title">
-      <div class="container">
-        <div class="emergency-banner-card reveal-on-scroll">
-          <div class="emergency-banner-content">
-            <div class="emergency-icon-pill">
-              <span class="emergency-cross">+</span>
-              <span>24/7 Critical Response Unit</span>
-            </div>
-
-            <h2 id="emergency-banner-title" class="emergency-heading">Need Urgent Medical Attention?</h2>
-
-            <p class="emergency-description">
-              Our clinical casualty team is here to help you find the appropriate emergency care. For a medical
-              emergency, contact Sulakshaa Hospital directly or dial India's emergency number <strong>112</strong>
-              immediately.
-            </p>
-
-            <div class="emergency-actions">
-              <a href="tel:+919535747478" class="btn btn-emergency-call" id="bannerCallEmergency"
-                aria-label="Call Sulakshaa Emergency Line">
-                <i data-lucide="phone-call" class="icon-md"></i>
-                <span>Call Hospital (9535747478)</span>
-              </a>
-              <a href="https://www.google.com/maps/search/?api=1&query=Sulakshaa+Multi+Speciality+Hospital+Vijayanagar+3rd+Stage+Mysuru+570017"
-                target="_blank" rel="noopener noreferrer" class="btn btn-emergency-directions"
-                aria-label="Get Directions to Sulakshaa Hospital on Google Maps">
-                <i data-lucide="navigation" class="icon-md"></i>
-                <span>Get Directions (Mysuru)</span>
-              </a>
-            </div>
-
-            <p class="emergency-footnote">
-              For urgent assistance call <strong>9535747478</strong> or <strong>0821-3525555 / 0821-3525544</strong>, or
-              dial <strong>112</strong> for pan-India emergency services.
-            </p>
-          </div>
-        </div>
+    <!-- 9. 24/7 Services Continuous Marquee -->
+    <section class="services-247-marquee-section" aria-label="24/7 Available Services" style="padding: 1.75rem 0; background: linear-gradient(90deg, #0a2558 0%, #0b86db 100%); overflow: hidden;">
+      <style>
+        .services-247-track {
+          display: flex;
+          width: max-content;
+          gap: 1.5rem;
+          animation: services247Scroll 28s linear infinite;
+        }
+        .services-247-marquee-section:hover .services-247-track {
+          animation-play-state: paused;
+        }
+        .services-247-item {
+          display: inline-flex;
+          align-items: center;
+          gap: 0.65rem;
+          background: rgba(255, 255, 255, 0.14);
+          border: 1px solid rgba(255, 255, 255, 0.35);
+          color: #ffffff;
+          padding: 0.75rem 1.4rem;
+          border-radius: 999px;
+          font-size: 1.05rem;
+          font-weight: 700;
+          white-space: nowrap;
+        }
+        .services-247-badge {
+          background: #ffffff;
+          color: #0a2558;
+          font-size: 0.78rem;
+          font-weight: 800;
+          padding: 0.2rem 0.55rem;
+          border-radius: 999px;
+        }
+        @keyframes services247Scroll {
+          0% { transform: translateX(0); }
+          100% { transform: translateX(-50%); }
+        }
+      </style>
+      <div class="services-247-track">
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> Emergency</div>
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> Laboratory</div>
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> Pharmacy</div>
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> CT Services</div>
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> Endoscopy &amp; Colonoscopy</div>
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> Emergency</div>
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> Laboratory</div>
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> Pharmacy</div>
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> CT Services</div>
+        <div class="services-247-item"><span class="services-247-badge">24/7</span> Endoscopy &amp; Colonoscopy</div>
       </div>
     </section>
 
@@ -4200,6 +4185,9 @@
             style="border-radius: 16px; overflow: hidden; height: 230px; box-shadow: 0 4px 16px rgba(10, 37, 88, 0.06); background: #e2e8f0;">
             <img src="assets/room-labour-3.jpg" alt="Labour Ward" style="width: 100%; height: 100%; object-fit: cover;"
               loading="lazy">
+          </div>
+          <div class="room-photo-card" data-room-type="labour" style="border-radius: 16px; overflow: hidden; height: 230px; box-shadow: 0 4px 16px rgba(10, 37, 88, 0.06); background: #e2e8f0;">
+            <img src="assets/room-labour-4.jpg" alt="Labour Ward" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
           </div>
           <div class="room-photo-card" data-room-type="general"
             style="border-radius: 16px; overflow: hidden; height: 230px; box-shadow: 0 4px 16px rgba(10, 37, 88, 0.06); background: #e2e8f0;">
