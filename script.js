@@ -512,12 +512,6 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     role: "Senior Consultant General Surgeon, Endoscopic & Laparoscopic Surgeon"
   },
   {
-    name: "Dr. Sachin V",
-    label: "Dr. Sachin V (General Surgery)",
-    departments: ["General Surgery"],
-    role: "Consultant General Surgeon, Endoscopic & Laparoscopic Surgeon"
-  },
-  {
     name: "Dr Nisha N",
     label: "Dr Nisha N (General Surgery)",
     departments: ["General Surgery"],
@@ -612,12 +606,6 @@ const SULAKSHAA_DOCTORS_ROSTER = [
     label: "Dr. Girish T D (Urology)",
     departments: ["Urology"],
     role: "Consultant Urologist"
-  },
-  {
-    name: "Dr. Kiran P K",
-    label: "Dr. Kiran P K (Medical Oncology)",
-    departments: ["Oncology"],
-    role: "Consultant Medical Oncologist"
   },
   {
     name: "Dr. Narendra Kumar M S",
